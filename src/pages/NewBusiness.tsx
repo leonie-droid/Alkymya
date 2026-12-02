@@ -120,6 +120,26 @@ export default function NewBusiness() {
     }
   };
 
+  const newBusinessServiceSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Accompagnement IA dirigeants & New Business MVP',
+    serviceType: 'Accompagnement dirigeants, prototypage MVP et agents IA',
+    description:
+      'Accompagnement IA dirigeants et indépendants sur 6 mois : création de MVP, validation client, agents IA sur mesure et stratégie SEO et GEO.',
+    url: 'https://alkymya.co/newbusiness/',
+    provider: { '@id': 'https://alkymya.co/#organization' },
+    areaServed: { '@type': 'Country', name: 'France' },
+    offers: {
+      '@type': 'Offer',
+      price: '1200',
+      priceCurrency: 'EUR',
+      url: 'https://alkymya.co/newbusiness/#candidature',
+      availability: 'https://schema.org/InStock',
+      description: '200 € / mois pendant 6 mois (mentorat en binôme Cyril Garnier & Léonie Egesipe)'
+    }
+  };
+
   return (
     <div className="bg-[#f4f6f9] text-[#1F4F6E] min-h-screen font-['Roboto',sans-serif] selection:bg-[#C06721] selection:text-white">
       <SEO
@@ -128,7 +148,8 @@ export default function NewBusiness() {
         keywords="accompagnement IA dirigeants et indépendants, création d'agents IA sur mesure, stratégie SEO et GEO, experts IA France, agence IA"
         canonicalPath="/newbusiness"
         ogImage="https://alkymya.co/og-newbusiness.jpg"
-        type="EducationalOccupationalProgram"
+        type="Service"
+        structuredData={newBusinessServiceSchema}
       />
 
       {/* HERO SECTION DESIGN SYSTEM */}
@@ -140,7 +161,7 @@ export default function NewBusiness() {
 
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
             Accompagnement IA dirigeants &amp;<br />
-            <strong className="font-medium text-white">New Business MVP.</strong>
+            <strong className="font-medium text-white">New Business MVP</strong>
           </h1>
 
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[640px] mx-auto leading-[1.7] font-light mb-8">
@@ -174,7 +195,7 @@ export default function NewBusiness() {
               to="/oeuvres/"
               className="w-full sm:w-auto px-8 py-3.5 bg-white/10 text-white font-medium text-sm rounded-[8px] border border-white/25 hover:bg-white/20 transition-all flex items-center justify-center"
             >
-              Voir nos 3 études de cas TheLittle →
+              thelittle77 (346 URL, 12 063 impressions), thelittle75 &amp; thelittle83 →
             </Link>
             <Link
               to="/ateliers/"
@@ -493,9 +514,35 @@ export default function NewBusiness() {
       {/* SÉPARATEUR */}
       <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1100px] md:mx-auto" />
 
+      {/* OUTILS PRIS EN MAIN */}
+      <section className="max-w-[1100px] mx-auto pt-14 pb-6 px-6">
+        <div className="bg-white rounded-[12px] p-7 sm:p-10 shadow-[0_2px_16px_rgba(31,79,110,0.08)]">
+          <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2 font-medium">
+            Environnement de prototypage &amp; autonomie
+          </p>
+          <h2 className="text-[1.75rem] sm:text-[1.95rem] font-light text-[#1F4F6E] mb-3">
+            Les outils que vous prenez en main : <strong className="font-medium">Google AI Studio, Gemini</strong>
+          </h2>
+          <p className="text-[0.98rem] text-[#4a6a80] leading-[1.7] max-w-[760px] mb-6">
+            Pendant les six mois d’accompagnement, vous ne restez pas dépendant d’un prestataire technique : nous construisons votre premier prototype MVP, vos assistants de qualification commerciale et votre trame éditoriale directement dans Google AI Studio et Gemini.
+          </p>
+          <div className="flex flex-wrap gap-4 text-sm font-medium">
+            <Link to="/google-ai-studio/" className="text-[#037971] underline hover:text-[#C06721]">
+              Lire le guide Google AI Studio en français →
+            </Link>
+            <Link to="/utiliser-gemini-dirigeant/" className="text-[#C06721] underline hover:text-[#1F4F6E]">
+              Utiliser Gemini quand on dirige une PME →
+            </Link>
+            <Link to="/formation-gemini/" className="text-[#1F4F6E] underline hover:text-[#C06721]">
+              Formation Gemini (2 h 30 pour vos équipes) →
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* FORMULAIRE DE CANDIDATURE */}
-      <section className="max-w-[820px] mx-auto py-[70px] px-6" id="candidature">
-        <div className="mb-10">
+      <section id="candidature" className="max-w-[820px] mx-auto py-[70px] px-6">
+        <div className="text-center mb-10">
           <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2.5 font-medium">
             Formulaire de Candidature
           </p>

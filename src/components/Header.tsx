@@ -13,6 +13,7 @@ import NewsletterButton from './NewsletterButton';
 
 const navItems = [
   { name: 'Accueil', href: '/' },
+  { name: 'Le Studio', href: '/studio/' },
   { name: 'Génération IA', href: '/ia/' },
   { name: 'Nos œuvres', href: '/oeuvres/' },
   { name: 'Nos alchimistes', href: '/alchimistes/' },
@@ -30,7 +31,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md">
-      <div className="max-w-[1560px] mx-auto w-full flex h-20 items-center justify-between px-4 2xl:px-6 gap-2 xl:gap-3 2xl:gap-5">
+      <div className="max-w-[1560px] mx-auto w-full flex h-20 items-center justify-between px-4 2xl:px-6 gap-2 xl:gap-3 2xl:gap-4">
         {/* Left: Logo */}
         <div className="shrink-0 z-10 flex items-center">
           <Link to="/" className="flex items-center">
@@ -39,7 +40,7 @@ export default function Header() {
         </div>
 
         {/* Center: Navigation tabs centered & spaced to optimize available width */}
-        <nav className="hidden lg:flex flex-1 items-center justify-center gap-2 lg:gap-2.5 xl:gap-3 2xl:gap-5 min-w-0 px-1 xl:px-2">
+        <nav className="hidden lg:flex flex-1 items-center justify-center gap-1.5 lg:gap-2 xl:gap-2.5 2xl:gap-4 min-w-0 px-1 xl:px-2">
           {navItems.map((item) => {
             const currentPath = location.pathname === '/' ? '/' : location.pathname.replace(/\/+$/, '');
             const itemPath = item.href === '/' ? '/' : item.href.replace(/\/+$/, '');
@@ -54,7 +55,7 @@ export default function Header() {
                 key={item.name}
                 to={item.href}
                 className={cn(
-                  "text-[10px] lg:text-[11px] xl:text-[12px] uppercase tracking-normal 2xl:tracking-wider font-bold transition-all hover:text-accent relative group py-2 whitespace-nowrap",
+                  "text-[10px] xl:text-[11px] 2xl:text-[11.5px] uppercase tracking-normal 2xl:tracking-wide font-bold transition-all hover:text-accent relative group py-2 whitespace-nowrap",
                   isActive ? "text-accent" : "text-muted-foreground"
                 )}
               >

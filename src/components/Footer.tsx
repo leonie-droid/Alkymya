@@ -185,6 +185,15 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] uppercase tracking-[0.2em] text-primary-foreground/50 font-bold">
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 sm:gap-6">
             <p>© 2026 Alkymya.co — CYRIL GARNIER CONSULTING. Tous droits réservés.</p>
+            <Link to="/studio/" className="hover:text-accent transition-colors">
+              Le Studio
+            </Link>
+            <Link to="/google-ai-studio/" className="hover:text-accent transition-colors">
+              Google AI Studio
+            </Link>
+            <Link to="/formation-gemini/" className="hover:text-accent transition-colors">
+              Formation Gemini
+            </Link>
             <Link to="/ateliers/" className="hover:text-accent transition-colors">
               Ateliers
             </Link>

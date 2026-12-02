@@ -6,6 +6,7 @@ import { alchimistes } from '../data/alchimistes';
 import { studiesList } from '../data/etudes';
 import { analyseursList } from '../data/analyseurs';
 import { partnerCategories, allPartners } from '../data/partenaires';
+import { geminiMetiersList } from '../data/geminiMetiers';
 
 interface SitemapGroup {
   title: string;
@@ -20,11 +21,20 @@ const mainPagesGroup: SitemapGroup = {
   icon: Compass,
   links: [
     { href: '/', label: 'Accueil Alkymya', description: 'Présentation générale, 3 piliers, preuves terrain et avis Google 5,0/5' },
+    { href: '/studio/', label: 'Le Studio Alkymya', description: 'Six praticiens (4 alchimistes, 2 apprenties), quatre analyseurs et ancrage terrain' },
+    { href: '/google-ai-studio/', label: 'Google AI Studio en français', description: 'Guide pilier : modes Chat, Create et Build, gratuit vs API et cas d’entreprise' },
+    { href: '/formation-gemini/', label: 'Formation Gemini (2 h 30)', description: 'Session pratique pour équipes : de la demande au livrable vérifié' },
+    { href: '/formation-genspark/', label: 'Formation Genspark AI', description: 'Super Agent et livrables multi-sources (retour terrain agent SODA)' },
+    ...geminiMetiersList.map((m) => ({
+      href: m.path,
+      label: `Utiliser Gemini : ${m.metierLabel}`,
+      description: m.subtitle,
+    })),
     { href: '/ateliers/', label: 'Ateliers & Formations IA', description: 'Formation Core IA (14h, OPCO via partenaires Qualiopi), Agents IA, App No-Code & IA Act' },
     { href: '/newbusiness/', label: 'Programme New Business MVP', description: 'Accompagnement dirigeants et indépendants sur 6 mois (200 € / mois)' },
-    { href: '/ia/', label: 'Génération IA & Personas', description: 'Observatoire étudiant, personas vidéo et simulateur d’idéation IA' },
-    { href: '/oeuvres/', label: 'Œuvres & Études de cas SEO/GEO', description: 'TheLittle77, TheLittle75, TheLittle83, 4 agents IA et direction artistique' },
-    { href: '/faq/', label: 'Foire Aux Questions (FAQ)', description: 'Réponses sur nos formations, OPCO, agents IA, SEO/GEO et avis clients' },
+    { href: '/ia/', label: 'Le Générateur d’Idées IA', description: 'Quatre démonstrateurs gratuits pour éprouver une hypothèse avec Gemini et Google AI Studio' },
+    { href: '/oeuvres/', label: 'thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83', description: 'Études de cas SEO & GEO, 4 agents IA et direction artistique' },
+    { href: '/faq/', label: 'Foire Aux Questions (FAQ)', description: 'Réponses sur nos formations, outils (Google AI Studio, Gemini, Genspark), OPCO et avis' },
     { href: '/rejoindre/', label: 'Rejoindre Alkymya', description: 'Intervenants IA, concepteurs d’agents et alternants sur projets réels' },
     { href: '/contact/', label: 'Contact & Devis', description: 'Demande de devis formation, coordonnées officielles et avis Google vérifiés' },
   ],
@@ -70,11 +80,11 @@ const toolsGroup: SitemapGroup = {
 };
 
 const alchimistesGroup: SitemapGroup = {
-  title: 'Les Alchimistes',
-  subtitle: 'Co-fondateurs et experts associés du collectif Alkymya',
+  title: 'Les Alchimistes & Apprenties Alchimistes',
+  subtitle: 'Co-fondateurs, experts associés et apprenties alchimistes du collectif Alkymya',
   icon: Users,
   links: [
-    { href: '/alchimistes/', label: 'Tous les Alchimistes', description: 'Annuaire complet du collectif d’experts IA, data, santé et insertion' },
+    { href: '/alchimistes/', label: 'Annuaire Alchimistes & Apprenties', description: 'Annuaire complet des 4 Alchimistes et des 2 Apprenties Alchimistes' },
     ...alchimistes.map((person) => ({
       href: `/alchimistes/${person.id}/`,
       label: person.name,
@@ -134,7 +144,7 @@ export default function PlanDuSite() {
     <div className="bg-[#f4f6f9] text-[#1F4F6E] min-h-screen font-['Roboto',sans-serif] selection:bg-[#C06721] selection:text-white">
       <SEO
         title="Plan du site — Toutes les pages Alkymya"
-        description="Index complet des 48 pages d'Alkymya : ateliers IA OPCO, New Business MVP, études Génération IA, analyseurs gratuits, Alchimistes et partenaires."
+        description={`Index complet des ${totalUrls} pages d'Alkymya : studio, Google AI Studio, formations Gemini & Genspark, ateliers OPCO, études, analyseurs et partenaires.`}
         keywords="plan du site Alkymya, sitemap HTML alkymya.co, pages formation IA, études Génération IA, partenaires Alkymya"
         canonicalPath="/plan-du-site"
         ogImage="https://alkymya.co/og-image.jpg"

@@ -325,7 +325,7 @@ function generatePartnerStaticHtml(routePath: string): string {
                 <div style="display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.9rem;">
                   <a href="${escapeHtml(p.websiteUrl)}" target="_blank" rel="noopener noreferrer" style="color: #037971; font-weight: 700; text-decoration: underline;">Site officiel : ${escapeHtml(p.name)} →</a>
                   ${p.hasDetailPage ? `<a href="/partenaires/${p.categorySlug}/${p.slug}/" style="color: #C06721; font-weight: 700; text-decoration: underline;">Fiche partenariat ${escapeHtml(p.name)} →</a>` : ''}
-                  ${p.alchimistePath ? `<a href="${p.alchimistePath}" style="color: #1F4F6E; font-weight: 600; text-decoration: underline;">Profil alchimiste associé</a>` : ''}
+                  ${p.alchimistePath ? `<a href="${p.alchimistePath}" style="color: #1F4F6E; font-weight: 600; text-decoration: underline;">${alchimistes.find((a) => `/alchimistes/${a.id}/` === p.alchimistePath)?.status === 'apprenti' ? 'Profil apprentie alchimiste' : 'Profil alchimiste associé'}</a>` : ''}
                 </div>
               </div>`
               )
@@ -632,11 +632,20 @@ function generatePartnerStaticHtml(routePath: string): string {
 function generateToolStaticHtml(routePath: string): string {
   if (routePath === '/ressources/business-game') {
     return `
-        <div style="text-align: center; margin-bottom: 2rem;">
-          <a href="https://nonobanaba.netlify.app/" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #C06721; color: #ffffff; font-weight: 700; text-decoration: none; padding: 0.9rem 1.6rem; border-radius: 0.5rem;">
-            Accéder au Business Game NoNo BanaBa →
-          </a>
-        </div>`;
+        <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2rem 2.5rem; margin-bottom: 2.5rem; text-align: center;">
+          <p style="color: #334155; margin-top: 0;">Construit et animé avec <strong>Gemini</strong> et <strong>Google AI Studio</strong> : explorez nos cas pratiques pédagogiques.</p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1.25rem;">
+            <a href="https://nonobanaba.netlify.app/" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #C06721; color: #ffffff; font-weight: 700; text-decoration: none; padding: 0.9rem 1.6rem; border-radius: 0.5rem;">
+              Accéder au Business Game NoNo BanaBa →
+            </a>
+            <a href="/google-ai-studio/" style="display: inline-block; background: #1F4F6E; color: #ffffff; font-weight: 700; text-decoration: none; padding: 0.9rem 1.4rem; border-radius: 0.5rem;">
+              Google AI Studio en français →
+            </a>
+            <a href="/utiliser-gemini-formateur/" style="display: inline-block; border: 1px solid #037971; color: #037971; font-weight: 700; text-decoration: none; padding: 0.9rem 1.4rem; border-radius: 0.5rem;">
+              Utiliser Gemini pour former →
+            </a>
+          </div>
+        </section>`;
   }
   const slug = routePath.replace('/ressources/analyseurs/', '').replace(/\/$/, '');
   const tool = analyseursList.find((a) => a.slug === slug);
@@ -646,6 +655,11 @@ function generateToolStaticHtml(routePath: string): string {
         <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2rem 2.5rem; margin-bottom: 2.5rem;">
           <h2 style="font-size: 1.5rem; font-weight: 800; color: #1F4F6E; margin-top: 0;">${escapeHtml(tool.name)} — Mode d'emploi, limites et confidentialité</h2>
           <p style="color: #334155;">${escapeHtml(tool.whatItDoes)}</p>
+          <p style="background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 0.65rem; padding: 0.85rem 1.1rem; color: #134e4a; font-size: 0.95rem;">
+            <strong>${escapeHtml(tool.builtWithGemini)}</strong>
+            <br />
+            <a href="${escapeHtml(tool.pillarLink.href)}" style="color: #037971; font-weight: 700; text-decoration: underline;">${escapeHtml(tool.pillarLink.label)} →</a>
+          </p>
           <p style="margin: 1rem 0;">
             <a href="${escapeHtml(tool.subdomain)}" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #02ADAB; color: #ffffff; font-weight: 700; text-decoration: none; padding: 0.85rem 1.5rem; border-radius: 0.5rem;">
               Ouvrir ${escapeHtml(tool.name)} (${escapeHtml(tool.subdomain.replace(/^https?:\/\//, '').replace(/\/$/, ''))}) →
@@ -660,7 +674,7 @@ function generateToolStaticHtml(routePath: string): string {
 }
 
 function generateReviewsStaticHtml(routePath: string): string {
-  if (!['/', '/ateliers', '/contact', '/faq'].includes(routePath)) return '';
+  if (!['/', '/ateliers', '/contact', '/faq', '/formation-gemini', '/studio'].includes(routePath)) return '';
 
   return `
         <section aria-labelledby="avis" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2rem 2.5rem; margin-bottom: 2.5rem;">
@@ -701,7 +715,7 @@ function generateHomeTeamStaticHtml(routePath: string): string {
             Une équipe de praticiens dirigée par Cyril Garnier et Léonie Egesipe
           </h2>
           <p style="color: #334155; margin: 0 0 1rem 0;">
-            Alkymya réunit six experts associés complémentaires en IA générative, direction artistique, gouvernance des données (GAIA-X / RGPD), santé et insertion professionnelle :
+            Alkymya réunit quatre Alchimistes (Cyril Garnier, Léonie Egesipe, Olivier Dion, Kendra Martine) ainsi que deux Apprenties Alchimistes (Véronique Landereau, Mariana Didier Laurent) en IA générative, direction artistique, gouvernance des données (GAIA-X / RGPD), santé et insertion professionnelle :
           </p>
           <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem; list-style: none; padding: 0; margin: 0 0 1rem 0;">
             ${alchimistes
@@ -709,6 +723,7 @@ function generateHomeTeamStaticHtml(routePath: string): string {
                 (person) => `
             <li style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.65rem; padding: 0.85rem 1rem;">
               <a href="/alchimistes/${person.id}/" style="color: #1F4F6E; font-weight: 700; text-decoration: underline;">${escapeHtml(person.name)}</a>
+              <div style="font-size: 0.78rem; color: #037971; font-weight: 700; margin-top: 0.15rem;">${escapeHtml(person.badgeLabel)}</div>
               <div style="font-size: 0.82rem; color: #475569; margin-top: 0.2rem;">${escapeHtml(person.role)}</div>
             </li>`
               )
@@ -720,14 +735,33 @@ function generateHomeTeamStaticHtml(routePath: string): string {
 
 function generateHubDirectoryStaticHtml(routePath: string): string {
   if (routePath === '/alchimistes') {
+    const core = alchimistes.filter((a) => a.status === 'alchimiste');
+    const apprenties = alchimistes.filter((a) => a.status === 'apprenti');
     return `
         <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 2rem 2.5rem; margin-bottom: 2.5rem;">
-          <h2 style="font-size: 1.5rem; font-weight: 800; color: #1F4F6E; margin-top: 0;">Fiches complètes des 6 Alchimistes d'Alkymya</h2>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
-            ${alchimistes
+          <h2 style="font-size: 1.5rem; font-weight: 800; color: #1F4F6E; margin-top: 0;">Les ${core.length} Alchimistes d'Alkymya</h2>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            ${core
               .map(
                 (person) => `
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem;">
+              <p style="margin: 0 0 0.25rem 0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: #C06721; font-weight: 700;">${escapeHtml(person.badgeLabel)}</p>
+              <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem;">
+                <a href="/alchimistes/${person.id}/" style="color: #1F4F6E; text-decoration: underline;">${escapeHtml(person.name)}</a>
+              </h3>
+              <p style="margin: 0 0 0.5rem 0; font-size: 0.84rem; color: #037971; font-weight: 700;">${escapeHtml(person.role)}</p>
+              <p style="margin: 0; font-size: 0.88rem; color: #475569;">${escapeHtml(person.bio)}</p>
+            </div>`
+              )
+              .join('')}
+          </div>
+          <h2 style="font-size: 1.4rem; font-weight: 800; color: #1F4F6E; margin-top: 0;">Nos Apprenties Alchimistes</h2>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;">
+            ${apprenties
+              .map(
+                (person) => `
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem;">
+              <p style="margin: 0 0 0.25rem 0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: #037971; font-weight: 700;">${escapeHtml(person.badgeLabel)}</p>
               <h3 style="margin: 0 0 0.35rem 0; font-size: 1.05rem;">
                 <a href="/alchimistes/${person.id}/" style="color: #1F4F6E; text-decoration: underline;">${escapeHtml(person.name)}</a>
               </h3>
@@ -789,22 +823,38 @@ function generateHubDirectoryStaticHtml(routePath: string): string {
 function generatePlanDuSiteStaticHtml(routePath: string): string {
   if (routePath !== '/plan-du-site') return '';
 
+  const studioAndGeminiPaths = [
+    '/studio',
+    '/google-ai-studio',
+    '/formation-gemini',
+    '/formation-genspark',
+    '/utiliser-gemini-marketing',
+    '/utiliser-gemini-rh',
+    '/utiliser-gemini-dirigeant',
+    '/utiliser-gemini-formateur',
+  ];
+
   const categories = [
     {
       heading: 'Pages principales, Offres & Conformité',
       items: routes.filter(
         (r) =>
+          !studioAndGeminiPaths.includes(r.path) &&
           !r.path.startsWith('/alchimistes/') &&
           !r.path.startsWith('/partenaires/') &&
           !r.path.startsWith('/ressources/')
       ),
     },
     {
+      heading: 'Studio, Google AI Studio, Gemini & Genspark',
+      items: routes.filter((r) => studioAndGeminiPaths.includes(r.path)),
+    },
+    {
       heading: 'Études, Analyseurs & Business Game',
       items: routes.filter((r) => r.path.startsWith('/ressources/')),
     },
     {
-      heading: 'Fiches Experts — Les Alchimistes',
+      heading: 'Fiches Profils — Alchimistes & Apprenties',
       items: routes.filter((r) => r.path.startsWith('/alchimistes/')),
     },
     {
@@ -840,6 +890,7 @@ function generatePlanDuSiteStaticHtml(routePath: string): string {
 function generatePageBody(route: RouteData): string {
   const navItems = [
     { href: '/', label: 'Accueil' },
+    { href: '/studio/', label: 'Le Studio' },
     { href: '/ia/', label: 'Génération IA' },
     { href: '/oeuvres/', label: 'Nos Œuvres' },
     { href: '/alchimistes/', label: 'Nos Alchimistes' },
@@ -1000,6 +1051,9 @@ function generatePageBody(route: RouteData): string {
         <nav aria-label="Liens de pied de page" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;">
           <a href="https://www.google.com/maps?cid=10471291206194913670" target="_blank" rel="noopener noreferrer" style="color: #02ADAB; text-decoration: none;">Google Maps &amp; Avis (5,0/5)</a>
           <a href="https://cyrilgarnier.fr/" target="_blank" rel="noopener noreferrer" style="color: #02ADAB; text-decoration: none;">Voir le site de Cyril Garnier →</a>
+          <a href="/studio/" style="color: #02ADAB; text-decoration: none;">Le Studio</a>
+          <a href="/google-ai-studio/" style="color: #02ADAB; text-decoration: none;">Google AI Studio</a>
+          <a href="/formation-gemini/" style="color: #02ADAB; text-decoration: none;">Formation Gemini</a>
           <a href="/mentions-legales/" style="color: #cbd5e1; text-decoration: none;">Mentions Légales</a>
           <a href="/politique-confidentialite/" style="color: #cbd5e1; text-decoration: none;">Confidentialité &amp; Cookies</a>
           <a href="/accessibilite/" style="color: #cbd5e1; text-decoration: none;">Accessibilité RGAA</a>
@@ -1015,7 +1069,15 @@ function generatePageBody(route: RouteData): string {
 
 const breadcrumbNames: Record<string, string> = {
   '/': 'Accueil',
-  '/ia': 'Génération IA',
+  '/studio': 'Le Studio Alkymya',
+  '/google-ai-studio': 'Google AI Studio en français',
+  '/formation-gemini': 'Formation Gemini',
+  '/formation-genspark': 'Formation Genspark AI',
+  '/utiliser-gemini-marketing': 'Utiliser Gemini en marketing',
+  '/utiliser-gemini-rh': 'Utiliser Gemini en RH',
+  '/utiliser-gemini-dirigeant': 'Utiliser Gemini en dirigeant',
+  '/utiliser-gemini-formateur': 'Utiliser Gemini en formation',
+  '/ia': 'Générateur d’Idées IA',
   '/oeuvres': 'Nos Œuvres',
   '/alchimistes': 'Nos Alchimistes',
   '/ateliers': 'Nos Ateliers',
@@ -1186,7 +1248,7 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
   // 1. Déterminer le type précis du document WebPage
   let webpageType = 'WebPage';
   if (route.path === '/faq') webpageType = 'FAQPage';
-  else if (route.path === '/alchimistes') webpageType = 'AboutPage';
+  else if (route.path === '/alchimistes' || route.path === '/studio') webpageType = 'AboutPage';
   else if (route.path.startsWith('/alchimistes/')) webpageType = 'ProfilePage';
   else if (route.path === '/contact') webpageType = 'ContactPage';
   else if (
@@ -1394,7 +1456,7 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
   });
 
   // Avis clients vérifiés Schema.org Review sur les pages clés de conversion & confiance
-  if (['/', '/ateliers', '/contact', '/faq'].includes(route.path)) {
+  if (['/', '/ateliers', '/contact', '/faq', '/formation-gemini', '/studio'].includes(route.path)) {
     organizationNode.review = BASE_VERIFIED_REVIEWS.map((r) => ({
       "@type": "Review",
       "author": {
@@ -1411,21 +1473,49 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
     }));
   }
 
-  // 4. Schéma Course spécifique pour /ateliers/ avec hasCourseInstance
+  // 4. Schéma Course spécifique pour /ateliers/ avec offers et hasCourseInstance
   if (route.path === '/ateliers') {
     graphNodes.push({
       "@type": "Course",
       "@id": "https://alkymya.co/ateliers/#course-ia",
       "name": "Formations & Ateliers Pratiques en Intelligence Artificielle Générative",
-      "description": "Formations opérationnelles et ateliers pratiques en IA générative, création d'agents autonomes, prompt engineering et conformité européenne de l'IA Act en France (éligibles OPCO via nos partenaires certifiés Qualiopi).",
+      "description": "Formations opérationnelles et ateliers pratiques en IA générative, création d'agents autonomes, Google AI Studio, Gemini, prompt engineering et conformité européenne de l'IA Act en France (éligibles OPCO via nos partenaires certifiés Qualiopi).",
       "provider": {
         "@id": "https://alkymya.co/#organization"
       },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Atelier Option A — Création & Déploiement d'Agents IA (3h30)",
+          "price": "500",
+          "priceCurrency": "EUR",
+          "category": "Atelier pratique 3h30",
+          "availability": "https://schema.org/InStock",
+          "url": "https://alkymya.co/ateliers/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Atelier Option B — Application Web Interne Dopée à l'IA (3h30)",
+          "price": "500",
+          "priceCurrency": "EUR",
+          "category": "Atelier pratique 3h30",
+          "availability": "https://schema.org/InStock",
+          "url": "https://alkymya.co/ateliers/"
+        },
+        {
+          "@type": "Offer",
+          "name": "Formation Core IA (14h — finançable OPCO jusqu'à 100 % via INATEC Qualiopi)",
+          "category": "Formation sur devis (éligible OPCO)",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://alkymya.co/ateliers/"
+        }
+      ],
       "hasCourseInstance": [
         {
           "@type": "CourseInstance",
           "name": "Formation Core IA (14h - 4 demi-journées)",
-          "description": "Programme intensif éligible OPCO via nos partenaires certifiés Qualiopi (tels qu'INATEC) pour maîtriser la stack d'IA générative et de prompt engineering.",
+          "description": "Programme intensif éligible OPCO via nos partenaires certifiés Qualiopi (tels qu'INATEC) pour maîtriser la stack d'IA générative, Google AI Studio, Gemini et le prompt engineering.",
           "courseMode": ["blended", "onsite", "online"],
           "courseWorkload": "PT14H",
           "instructor": [
@@ -1439,6 +1529,11 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
           "description": "Atelier pratique de 3h30 pour concevoir et déployer 3 agents intelligents autonomes connectés à vos outils métiers.",
           "courseMode": ["blended", "onsite", "online"],
           "courseWorkload": "PT3H30M",
+          "offers": {
+            "@type": "Offer",
+            "price": "500",
+            "priceCurrency": "EUR"
+          },
           "instructor": [
             { "@type": "Person", "name": "Cyril Garnier" }
           ]
@@ -1446,9 +1541,14 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
         {
           "@type": "CourseInstance",
           "name": "Option B : Application Web Interne Dopée à l'IA",
-          "description": "Atelier pratique de 3h30 pour concevoir une application web interne sans code connectée aux modèles d'IA générative.",
+          "description": "Atelier pratique de 3h30 pour concevoir une application web interne sans code connectée aux modèles Gemini via Google AI Studio.",
           "courseMode": ["blended", "onsite", "online"],
           "courseWorkload": "PT3H30M",
+          "offers": {
+            "@type": "Offer",
+            "price": "500",
+            "priceCurrency": "EUR"
+          },
           "instructor": [
             { "@type": "Person", "name": "Cyril Garnier" }
           ]
@@ -1461,7 +1561,7 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
   if (route.path === '/alchimistes') {
     webpageNode.mainEntity = {
       "@type": "ItemList",
-      "name": "Les Alchimistes d'Alkymya",
+      "name": "Les Alchimistes et Apprenties Alchimistes d'Alkymya",
       "numberOfItems": alchimistes.length,
       "itemListElement": alchimistes.map((person, index) => ({
         "@type": "ListItem",
@@ -1499,24 +1599,99 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
     }
   }
 
-  // 6. Schéma EducationalOccupationalProgram pour /newbusiness/
+  // 6. Schéma Service + Offer pour /newbusiness/
   if (route.path === '/newbusiness') {
     graphNodes.push({
-      "@type": "EducationalOccupationalProgram",
-      "@id": "https://alkymya.co/newbusiness/#program",
+      "@type": "Service",
+      "@id": "https://alkymya.co/newbusiness/#service",
       "name": "Programme New Business MVP — De l'idée à la validation client",
-      "description": "Accompagnement opérationnel de 6 mois pour concevoir votre MVP, tester votre offre auprès de vrais clients avant d'investir et décider avec lucidité : Continuer, Pivoter ou Accélérer.",
+      "serviceType": "Accompagnement IA dirigeants et création de MVP sur 6 mois",
+      "description": "Accompagnement opérationnel de 6 mois pour concevoir votre MVP, prendre en main Google AI Studio et Gemini, tester votre offre auprès de vrais clients avant d'investir et décider avec lucidité : Continuer, Pivoter ou Accélérer.",
       "provider": {
         "@id": "https://alkymya.co/#organization"
       },
-      "timeToComplete": "P6M",
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      },
       "offers": {
         "@type": "Offer",
         "price": "1200",
         "priceCurrency": "EUR",
-        "description": "200 € / mois sur 6 mois"
+        "description": "200 € / mois sur 6 mois (hors 50 à 150 € de crédits outils IA)"
       }
     });
+  }
+
+  // 6b. Schémas Course+Offer & Article pour les 8 nouvelles pages
+  if (route.path === '/formation-gemini') {
+    const courseId = 'https://alkymya.co/formation-gemini/#course';
+    webpageNode.mainEntity = { "@id": courseId };
+    graphNodes.push({
+      "@type": "Course",
+      "@id": courseId,
+      "name": "Formation Gemini : 2 h 30 pour vos équipes",
+      "description": route.description,
+      "provider": { "@id": "https://alkymya.co/#organization" },
+      "offers": {
+        "@type": "Offer",
+        "price": "500",
+        "priceCurrency": "EUR",
+        "description": "Session pratique de 2 h 30 (500 € HT, présentiel Île-de-France ou distanciel)"
+      },
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "name": "Formation Gemini en une session (2 h 30)",
+          "courseMode": ["blended", "onsite", "online"],
+          "courseWorkload": "PT2H30M",
+          "instructor": [{ "@type": "Person", "name": "Cyril Garnier" }]
+        }
+      ]
+    });
+  } else if (route.path === '/formation-genspark') {
+    const courseId = 'https://alkymya.co/formation-genspark/#course';
+    webpageNode.mainEntity = { "@id": courseId };
+    graphNodes.push({
+      "@type": "Course",
+      "@id": courseId,
+      "name": "Formation Genspark AI : Super Agent et livrables sourcés",
+      "description": route.description,
+      "provider": { "@id": "https://alkymya.co/#organization" },
+      "offers": {
+        "@type": "Offer",
+        "price": "500",
+        "priceCurrency": "EUR",
+        "description": "Session pratique de 2 h 30 (500 € HT, présentiel Île-de-France ou distanciel)"
+      },
+      "hasCourseInstance": [
+        {
+          "@type": "CourseInstance",
+          "name": "Formation Genspark AI (2 h 30)",
+          "courseMode": ["blended", "onsite", "online"],
+          "courseWorkload": "PT2H30M",
+          "instructor": [{ "@type": "Person", "name": "Cyril Garnier" }]
+        }
+      ]
+    });
+  } else if (route.path === '/google-ai-studio' || route.path.startsWith('/utiliser-gemini-')) {
+    const articleId = `${canonicalUrl}#article`;
+    webpageNode.mainEntity = { "@id": articleId };
+    graphNodes.push({
+      "@type": "Article",
+      "@id": articleId,
+      "name": route.h1,
+      "headline": route.h1,
+      "description": route.description,
+      "inLanguage": "fr-FR",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": { "@id": "https://alkymya.co/#cyril-garnier" },
+      "publisher": { "@id": "https://alkymya.co/#organization" },
+      "mainEntityOfPage": { "@id": `${canonicalUrl}#webpage` }
+    });
+  } else if (route.path === '/studio') {
+    webpageNode.mainEntity = { "@id": "https://alkymya.co/#organization" };
   }
 
   // 7. Hubs ItemList (CollectionPage) pour Partenaires & Ressources
@@ -1778,8 +1953,8 @@ function generateSitemapXml(allRoutes: RouteData[]): string {
   const today = new Date().toISOString().split('T')[0];
   const urlEntries = allRoutes.map(r => {
     const loc = `https://alkymya.co${r.path === '/' ? '/' : `${r.path}/`}`;
-    const priority = r.path === '/' ? '1.0' : (r.path === '/newbusiness' || r.path === '/ateliers' ? '0.9' : '0.8');
-    const changefreq = r.path === '/' ? 'daily' : (r.path === '/newbusiness' || r.path === '/ateliers' || r.path === '/ressources' ? 'weekly' : 'monthly');
+    const priority = r.path === '/' ? '1.0' : (['/newbusiness', '/ateliers', '/studio', '/google-ai-studio', '/formation-gemini', '/formation-genspark'].includes(r.path) ? '0.9' : '0.8');
+    const changefreq = r.path === '/' ? 'daily' : (['/newbusiness', '/ateliers', '/ressources', '/studio', '/google-ai-studio', '/formation-gemini'].includes(r.path) ? 'weekly' : 'monthly');
 
     const images: { loc: string; title: string }[] = [
       { loc: r.ogImage, title: `${r.title} — Alkymya` }

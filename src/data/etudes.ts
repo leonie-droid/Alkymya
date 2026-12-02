@@ -70,7 +70,7 @@ export const studiesList: StudyPageData[] = [
     keywords:
       'étude Génération IA 2026, Cyril Garnier, 1082 étudiants IA France, split-stack Claude ChatGPT, ambivalence productive, TikTok Shop étudiants',
     h1: 'Génération IA 2024 → 2026 : 1 082 étudiants français face à l’IA et à l’attention',
-    lead: "Trois années d'enquête continue menée par Cyril Garnier auprès de 1 082 étudiants de cinq grandes écoles franciliennes révèlent une adoption saturée (98,1 %), le basculement vers le multi-outils (52,3 % en split-stack) et un paradoxe majeur : 21 % d'ambivalence productive.",
+    lead: "Comment les étudiants intègrent-ils l’IA dans leurs études et leur quotidien ? Trois années d’enquête continue menée par Cyril Garnier de 2024 à 2026 auprès de 1 082 étudiants de cinq grandes écoles franciliennes pour comprendre leurs pratiques, leurs attentes et leurs inquiétudes révèlent une adoption saturée (98,1 %), le basculement vers le multi-outils (52,3 % en split-stack) et un paradoxe majeur : 21 % d'ambivalence productive.",
     pdfUrl:
       'https://res.cloudinary.com/dokzioyu4/image/upload/v1780148789/rapport-generation-ia-2026_v10_20260528_tymyph.pdf',
     pdfFilename: 'rapport-generation-ia-2026-v10-alkymya.pdf',

@@ -128,20 +128,20 @@
       "@type": "Person",
       "@id": "https://alkymya.co/alchimistes/#veronique-landereau",
       "name": "Véronique Landereau",
-      "jobTitle": "Alchimiste associée, Santé, Prévention & Innovation",
+      "jobTitle": "Apprentie Alchimiste — Santé, Prévention & Innovation",
       "url": "https://alkymya.co/alchimistes/veronique-landereau/",
       "image": "https://res.cloudinary.com/dokzioyu4/image/upload/v1792763449/1792401247516_ussqzm.png",
       "worksFor": { "@id": "https://alkymya.co/#organization" },
       "sameAs": [
         "https://aveclouise.fr/",
-        "https://www.linkedin.com/in/veronique-landereau-97729a59/"
+        "https://www.linkedin.com/in/veronique-landreau-97729a59/"
       ]
     },
     {
       "@type": "Person",
       "@id": "https://alkymya.co/alchimistes/#mariana-didier-laurent",
       "name": "Mariana Didier Laurent",
-      "jobTitle": "Alchimiste associée, Assurance & Services à la personne",
+      "jobTitle": "Apprentie Alchimiste — Assurance & Services à la personne",
       "url": "https://alkymya.co/alchimistes/mariana-didier-laurent/",
       "image": "https://res.cloudinary.com/dokzioyu4/image/upload/v1794479431/WhatsApp_Image_2026-11-12_at_11.29.28_qwv5le.jpg",
       "worksFor": { "@id": "https://alkymya.co/#organization" },

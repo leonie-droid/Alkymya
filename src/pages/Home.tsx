@@ -156,7 +156,7 @@ export default function Home() {
               </p>
             </div>
             <Link to="/oeuvres/" className="text-[0.88rem] font-medium text-[#02ADAB] hover:text-[#037971] inline-flex items-center gap-1.5">
-              <span>Voir nos 3 études de cas TheLittle</span>
+              <span>thelittle77 : 346 URL, 12 063 impressions · thelittle75 · thelittle83</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -170,8 +170,79 @@ export default function Home() {
             </p>
           </div>
           <Link to="/oeuvres/" className="text-sm font-medium text-[#C06721] hover:underline shrink-0">
-            Explorer les cas clients →
+            thelittle77 (346 URL), thelittle75 &amp; thelittle83 →
           </Link>
+        </div>
+      </section>
+
+      {/* SÉPARATEUR */}
+      <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1100px] md:mx-auto" />
+
+      {/* CE QUE LE STUDIO A CONSTRUIT */}
+      <section className="max-w-[1100px] mx-auto py-[70px] px-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2.5 font-medium">
+              Outils construits avec Gemini &amp; Google AI Studio
+            </p>
+            <h2 className="text-[1.8rem] sm:text-[2rem] font-light text-[#1F4F6E]">
+              Ce que le studio a construit
+            </h2>
+          </div>
+          <div className="flex flex-wrap gap-4 text-sm font-medium">
+            <Link to="/studio/" className="text-[#037971] hover:text-[#C06721] inline-flex items-center gap-1.5">
+              <span>Découvrir le studio Alkymya</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link to="/google-ai-studio/" className="text-[#C06721] hover:underline inline-flex items-center gap-1.5">
+              <span>Guide Google AI Studio en français</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            {
+              title: 'Analyseur de photo IA',
+              desc: 'Diagnostic visuel, cadrage et génération d’attributs alt accessibles avec Gemini.',
+              href: '/ressources/analyseurs/analyseur-de-photo/'
+            },
+            {
+              title: 'Analyseur de CV IA',
+              desc: 'Lecture croisée CV / offre cible reliée à Objectif Alternance, sans stockage de profils.',
+              href: '/ressources/analyseurs/analyseur-de-cv/'
+            },
+            {
+              title: 'Analyseur de mémoire IA',
+              desc: 'Relecture méthodologique de problématique et plan pour étudiants et jurys.',
+              href: '/ressources/analyseurs/analyseur-de-memoire/'
+            },
+            {
+              title: 'Alkymya Scan (Site web)',
+              desc: 'Audit 360° UX, SEO/GEO, E-E-A-T, sécurité HTTP et RGPD en accès libre.',
+              href: '/ressources/analyseurs/analyseur-de-site-web/'
+            }
+          ].map((tool) => (
+            <Link
+              key={tool.href}
+              to={tool.href}
+              className="group bg-white rounded-[12px] p-6 shadow-[0_2px_16px_rgba(31,79,110,0.08)] hover:shadow-[0_8px_32px_rgba(31,79,110,0.14)] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between gap-4"
+            >
+              <div>
+                <h3 className="text-[1.08rem] font-medium text-[#1F4F6E] group-hover:text-[#C06721] transition-colors mb-2">
+                  {tool.title}
+                </h3>
+                <p className="text-[0.9rem] text-[#5a7a90] leading-[1.6] font-normal">
+                  {tool.desc}
+                </p>
+              </div>
+              <span className="inline-flex items-center gap-1.5 text-[0.85rem] font-medium text-[#02ADAB] group-hover:text-[#037971]">
+                <span>Tester gratuitement</span>
+                <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 

@@ -142,8 +142,8 @@ export default function Partenaires() {
           </p>
 
           <h1 className="font-light text-[2.2rem] sm:text-[2.65rem] leading-[1.2] mb-5 text-white">
-            Les partenaires d’Alkymya :<br />
-            <strong className="font-medium text-white">écoles, entreprises, OPCO et briques souveraines.</strong>
+            Partenaires formation IA, écoles &amp;<br />
+            <strong className="font-medium text-white">écosystème souverain</strong>
           </h1>
 
           <p className="text-[1.03rem] sm:text-[1.08rem] text-white/80 max-w-[680px] mx-auto leading-[1.7] font-light mb-8">

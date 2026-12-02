@@ -46,8 +46,8 @@ export const faqCategories: FAQCategoryData[] = [
           "Alkymya n'est pas un organisme de formation en nom propre : nous intervenons en tant qu'experts IA sur la création d'agents IA sur mesure, la stratégie SEO et GEO (Google AI Overviews), la création de médias éditoriaux (TheLittle77, TheLittle75, TheLittle83) et le programme New Business MVP, tout en collaborant avec des partenaires certifiés Qualiopi (comme INATEC) pour rendre nos formations finançables par les OPCO."
         ],
         links: [
-          { label: 'Découvrir les 6 Alchimistes associés', href: '/alchimistes/' },
-          { label: 'Explorer nos réalisations en production', href: '/oeuvres/' }
+          { label: 'Découvrir les Alchimistes et Apprenties', href: '/alchimistes/' },
+          { label: 'thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83', href: '/oeuvres/' }
         ]
       },
       {
@@ -106,6 +106,28 @@ export const faqCategories: FAQCategoryData[] = [
         links: [
           { label: 'Voir nos ateliers chez Morning Paris', href: '/partenaires/lieux/morning/' },
           { label: 'Découvrir nos 7 partenaires École', href: '/partenaires/ecoles/' }
+        ]
+      },
+      {
+        id: 'quels-outils-ia-utilisez-vous',
+        question: "Quels outils utilisez-vous ?",
+        plainAnswer:
+          "Alkymya travaille quotidiennement avec Google AI Studio, Gemini et Genspark pour concevoir des prototypes, analyseurs gratuits et livrables d'entreprise, complétés selon les besoins par Claude, Perplexity et les briques souveraines AWACLOUD (RAG local) et Onecub (Data Spaces RGPD). Google AI Studio et Gemini propulsent notamment nos quatre analyseurs gratuits (Analyseur de photo, Analyseur de CV, Analyseur de mémoire et Alkymya Scan) ainsi que notre Business Game NoNo BanaBa ; Genspark anime nos flux Super Agent de recherche croisée comme l'agent SODA déployé à l'IÉSEG.",
+        paragraphs: [
+          "Au studio Alkymya, chaque outil répond à un usage précis en production plutôt qu'à un effet de mode. Notre socle principal repose sur trois environnements : Google AI Studio, Gemini et Genspark, complétés par Claude, Perplexity et nos partenaires souverains AWACLOUD et Onecub.",
+          "Nos propres outils gratuits (Analyseur de photo, Analyseur de CV, Analyseur de mémoire, Alkymya Scan et le Business Game NoNo BanaBa) sont construits et éprouvés avec Gemini via Google AI Studio."
+        ],
+        bullets: [
+          "Google AI Studio (modes Chat, Create, Build) & Gemini : prototypage rapide, analyse multimodale (visuels, PDF, vidéo) et mise en production d'outils métiers et d'agents.",
+          "Genspark AI (Super Agent) : orchestration de recherches multi-sources et production de livrables structurés, illustrée par l'agent SODA utilisé à l'IÉSEG.",
+          "Claude & Perplexity : rédaction structurée, harnais d'agents autonomes et veille documentaire sourcée.",
+          "AWACLOUD & Onecub : RAG local souverain hors ligne sur vos documents (< 1 seconde) et espaces de données conformes RGPD."
+        ],
+        links: [
+          { label: 'Google AI Studio en français : le guide complet', href: '/google-ai-studio/' },
+          { label: 'Formation Gemini (2 h 30 pour vos équipes)', href: '/formation-gemini/' },
+          { label: 'Formation Genspark AI (Super Agent)', href: '/formation-genspark/' },
+          { label: 'Découvrir le studio Alkymya', href: '/studio/' }
         ]
       }
     ]
@@ -178,7 +200,7 @@ export const faqCategories: FAQCategoryData[] = [
           "Diagnostic immédiat : testez votre site gratuitement sur 5 piliers (UX, SEO & GEO, E-E-A-T, sécurité HTTP, RGPD) avec notre outil Alkymya Scan."
         ],
         links: [
-          { label: 'Voir nos études de cas SEO & GEO', href: '/oeuvres/' },
+          { label: 'thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83', href: '/oeuvres/' },
           { label: 'Auditer votre site avec Alkymya Scan', href: '/ressources/analyseurs/analyseur-de-site-web/' }
         ]
       },
@@ -342,13 +364,13 @@ export const faqCategories: FAQCategoryData[] = [
         id: 'equipe-cyril-garnier-alchimistes',
         question: "Qui pilote Alkymya (Cyril Garnier, Léonie Egesipe & Les Alchimistes) ?",
         plainAnswer:
-          "Alkymya est fondé et dirigé par Cyril Garnier (ex-directeur général de SNCF Développement, enseignant en IA en grandes écoles, architecte de croissance et photographe) aux côtés de Léonie Egesipe (co-fondatrice, cheffe de projet digital et directrice artistique Studio Création IA). Le studio rassemble au total six Alchimistes associés complémentaires : Véronique Landereau (Santé & Prévention — AvecLouise), Mariana Didier Laurent (Services à la personne & Assurance — Esperanta Services), Olivier Dion (Data Spaces souverains & RGPD — Onecub) et Kendra Martine (Insertion & Alternance — Objectif Alternance).",
+          "Alkymya est fondé et dirigé par Cyril Garnier (ex-directeur général de SNCF Développement, enseignant en IA en grandes écoles, architecte de croissance et photographe) aux côtés de Léonie Egesipe (co-fondatrice, cheffe de projet digital et directrice artistique Studio Création IA). Le collectif réunit quatre Alchimistes — Cyril Garnier, Léonie Egesipe, Olivier Dion (Data Spaces souverains & RGPD — Onecub) et Kendra Martine (Insertion & Alternance — Objectif Alternance) — ainsi que deux Apprenties Alchimistes : Véronique Landereau (Santé & Prévention — AvecLouise) et Mariana Didier Laurent (Services à la personne & Assurance — Esperanta Services).",
         paragraphs: [
           "Alkymya est dirigé par Cyril Garnier (fondateur, ex-DG de SNCF Développement, enseignant en IA en grandes écoles, conseil de dirigeants et photographe) et Léonie Egesipe (co-fondatrice, cheffe de projet digital, directrice artistique IA et co-animatrice de New Business MVP).",
-          "Autour du studio interviennent quatre Alchimistes associés experts de leurs secteurs : Véronique Landereau (AvecLouise), Mariana Didier Laurent (Esperanta Services), Olivier Dion (Onecub) et Kendra Martine (Objectif Alternance)."
+          "Autour des co-fondateurs interviennent deux Alchimistes associés experts de leurs secteurs — Olivier Dion (Onecub) et Kendra Martine (Objectif Alternance) — ainsi que deux Apprenties Alchimistes : Véronique Landereau (AvecLouise) et Mariana Didier Laurent (Esperanta Services)."
         ],
         links: [
-          { label: 'Consulter les profils des 6 Alchimistes', href: '/alchimistes/' }
+          { label: 'Consulter les profils du collectif Alkymya', href: '/alchimistes/' }
         ]
       },
       {
@@ -360,7 +382,7 @@ export const faqCategories: FAQCategoryData[] = [
           "Métropolia est un projet pédagogique et créatif sous forme de dystopie cyberpunk co-conçu par Léonie Egesipe (scénario et direction artistique) et Cyril Garnier. La série suit la dualité de LEONIE & LEONIA dans un univers inspiré de Fritz Lang, démontrant concrètement la maîtrise de la direction artistique photo, vidéo et audio augmentée par l'IA."
         ],
         links: [
-          { label: 'Voir Métropolia dans Nos Œuvres', href: '/oeuvres/#creation-artistique' }
+          { label: 'Voir Métropolia avec thelittle77, thelittle75 et thelittle83', href: '/oeuvres/#creation-artistique' }
         ]
       }
     ]

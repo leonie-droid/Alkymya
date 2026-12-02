@@ -84,7 +84,7 @@ export default function Ressources() {
 
           <h1 className="font-light text-[2.2rem] sm:text-[2.65rem] leading-[1.2] mb-5 text-white">
             Ressources IA d’Alkymya :<br />
-            <strong className="font-medium text-white">études terrain, outils ouverts &amp; simulation.</strong>
+            <strong className="font-medium text-white">études terrain, outils ouverts &amp; simulation</strong>
           </h1>
 
           <p className="text-[1.04rem] text-white/80 max-w-[660px] mx-auto leading-[1.7] font-light mb-8">

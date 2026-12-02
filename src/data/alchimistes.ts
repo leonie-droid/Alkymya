@@ -16,6 +16,8 @@ export interface AlchimisteProfile {
   id: string;
   anchor: string;
   name: string;
+  status: 'alchimiste' | 'apprenti';
+  badgeLabel: string;
   role: string;
   kicker: string;
   seoTitle: string;
@@ -49,6 +51,8 @@ export const alchimistes: AlchimisteProfile[] = [
     id: "cyril-garnier",
     anchor: "#cyril-garnier",
     name: "Cyril Garnier",
+    status: "alchimiste",
+    badgeLabel: "L'Alchimiste",
     role: "Directeur Associé",
     kicker: "Directeur Associé & Fondateur",
     seoTitle: "Cyril Garnier — Directeur Associé & Expert IA | Alkymya",
@@ -98,6 +102,8 @@ export const alchimistes: AlchimisteProfile[] = [
     id: "leonie-egesipe",
     anchor: "#leonie-egesipe",
     name: "Léonie Egesipe",
+    status: "alchimiste",
+    badgeLabel: "L'Alchimiste",
     role: "Chef de Projet Digital",
     kicker: "Co-Fondatrice & Directrice Artistique IA",
     seoTitle: "Léonie Egesipe — Directrice Artistique IA | Alkymya",
@@ -138,10 +144,12 @@ export const alchimistes: AlchimisteProfile[] = [
     id: "veronique-landereau",
     anchor: "#veronique-landereau",
     name: "Véronique Landereau",
-    role: "Alchimiste associée — Santé, Prévention & Innovation",
-    kicker: "Alchimiste associée, Santé",
+    status: "apprenti",
+    badgeLabel: "Apprentie Alchimiste",
+    role: "Apprentie Alchimiste — Santé, Prévention & Innovation",
+    kicker: "Apprentie Alchimiste, Santé",
     seoTitle: "Véronique Landereau — Santé & Innovation IA | Alkymya",
-    seoDescription: "Véronique Landereau, Alchimiste associée Santé chez Alkymya et fondatrice d'AvecLouise : prévention, maintien à domicile et accompagnement des aidants.",
+    seoDescription: "Véronique Landereau, Apprentie Alchimiste Santé chez Alkymya et fondatrice d'AvecLouise : prévention, maintien à domicile et accompagnement des aidants.",
     knowsAbout: [
       "Santé",
       "Prévention",
@@ -163,25 +171,27 @@ export const alchimistes: AlchimisteProfile[] = [
     quote: "Les technologies ne prennent véritablement leur sens que lorsqu'elles sont portées par des femmes et des hommes capables de créer de la confiance et du lien.",
     image: "https://res.cloudinary.com/dokzioyu4/image/upload/v1792763449/1792401247516_ussqzm.png",
     socials: {
-      linkedin: "https://www.linkedin.com/in/veronique-landereau-97729a59/",
+      linkedin: "https://www.linkedin.com/in/veronique-landreau-97729a59/",
       mail: ""
     },
     works: [
       { label: "AvecLouise", url: "https://aveclouise.fr/" },
       { label: "Prévention & parcours de soins", url: "https://aveclouise.fr/" },
       { label: "Maintien à domicile & aidants", url: "https://aveclouise.fr/" },
-      { label: "MedTech & dispositifs médicaux", url: "https://www.linkedin.com/in/veronique-landereau-97729a59/" },
-      { label: "Financement de l'innovation santé", url: "https://www.linkedin.com/in/veronique-landereau-97729a59/" }
+      { label: "MedTech & dispositifs médicaux", url: "https://www.linkedin.com/in/veronique-landreau-97729a59/" },
+      { label: "Financement de l'innovation santé", url: "https://www.linkedin.com/in/veronique-landreau-97729a59/" }
     ]
   },
   {
     id: "mariana-didier-laurent",
     anchor: "#mariana-didier-laurent",
     name: "Mariana Didier Laurent",
-    role: "Alchimiste associée — Services à la personne & Autonomie",
-    kicker: "Alchimiste associée, Services à la personne",
+    status: "apprenti",
+    badgeLabel: "Apprentie Alchimiste",
+    role: "Apprentie Alchimiste — Services à la personne & Autonomie",
+    kicker: "Apprentie Alchimiste, Services à la personne",
     seoTitle: "Mariana Didier Laurent — Services & Autonomie | Alkymya",
-    seoDescription: "Mariana Didier Laurent, Alchimiste associée Alkymya et présidente d'Esperanta Services : aide à domicile, gestion des risques et entrepreneuriat.",
+    seoDescription: "Mariana Didier Laurent, Apprentie Alchimiste Alkymya et présidente d'Esperanta Services : aide à domicile, gestion des risques et entrepreneuriat.",
     knowsAbout: [
       "Assurance IARD",
       "Courtage",
@@ -219,6 +229,8 @@ export const alchimistes: AlchimisteProfile[] = [
     id: "olivier-dion",
     anchor: "#olivier-dion",
     name: "Olivier Dion",
+    status: "alchimiste",
+    badgeLabel: "L'Alchimiste",
     role: "Fondateur de Onecub & Expert Data",
     kicker: "Expert Data & Espaces de Données",
     seoTitle: "Olivier Dion — Expert Data & Onecub | Alkymya",
@@ -260,6 +272,8 @@ export const alchimistes: AlchimisteProfile[] = [
     id: "kendra-martine",
     anchor: "#kendra-martine",
     name: "Kendra Martine",
+    status: "alchimiste",
+    badgeLabel: "L'Alchimiste",
     role: "Fondatrice d'Objectif Alternance & Formatrice",
     kicker: "Partenaire Alternance & Formatrice",
     seoTitle: "Kendra Martine — Objectif Alternance | Alkymya",

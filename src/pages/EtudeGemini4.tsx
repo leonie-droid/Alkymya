@@ -424,6 +424,20 @@ export default function EtudeGemini4() {
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <Link
+              to="/google-ai-studio/"
+              className="inline-flex items-center justify-center gap-2 bg-[#1F4F6E] hover:bg-[#02ADAB] text-white text-[0.9rem] font-medium py-3 px-6 rounded-[8px] transition-colors"
+            >
+              <span>Guide Google AI Studio en français</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              to="/ateliers/"
+              className="inline-flex items-center justify-center gap-2 bg-[#f4f6f9] hover:bg-[#e7ecf2] text-[#1F4F6E] text-[0.9rem] font-medium py-3 px-6 rounded-[8px] transition-colors"
+            >
+              <span>Nos ateliers sur Google AI Studio et Gemini</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
               to="/ressources/etudes/"
               className="inline-flex items-center justify-center gap-2 bg-[#f4f6f9] hover:bg-[#e7ecf2] text-[#1F4F6E] text-[0.9rem] font-medium py-3 px-6 rounded-[8px] transition-colors"
             >

@@ -126,7 +126,7 @@ export default function BusinessGame() {
           </div>
 
           <div className="lg:col-span-4 flex justify-center">
-            <div className="w-[230px] aspect-[9/16] rounded-[14px] overflow-hidden border border-white/15 shadow-2xl bg-[#16384e]">
+            <div className="max-w-[260px] rounded-[14px] overflow-hidden border border-white/15 shadow-2xl bg-[#0f293a] flex items-center justify-center">
               <video
                 src={VIDEO_URL}
                 muted
@@ -135,7 +135,7 @@ export default function BusinessGame() {
                 playsInline
                 controls
                 title="Teaser Business Game NoNo BanaBa"
-                className="w-full h-full object-cover"
+                className="w-full h-auto max-h-[440px] object-contain block"
               />
             </div>
           </div>
@@ -180,8 +180,8 @@ export default function BusinessGame() {
               },
               {
                 icon: GraduationCap,
-                title: '4. Production augmentée par l’IA & soutenance',
-                text: "Mobilisation critique d'assistants IA pour prototyper des campagnes, tester des messages et défendre la stratégie devant un jury d'alchimistes en temps contraint."
+                title: '4. Production augmentée avec Gemini & Google AI Studio',
+                text: "Mobilisation critique de Gemini et Google AI Studio pour prototyper des campagnes, tester des messages et défendre la stratégie devant un jury d'alchimistes en temps contraint."
               }
             ].map((item) => {
               const Icon = item.icon;
@@ -244,7 +244,7 @@ export default function BusinessGame() {
               <ol className="space-y-2.5 text-[0.92rem] text-white/85 list-decimal pl-5 leading-[1.6]">
                 <li>Brief de lancement et prise en main de l'environnement NoNo BanaBa (45 min).</li>
                 <li>Diagnostic data et définition de la stratégie marque / acquisition par équipes (1h30).</li>
-                <li>Sprint de production IA et résolution d'aléas de marché en temps réel (2h).</li>
+                <li>Sprint de production avec Gemini &amp; Google AI Studio et aléas de marché en temps réel (2h).</li>
                 <li>Pitch de comité de direction et débriefing critique avec les alchimistes (1h).</li>
               </ol>
             </div>
@@ -273,17 +273,17 @@ export default function BusinessGame() {
         {/* Liens transverses */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <Link
-            to="/ressources/etudes/generation-ia-2026/"
+            to="/google-ai-studio/"
             className="flex items-center justify-between gap-2 p-4 rounded-[10px] bg-white shadow-[0_2px_10px_rgba(31,79,110,0.06)] text-sm font-medium text-[#1F4F6E] hover:text-[#C06721]"
           >
-            <span>Étude Génération IA 2026 (TikTok &amp; Gen Z)</span>
+            <span>Guide Google AI Studio en français</span>
             <ArrowRight className="w-4 h-4 shrink-0" />
           </Link>
           <Link
-            to="/partenaires/ecoles/"
+            to="/utiliser-gemini-formateur/"
             className="flex items-center justify-between gap-2 p-4 rounded-[10px] bg-white shadow-[0_2px_10px_rgba(31,79,110,0.06)] text-sm font-medium text-[#1F4F6E] hover:text-[#C06721]"
           >
-            <span>Nos 7 partenaires École</span>
+            <span>Utiliser Gemini pour former &amp; évaluer</span>
             <ArrowRight className="w-4 h-4 shrink-0" />
           </Link>
           <Link

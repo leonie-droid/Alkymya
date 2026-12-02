@@ -28,6 +28,58 @@ export default function Ateliers() {
     }
   };
 
+  const ateliersStructuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: 'Ateliers IA pratiques et formation IA en entreprise',
+    description:
+      "Ateliers IA pratiques (Valorisation d'archives, Création d'agent IA métier, New Business MVP, Audit Capital IA) et Formation Core IA 14h éligible OPCO via nos partenaires certifiés Qualiopi.",
+    url: 'https://alkymya.co/ateliers/',
+    inLanguage: 'fr-FR',
+    provider: { '@id': 'https://alkymya.co/#organization' },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: "Valorisation d'archives photo et vidéo en ligne",
+        price: '1500',
+        priceCurrency: 'EUR',
+        url: 'https://alkymya.co/ateliers/#individuels',
+        availability: 'https://schema.org/InStock'
+      },
+      {
+        '@type': 'Offer',
+        name: 'Créer son agent IA métier sur mesure',
+        price: '2000',
+        priceCurrency: 'EUR',
+        url: 'https://alkymya.co/ateliers/#individuels',
+        description: 'À partir de 2 000 € HT sur devis selon périmètre'
+      },
+      {
+        '@type': 'Offer',
+        name: 'New Business MVP (programme 6 mois)',
+        price: '3000',
+        priceCurrency: 'EUR',
+        url: 'https://alkymya.co/newbusiness/',
+        description: '500 € HT / mois sur 6 mois (ou 200 € / mois tarif fondateur dédié)'
+      },
+      {
+        '@type': 'Offer',
+        name: 'Audit IA PME (Capital IA) & feuille de route',
+        price: '3000',
+        priceCurrency: 'EUR',
+        url: 'https://alkymya.co/ateliers/#individuels',
+        description: '3 000 à 5 000 € HT selon périmètre'
+      },
+      {
+        '@type': 'Offer',
+        name: 'Formation Gemini & Google AI Studio (2 h 30 intra-entreprise)',
+        price: '1500',
+        priceCurrency: 'EUR',
+        url: 'https://alkymya.co/formation-gemini/'
+      }
+    ]
+  };
+
   return (
     <div className="bg-[#f4f6f9] text-[#1F4F6E] min-h-screen font-['Roboto',sans-serif] selection:bg-[#C06721] selection:text-white">
       <SEO
@@ -36,6 +88,7 @@ export default function Ateliers() {
         canonicalPath="/ateliers"
         ogImage="https://alkymya.co/og-ateliers.jpg"
         type="Course"
+        structuredData={ateliersStructuredData}
       />
 
       {/* HERO — Exact Maquette */}
@@ -45,8 +98,8 @@ export default function Ateliers() {
             Atelier IA pratique &amp; formation IA entreprise
           </p>
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Atelier IA pratique &amp; formation en entreprise :<br />
-            <strong className="font-medium text-white">repartez avec du réel.</strong>
+            Ateliers IA pratiques et{' '}
+            <strong className="font-medium text-white">formation IA en entreprise</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[620px] mx-auto leading-[1.7] font-light">
             Formation IA finançable OPCO via nos partenaires certifiés Qualiopi, audit IA PME (Capital IA), créer son agent IA métier, valorisation d'archives photo et vidéo et conformité IA Act sans slides théoriques.
@@ -444,6 +497,52 @@ export default function Ateliers() {
           </div>
         </div>
       </div>
+
+      {/* NOS ATELIERS SUR GOOGLE AI STUDIO ET GEMINI */}
+      <section className="max-w-[1100px] mx-auto py-[64px] px-6">
+        <div className="bg-white rounded-[14px] p-7 sm:p-10 shadow-[0_2px_16px_rgba(31,79,110,0.08)]">
+          <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2 font-medium">
+            Google AI Studio · Gemini · Genspark AI
+          </p>
+          <h2 className="text-[1.75rem] sm:text-[1.95rem] font-light text-[#1F4F6E] mb-3">
+            Nos ateliers sur <strong className="font-medium">Google AI Studio et Gemini</strong>
+          </h2>
+          <p className="text-[1rem] text-[#4a6a80] leading-[1.7] max-w-[740px] mb-6">
+            Au-delà du tronc commun Core IA (14 h), le studio anime des sessions ciblées de 2 h 30 pour prendre en main Google AI Studio (modes Chat, Create, Build), maîtriser Gemini sur vos propres dossiers ou déployer des livrables multi-sources avec Genspark AI.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <Link
+              to="/formation-gemini/"
+              className="p-4 rounded-[10px] bg-[#f4f6f9] hover:bg-[#1F4F6E] text-[#1F4F6E] hover:text-white transition-colors flex flex-col justify-between gap-2"
+            >
+              <span className="font-medium text-sm">Formation Gemini (2 h 30 pour vos équipes)</span>
+              <span className="text-xs opacity-75">De la demande au livrable, en une session →</span>
+            </Link>
+            <Link
+              to="/google-ai-studio/"
+              className="p-4 rounded-[10px] bg-[#f4f6f9] hover:bg-[#1F4F6E] text-[#1F4F6E] hover:text-white transition-colors flex flex-col justify-between gap-2"
+            >
+              <span className="font-medium text-sm">Guide Google AI Studio en français</span>
+              <span className="text-xs opacity-75">Modes Chat/Create/Build, quotas &amp; clé API →</span>
+            </Link>
+            <Link
+              to="/ressources/etudes/interview-gemini-4/"
+              className="p-4 rounded-[10px] bg-[#f4f6f9] hover:bg-[#1F4F6E] text-[#1F4F6E] hover:text-white transition-colors flex flex-col justify-between gap-2"
+            >
+              <span className="font-medium text-sm">Retour terrain Gemini 4 &amp; Google AI Studio (V9)</span>
+              <span className="text-xs opacity-75">Retours d’expérience &amp; benchmarks DeepMind →</span>
+            </Link>
+            <Link
+              to="/studio/"
+              className="p-4 rounded-[10px] bg-[#f4f6f9] hover:bg-[#1F4F6E] text-[#1F4F6E] hover:text-white transition-colors flex flex-col justify-between gap-2"
+            >
+              <span className="font-medium text-sm">Découvrir le studio Alkymya</span>
+              <span className="text-xs opacity-75">Six praticiens, quatre outils construits →</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       {/* SÉPARATEUR */}
       <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1100px] md:mx-auto" />

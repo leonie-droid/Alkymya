@@ -43,9 +43,9 @@ export const routes: RouteData[] = [
     path: '/',
     title: "Formation IA en entreprise en Île-de-France — Alkymya",
     description: "Alkymya, studio d'expertise et de création IA : ateliers IA finançables OPCO via nos partenaires certifiés Qualiopi, agents IA et accompagnement.",
-    h1: "Déployez l'intelligence artificielle au service de vos équipes.",
+    h1: "Le studio qui forme vos équipes à l'IA et construit leurs agents",
     ogImage: "https://alkymya.co/og-image.jpg",
-    lastmod: "2026-11-15",
+    lastmod: "2026-12-01",
     schemaType: "WebPage",
     images: [
       {
@@ -77,7 +77,7 @@ export const routes: RouteData[] = [
           h2: "Accompagnement intelligence artificielle en trois piliers",
           paragraphs: [
             "Alkymya, studio d'expertise et de création IA, guide les dirigeants, équipes métiers et étudiants à travers trois axes complémentaires : Explorer les technologies d'IA générative, Transformer les processus quotidiens avec des prototypes fonctionnels, et Partager les compétences clés pour une autonomie durable.",
-            "Chaque intervention privilégie la pratique immédiate sur les outils de travail réels de l'entreprise : rédaction structurée, automatisation documentaire, agents autonomes connectés au CRM et déploiement de sites éditoriaux visibles sur Google et dans Google AI Overviews."
+            "Chaque intervention privilégie la pratique immédiate sur les outils de travail réels de l'entreprise : Google AI Studio, Gemini, Genspark, rédaction structurée, automatisation documentaire, agents autonomes connectés au CRM et déploiement de sites éditoriaux visibles sur Google et dans Google AI Overviews."
           ],
           listItems: [
             "Explorer : ateliers d'acculturation, veille SEO IA et analyse des cas d'usage rentables par service.",
@@ -86,14 +86,27 @@ export const routes: RouteData[] = [
           ]
         },
         {
+          h2: "Ce que le studio a construit",
+          paragraphs: [
+            "Au-delà du conseil et des ateliers, le studio Alkymya conçoit et maintient quatre analyseurs gratuits construits avec Gemini via Google AI Studio et accessibles sans inscription sur nos sous-domaines dédiés, ainsi que trois médias éditoriaux en production (thelittle77, thelittle75 et thelittle83).",
+            "Chaque outil est documenté avec ses limites, son mode d'emploi et ses règles strictes de confidentialité sur notre site."
+          ],
+          listItems: [
+            "Analyseur de photo (analyseurdephoto.alkymya.co) : critique de cadrage, lumière et génération de textes alternatifs (alt) SEO.",
+            "Analyseur de CV (analysercvpro.alkymya.co), en partenariat avec Kendra Martine d'Objectif Alternance : adéquation CV / offre cible.",
+            "Analyseur de mémoire (analyseurdememoire.alkymya.co) : pré-lecture méthodologique et cohérence de soutenance.",
+            "Alkymya Scan — Analyseur de site web (scan.alkymya.co) : audit technique 360° UX, SEO/GEO, E-E-A-T, sécurité HTTP et RGPD."
+          ]
+        },
+        {
           h2: "Ce que vous repartez avec et nos trois formats d'intervention",
           paragraphs: [
             "Nous intervenons directement dans vos locaux en Seine-et-Marne, à Paris et partout en Île-de-France, ou en classe virtuelle synchrone. Chaque participant repart avec des prompts métiers testés sur ses propres dossiers, des agents IA opérationnels et un protocole de conformité IA Act.",
-            "Nos résultats ne sont pas théoriques : nos trois études de cas éditoriales en production (thelittle77.fr, thelittle75.fr et thelittle83.fr) totalisent 387 URLs indexables et plus de 279 000 mots publiés sans publicité ni achat de liens."
+            "Nos résultats ne sont pas théoriques : nos trois études de cas éditoriales en production (thelittle77.fr, thelittle75.fr et thelittle83.fr) totalisent 387 URLs indexables et plus de 279 000 mots publiés sans publicité ni achat de liens (dont thelittle77 : 346 URL et 12 063 impressions Google)."
           ],
           listItems: [
             "Formation Core IA (14h en 4 demi-journées) : portée avec notre partenaire certifié Qualiopi INATEC, éligible OPCO jusqu'à 100 %, pour maîtriser le prompt engineering, la création de contenus et les premiers workflows.",
-            "Ateliers spécialisés (3h30) : création de 3 agents IA métiers autonomes, application web interne no-code connectée à Gemini/GPT ou audit de conformité IA Act.",
+            "Ateliers spécialisés (3h30) : création de 3 agents IA métiers autonomes, application web interne no-code avec Google AI Studio et Gemini ou audit de conformité IA Act.",
             "New Business MVP (6 mois à 200 € / mois) : accompagnement en binôme par Cyril Garnier et Léonie Egesipe pour valider votre offre auprès de vrais clients avant d'investir."
           ]
         },
@@ -101,12 +114,15 @@ export const routes: RouteData[] = [
           h2: "Ancrage en Île-de-France et impact pédagogique",
           paragraphs: [
             "Présent en Île-de-France et partout en France, Alkymya collabore avec les PME, les grands groupes (SNCF, Fondation GRDF, Morning) et les grandes écoles (HETIC, Ynov Campus, IÉSEG, CFA Itis, Paris École de Management).",
-            "Plus de 450 professionnels et étudiants ont déjà suivi nos programmes, avec un taux de recommandation de 99,3 % sur nos ateliers pratiques."
+            "Plus de 450 professionnels et étudiants ont déjà suivi nos programmes, avec un taux de recommandation de 99,3 % sur nos ateliers pratiques et 11 avis Google notés 5,0/5."
           ]
         }
       ],
       internalLinks: [
-        { href: "/oeuvres/", label: "Voir nos trois études de cas éditoriales (thelittle77, 75, 83)" },
+        { href: "/studio/", label: "Le studio Alkymya : six praticiens, quatre outils, un territoire" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (avec thelittle75 et thelittle83)" },
         { href: "/ateliers/", label: "Découvrir nos ateliers et formations IA (OPCO via partenaires Qualiopi)" },
         { href: "/newbusiness/", label: "Rejoindre le programme New Business MVP" },
         { href: "/alchimistes/", label: "Rencontrer les fondateurs d'Alkymya" },
@@ -116,29 +132,29 @@ export const routes: RouteData[] = [
   },
   {
     path: '/ia',
-    title: "Génération IA : une génération, de nouveaux usages | Alkymya",
-    description: "Comment les étudiants intègrent-ils l'IA ? Trois années d'enquête (2024-2026) auprès de 1 082 étudiants : pratiques, attentes et inquiétudes.",
-    h1: "Génération IA : une génération, de nouveaux usages",
+    title: "Générateur d'idées IA : 4 démonstrateurs gratuits — Alkymya",
+    description: "Quatre démonstrateurs gratuits développés avec Gemini et Google AI Studio pour éprouver une hypothèse, tester des personas et explorer notre observatoire IA.",
+    h1: "Le Générateur d'Idées : quatre démonstrateurs pour éprouver une hypothèse",
     ogImage: "https://alkymya.co/og-ia.jpg",
-    lastmod: "2026-11-16",
+    lastmod: "2026-12-01",
     schemaType: "WebApplication",
     images: [
       {
         src: "https://res.cloudinary.com/dokzioyu4/image/upload/v1777491204/Capture_GENERATION_IA_lrxvdx.png",
-        alt: "Étude Génération IA et création d'agents IA sur mesure par le studio création IA Alkymya",
+        alt: "Démonstrateurs Génération IA et création d'agents IA avec Gemini et Google AI Studio",
         width: 1000,
         height: 620,
-        caption: "Méthodologie Génération IA 2024-2026 — Enquêtes et personas"
+        caption: "Le Générateur d'Idées Alkymya — Quatre démonstrateurs éprouvés avec Gemini et Google AI Studio"
       }
     ],
     content: {
-      leadParagraph: "Comment les étudiants intègrent-ils l’IA dans leurs études et leur quotidien ? Trois années d’enquête, de 2024 à 2026, auprès de 1 082 étudiants pour comprendre leurs pratiques, leurs attentes et leurs inquiétudes.",
+      leadParagraph: "Quatre démonstrateurs interactifs construits par Alkymya avec Gemini et Google AI Studio pour éprouver une hypothèse produit, simuler cinq personas étudiants documentés et tester la solidité d'une idée avant d'investir.",
       sections: [
         {
           h2: "À qui s'adresse notre studio création IA et Générateur d'Idées ?",
           paragraphs: [
             "Cette suite d'outils d'idéation s'adresse en priorité aux dirigeants d'entreprise, directeurs de l'innovation, chefs de produit, consultants en stratégie et étudiants des grandes écoles qui souhaitent dépasser les simples requêtes génériques pour éprouver de vraies hypothèses de marché.",
-            "Que vous soyez en phase de cadrage d'un nouveau produit numérique, à la recherche de personas clients documentés ou en quête de cas d'usage opérationnels pour vos équipes métiers, le Générateur IA offre un cadre interactif rigoureux, sans jargon superflu et immédiatement mobilisable."
+            "Propulsés par Gemini et Google AI Studio (modes Chat, Create et Build), ces démonstrateurs permettent de passer d'une intuition brute à un cadrage structuré et confronté au réel en quelques minutes."
           ],
           listItems: [
             "Dirigeants et entrepreneurs : tester l'appétence d'un segment de marché et identifier les fonctionnalités indispensables avant tout investissement.",
@@ -149,13 +165,13 @@ export const routes: RouteData[] = [
         {
           h2: "Que livre concrètement cette suite de démonstrateurs ?",
           paragraphs: [
-            "Le Générateur IA n'est pas un concept théorique : c'est un ensemble d'applications concrètes connectées aux modèles de langage les plus avancés du marché (Google Gemini et OpenAI GPT), calibrés avec nos propres bibliothèques de contraintes métiers.",
+            "Le Générateur IA n'est pas un concept théorique : c'est un ensemble de quatre démonstrateurs concrets construits avec Gemini via Google AI Studio et calibrés avec nos propres bibliothèques de contraintes métiers.",
             "En naviguant dans l'outil, vous accédez à des livrables exploitables immédiatement pour nourrir vos réunions stratégiques ou vos dossiers de cadrage."
           ],
           listItems: [
             "Simulateur de personas interactif : cinq profils types d'usagers de l'IA (explorateur engagé, usager pragmatique, apprentis connectés, designers créatifs, observateurs prudents) avec scénarios vidéo et fiches de comportement.",
-            "Moteurs de prompts avancés : formulaires guidés pour générer des propositions de valeur, des matrices de risques et des scripts de pitch.",
-            "Rapport prospectif téléchargeable : accès direct à notre étude exclusive « Génération IA 2026 » analysant les mutations technologiques et organisationnelles à venir.",
+            "Moteurs de prompts avancés sous Gemini et Google AI Studio : formulaires guidés pour générer des propositions de valeur, des matrices de risques et des scripts de pitch.",
+            "Rapport prospectif relié à nos données : accès direct à notre étude complète Génération IA 2024 → 2026 (1 082 étudiants).",
             "Quiz d'auto-évaluation : outil de diagnostic interactif pour situer la maturité IA de vos collaborateurs et de vos processus."
           ]
         },
@@ -163,28 +179,30 @@ export const routes: RouteData[] = [
           h2: "Comment se déroule l'expérimentation d'un cas d'usage ?",
           paragraphs: [
             "L'utilisation du Générateur IA suit une méthodologie en trois étapes éprouvée lors de nos interventions en entreprise : observation, confrontation et synthèse opérationnelle.",
-            "Vous commencez par choisir une problématique métier précise (par exemple la qualification automatisée de prospects ou la génération de synthèses documentaires). L'outil sollicite alors des agents spécialisés qui confrontent votre idée à des contraintes réalistes de budget, de conformité RGPD et d'adoption utilisateur. En moins de dix minutes, vous obtenez une vue panoramique des forces et des angles morts de votre initiative."
+            "Vous commencez par choisir une problématique métier précise (par exemple la qualification automatisée de prospects ou la génération de synthèses documentaires). L'outil sollicite alors des agents spécialisés bâtis avec Gemini et Google AI Studio qui confrontent votre idée à des contraintes réalistes de budget, de conformité RGPD et d'adoption utilisateur."
           ]
         },
         {
           h2: "Ce que change l'idéation assistée par IA pour vos équipes",
           paragraphs: [
             "Dans la plupart des organisations, passer de l'idée au premier cadrage demande entre trois et six semaines de réunions préparatoires. Grâce à l'ingénierie de prompt contextualisée développée par Alkymya, ce délai est ramené à quelques heures.",
-            "Ce gain de temps ne se fait jamais au détriment de la rigueur : l'intelligence artificielle est paramétrée pour agir comme un contradicteur exigeant, qui pointe les failles du modèle économique plutôt que de valider passivement des hypothèses complaisantes. Vos équipes abordent ensuite leurs ateliers de prototypage avec une vision lucide et argumentée."
+            "Ce gain de temps ne se fait jamais au détriment de la rigueur : Gemini est paramétré comme un contradicteur exigeant qui pointe les failles du modèle économique plutôt que de valider passivement des hypothèses complaisantes."
           ]
         },
         {
           h2: "Preuves de terrain et retours d'expérience vérifiables",
           paragraphs: [
             "Les démonstrateurs présentés sur cette page ont été testés et enrichis auprès de plus de 450 professionnels et étudiants issus d'écoles reconnues comme HETIC, Ynov Campus, IÉSEG et CFA Itis.",
-            "Sur nos médias de territoire comme TheLittle77, l'agent d'analyse de marché adossé à cette technologie a produit plus de 400 simulations de personas documentés en moins de dix minutes, permettant de calibrer la ligne éditoriale sans mobiliser des semaines d'enquêtes terrain préalables."
+            "Sur nos médias de territoire comme thelittle77 (346 URL, 12 063 impressions), l'agent d'analyse de marché adossé à cette technologie a produit plus de 400 simulations de personas documentés en moins de dix minutes."
           ]
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : modes Chat, Create et Build" },
+        { href: "/studio/", label: "Découvrir le studio Alkymya et nos quatre analyseurs" },
+        { href: "/ressources/etudes/generation-ia-2026/", label: "Étude Génération IA 2024 → 2026 (1 082 étudiants)" },
+        { href: "/oeuvres/", label: "thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83" },
         { href: "/ateliers/", label: "Créer vos propres agents IA en atelier" },
-        { href: "/oeuvres/", label: "Voir nos réalisations réelles et mesurables" },
-        { href: "/ressources/", label: "Consulter nos guides et méthodologies IA" },
         { href: "/contact/", label: "Demander une démonstration privée" }
       ]
     }
@@ -195,7 +213,7 @@ export const routes: RouteData[] = [
     description: "Trois études de cas mesurées (thelittle77, 75 et 83), agents IA autonomes en production et direction artistique IA par Alkymya en France.",
     ogTitle: "Études de cas SEO, IA & création éditoriale — Alkymya",
     ogDescription: "Trois études de cas mesurées (thelittle77, 75 et 83), agents IA autonomes en production et direction artistique IA par Alkymya en France.",
-    h1: "Études de cas SEO, agents IA & création éditoriale.",
+    h1: "Études de cas SEO, agents IA & création éditoriale",
     ogImage: "https://alkymya.co/og-oeuvres.jpg",
     lastmod: "2026-11-15",
     schemaType: "CollectionPage",
@@ -400,9 +418,9 @@ export const routes: RouteData[] = [
     path: '/ateliers',
     title: "Ateliers IA pour équipes en Île-de-France — Alkymya",
     description: "Ateliers IA pratiques en Île-de-France : formation IA finançable OPCO via partenaires certifiés Qualiopi, agents IA métiers et conformité IA Act.",
-    h1: "Atelier IA pratique & formation IA en entreprise.",
+    h1: "Ateliers IA pratiques et formation IA en entreprise",
     ogImage: "https://alkymya.co/og-ateliers.jpg",
-    lastmod: "2026-11-15",
+    lastmod: "2026-12-01",
     schemaType: "Course",
     content: {
       leadParagraph: "Ateliers IA pour équipes en Île-de-France avec Alkymya, studio d'expertise et de création IA : formations IA finançables OPCO via nos partenaires certifiés Qualiopi (tels qu'INATEC), audit Capital IA et création d'agents IA métiers.",
@@ -420,6 +438,18 @@ export const routes: RouteData[] = [
           ]
         },
         {
+          h2: "Nos ateliers sur Google AI Studio et Gemini",
+          paragraphs: [
+            "En complément de notre programme Core IA de 14 heures, nous animons des sessions dédiées sur Google AI Studio (modes Chat, Create, Build), Gemini et Genspark afin de permettre à vos équipes de prototyper sans code des analyseurs internes, flux documentaires multimodaux et agents métiers.",
+            "Nos retours terrain sont documentés en accès libre dans notre Interview Gemini 4 (retour d'expérience d'enseignant en IA, version V9) et mis en œuvre chaque jour dans nos quatre analyseurs gratuits."
+          ],
+          listItems: [
+            "Formation Gemini (2 h 30 — en une session) : de la demande au livrable professionnel vérifié en équipe.",
+            "Atelier Google AI Studio (modes Chat, Create, Build) : construire une première application métier sans équipe dev.",
+            "Formation Genspark AI (2 h 30) : piloter le Super Agent de recherche et structurer des livrables sourcés."
+          ]
+        },
+        {
           h2: "Ce qui vous est concrètement livré à l'issue de chaque module",
           paragraphs: [
             "Contrairement aux formations magistrales classiques où l'on se contente de diapositives théoriques, nos ateliers reposent sur une règle simple : vous repartez avec des actifs numériques tangibles, testés et fonctionnels dès le lendemain matin.",
@@ -427,8 +457,8 @@ export const routes: RouteData[] = [
           ],
           listItems: [
             "Formation Core IA (14h) : bibliothèque de prompts maîtres prêts à l'emploi, guides pas-à-pas de prompt engineering, supports complets, attestation de fin de formation (via nos partenaires certifiés Qualiopi) et suivi post-formation pendant 1 mois.",
-            "Option A — Agents IA (3h30) : conception et déploiement effectif de 3 agents intelligents autonomes connectés à Slack, Notion ou CRM, scénarios Make/Zapier exportables et documentation technique.",
-            "Option B — App No-Code (3h30) : une application web interne déployée sur URL sécurisée, interconnectée aux API de Google Gemini ou OpenAI GPT, avec formation à l'administration.",
+            "Option A — Agents IA (3h30, 500 € HT) : conception et déploiement effectif de 3 agents intelligents autonomes connectés à Slack, Notion ou CRM, scénarios Make/Zapier exportables et documentation technique.",
+            "Option B — App No-Code (3h30, 500 € HT) : une application web interne déployée sur URL sécurisée, interconnectée aux API de Google Gemini ou OpenAI GPT, avec formation à l'administration.",
             "Option C — Éthique & IA Act (3h30) : matrice d'audit de conformité réglementaire, grille de classification des risques et protocole de sécurisation des données d'entreprise."
           ]
         },
@@ -455,8 +485,12 @@ export const routes: RouteData[] = [
         }
       ],
       internalLinks: [
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ressources/etudes/interview-gemini-4/", label: "Lire l'Interview Gemini 4 (retour d'expérience d'enseignant IA)" },
+        { href: "/studio/", label: "Découvrir le studio Alkymya" },
         { href: "/newbusiness/", label: "Découvrir le programme New Business MVP" },
-        { href: "/oeuvres/", label: "Voir nos réalisations concrètes en IA" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
         { href: "/faq/", label: "Consulter les réponses sur les financements OPCO" },
         { href: "/contact/", label: "Demander un devis de formation pour votre équipe" }
       ]
@@ -466,7 +500,7 @@ export const routes: RouteData[] = [
     path: '/ressources',
     title: "Ressources IA, Études & Analyseurs Gratuits | Alkymya",
     description: "Découvrez nos 5 études (Génération IA 2024–2026, Gemini 4, Doctrine IAG), 4 analyseurs IA gratuits, Business Game NoNo BanaBa et outils.",
-    h1: "Ressources IA, études et outils gratuits en production.",
+    h1: "Ressources IA, études et outils gratuits en production",
     ogImage: "https://alkymya.co/og-ressources.jpg",
     lastmod: "2026-11-24",
     schemaType: "CollectionPage",
@@ -525,7 +559,7 @@ export const routes: RouteData[] = [
     path: '/ressources/etudes',
     title: "Études IA : Génération IA, Gemini 4 & IAG | Alkymya",
     description: "Consultez les 5 études publiées par Alkymya avec tableaux HTML et PDF : Génération IA 2026 (1 082 étudiants), 2025, 2024, Doctrine IAG et Gemini 4.",
-    h1: "Nos études Génération IA, Gemini 4 & Doctrine IAG.",
+    h1: "Nos études Génération IA, Gemini 4 & Doctrine IAG",
     ogImage: "https://alkymya.co/og-ressources.jpg",
     lastmod: "2026-11-20",
     schemaType: "CollectionPage",
@@ -564,7 +598,7 @@ export const routes: RouteData[] = [
     lastmod: "2026-11-20",
     schemaType: "Dataset",
     content: {
-      leadParagraph: "Trois années d'enquête continue menée par Cyril Garnier auprès de 1 082 étudiants de cinq grandes écoles franciliennes révèlent une adoption saturée (98,1 %), le basculement vers le multi-outils (52,3 % en split-stack) et un paradoxe majeur : 21 % d'ambivalence productive.",
+      leadParagraph: "Comment les étudiants intègrent-ils l’IA dans leurs études et leur quotidien ? Trois années d’enquête continue menée par Cyril Garnier de 2024 à 2026 auprès de 1 082 étudiants de cinq grandes écoles franciliennes pour comprendre leurs pratiques, leurs attentes et leurs inquiétudes révèlent une adoption saturée (98,1 %), le basculement vers le multi-outils (52,3 % en split-stack) et un paradoxe majeur : 21 % d'ambivalence productive.",
       sections: [
         {
           h2: "Question de recherche & méthodologie (3 vagues · n = 1 082)",
@@ -724,9 +758,11 @@ export const routes: RouteData[] = [
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet (modes Chat, Create, Build)" },
+        { href: "/ateliers/", label: "Nos ateliers pratiques sur Google AI Studio et Gemini" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
         { href: "/ressources/etudes/", label: "Retour à la rubrique Nos études" },
-        { href: "/ressources/", label: "Explorer toutes nos ressources IA" },
-        { href: "/ateliers/", label: "Découvrir nos ateliers d'agents IA" }
+        { href: "/ressources/", label: "Explorer toutes nos ressources IA" }
       ]
     }
   },
@@ -734,7 +770,7 @@ export const routes: RouteData[] = [
     path: '/ressources/analyseurs',
     title: "Analyseurs IA : Photo, CV, Mémoire & Site Web | Alkymya",
     description: "Lancez nos 4 analyseurs IA gratuits en production (Photo, CV, Mémoire, Site web Alkymya Scan) avec mode d’emploi, limites et confidentialité.",
-    h1: "Nos Analyseurs IA gratuits en production.",
+    h1: "Nos Analyseurs IA gratuits en production",
     ogImage: "https://alkymya.co/og-ressources.jpg",
     lastmod: "2026-11-24",
     schemaType: "CollectionPage",
@@ -777,25 +813,26 @@ export const routes: RouteData[] = [
         {
           h2: "Ce qu'il fait, pour qui, comment l'utiliser et ce qu'il ne fait pas",
           paragraphs: [
-            "L'application examine instantanément votre image dans le navigateur sur analyseurdephoto.alkymya.co pour proposer une lecture de composition, des pistes de recadrage et des textes alternatifs (alt) SEO fidèles.",
+            "Construit avec Gemini via Google AI Studio, l'application examine instantanément votre image dans le navigateur sur analyseurdephoto.alkymya.co pour proposer une lecture de composition, des pistes de recadrage et des textes alternatifs (alt) SEO fidèles.",
             "Il ne remplace pas un photographe professionnel ni un logiciel d'étalonnage avancé, et ne doit pas servir à identifier des visages privés. Aucune inscription n'est requise."
           ]
         }
       ],
       internalLinks: [
-        { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" },
-        { href: "/oeuvres/", label: "Voir nos créations photographiques TheLittle" },
-        { href: "/ateliers/", label: "Atelier Direction Artistique & Visuels IA" }
+        { href: "/google-ai-studio/", label: "Découvrir comment cet outil a été construit dans Google AI Studio" },
+        { href: "/utiliser-gemini-marketing/", label: "Utiliser Gemini pour le marketing & visuels" },
+        { href: "/oeuvres/", label: "thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83" },
+        { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" }
       ]
     }
   },
   {
     path: '/ressources/analyseurs/analyseur-de-cv',
-    title: "Analyseur de CV IA Gratuit (Objectif Alternance) | Alkymya",
+    title: "Analyseur de CV IA Gratuit (Alternance) | Alkymya",
     description: "Optimisez gratuitement votre CV face à une offre d’emploi ou d’alternance grâce à l’Analyseur de CV IA co-construit avec Kendra Martine.",
     h1: "Analyseur de CV IA : confrontez votre CV à l’offre cible avant de postuler",
     ogImage: "https://alkymya.co/og-ressources.jpg",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-01",
     schemaType: "SoftwareApplication",
     content: {
       leadParagraph: "Conçu par Alkymya en partenariat avec Kendra Martine, fondatrice d'Objectif Alternance, cet outil gratuit passe votre CV au crible d'une offre réelle sur analysercvpro.alkymya.co.",
@@ -803,12 +840,14 @@ export const routes: RouteData[] = [
         {
           h2: "Double boucle IA + coaching humain avec Objectif Alternance",
           paragraphs: [
-            "L'Analyseur de CV identifie les compétences manquantes face à la fiche de poste et suggère des reformulations orientées résultats, sans jamais inventer de faux diplômes ni conserver votre CV dans une CVthèque commerciale.",
+            "Construit avec Gemini via Google AI Studio, l'Analyseur de CV identifie les compétences manquantes face à la fiche de poste et suggère des reformulations orientées résultats, sans jamais inventer de faux diplômes ni conserver votre CV dans une CVthèque commerciale.",
             "Il complète le coaching humain de Kendra Martine au sein d'Objectif Alternance pour réussir les entretiens d'alternance et de reconversion."
           ]
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Découvrir comment cet outil a été construit dans Google AI Studio" },
+        { href: "/utiliser-gemini-rh/", label: "Utiliser Gemini pour les RH : analyse de CV et entretiens" },
         { href: "/partenaires/insertion/objectif-alternance/", label: "Partenariat Objectif Alternance" },
         { href: "/alchimistes/kendra-martine/", label: "Fiche de Kendra Martine" },
         { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" }
@@ -829,15 +868,16 @@ export const routes: RouteData[] = [
         {
           h2: "Un relecteur méthodologique critique — jamais un rédacteur automatique",
           paragraphs: [
-            "L'outil évalue l'alignement titre / problématique / hypothèses, signale les affirmations non sourcées et synthétise les points de vigilance pour votre soutenance.",
+            "Construit avec Gemini via Google AI Studio, l'outil évalue l'alignement titre / problématique / hypothèses, signale les affirmations non sourcées et synthétise les points de vigilance pour votre soutenance.",
             "Il ne rédige pas votre mémoire à votre place, ne génère pas de fausses bibliographies et ne remplace pas les consignes de votre tuteur académique."
           ]
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Découvrir comment cet outil a été construit dans Google AI Studio" },
+        { href: "/utiliser-gemini-formateur/", label: "Utiliser Gemini pour former : cas pratiques et évaluation" },
         { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" },
-        { href: "/ressources/etudes/generation-ia-2026/", label: "Étude Génération IA 2026 (évaluation & intégrité)" },
-        { href: "/partenaires/ecoles/", label: "Nos 7 partenaires École" }
+        { href: "/ressources/etudes/generation-ia-2026/", label: "Étude Génération IA 2026 (évaluation & intégrité)" }
       ]
     }
   },
@@ -847,7 +887,7 @@ export const routes: RouteData[] = [
     description: "Auditez gratuitement votre site web avec Alkymya Scan sur 5 piliers (UX, SEO & GEO, E-E-A-T, sécurité, RGPD/RGAA) : note sur 100 et 3 failles P0.",
     h1: "Analyseur de site web (Alkymya Scan) : audit 360° UX, SEO/GEO, E-E-A-T, sécurité & RGPD",
     ogImage: "https://alkymya.co/og-ressources.jpg",
-    lastmod: "2026-11-24",
+    lastmod: "2026-12-01",
     schemaType: "SoftwareApplication",
     content: {
       leadParagraph: "Développé par le studio Alkymya sur scan.alkymya.co/#analyseur, Alkymya Scan (Version Bêta) combine une inspection technique serveur réelle multi-pages (TTFB, en-têtes HTTP, pré-rendu GPTBot, JSON-LD, /llms.txt, E-E-A-T, RGPD et RGAA) et une synthèse experte.",
@@ -855,15 +895,16 @@ export const routes: RouteData[] = [
         {
           h2: "Les 5 piliers évalués et les limites d’un diagnostic automatisé",
           paragraphs: [
-            "En une requête sans inscription, Alkymya Scan inspecte vos pages clés (Contact, À propos, Mentions légales, Cas clients, Blog) et calcule une note sur 100 assortie de vos 3 failles P0 prioritaires : UX & Brand, SEO & GEO, E-E-A-T On-Page/Off-Site, Performance & 6 en-têtes de sécurité HTTP, et conformité RGPD/Consent Mode v2/RGAA.",
+            "Construit avec Gemini via Google AI Studio, Alkymya Scan inspecte en une requête sans inscription vos pages clés (Contact, À propos, Mentions légales, Cas clients, Blog) et calcule une note sur 100 assortie de vos 3 failles P0 prioritaires : UX & Brand, SEO & GEO, E-E-A-T On-Page/Off-Site, Performance & 6 en-têtes de sécurité HTTP, et conformité RGPD/Consent Mode v2/RGAA.",
             "Diagnostic automatisé indicatif en lecture seule : les sites protégés par pare-feu anti-bot (Cloudflare, DataDome, Akamai) sont détectés comme bloqués afin d'éviter tout faux diagnostic, et l'outil ne remplace ni un DPO ni un test d'intrusion."
           ]
         }
       ],
       internalLinks: [
-        { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" },
-        { href: "/oeuvres/", label: "Voir nos études de cas SEO & GEO (TheLittle77, 75, 83)" },
-        { href: "/contact/", label: "Réserver un échange 20 min avec Cyril Garnier" }
+        { href: "/google-ai-studio/", label: "Découvrir comment cet outil a été construit dans Google AI Studio" },
+        { href: "/utiliser-gemini-dirigeant/", label: "Utiliser Gemini quand on dirige une PME" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
+        { href: "/ressources/analyseurs/", label: "Tous nos Analyseurs IA" }
       ]
     }
   },
@@ -873,38 +914,39 @@ export const routes: RouteData[] = [
     description: "NoNo BanaBa : le business game pédagogique d’Alkymya pour expérimenter data, web-marketing, IA et modèles économiques en grande école ou entreprise.",
     h1: "Business Game NoNo BanaBa : apprendre le web-marketing, la data et l’IA par la simulation",
     ogImage: "https://alkymya.co/og-ressources.jpg",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-01",
     schemaType: "SoftwareApplication",
     content: {
-      leadParagraph: "Conçu et animé par Alkymya autour de la marque fashion Gen Z NoNo BanaBa (nonobanaba.netlify.app), ce business game immersif place étudiants et collaborateurs aux commandes d'une croissance numérique sous contrainte de rentabilité et d'éthique IA.",
+      leadParagraph: "Conçu et animé par Alkymya autour de la marque fashion Gen Z NoNo BanaBa (nonobanaba.netlify.app) avec Gemini et Google AI Studio, ce business game immersif place étudiants et collaborateurs aux commandes d'une croissance numérique sous contrainte de rentabilité et d'éthique IA.",
       sections: [
         {
           h2: "Un simulateur entreprenariat, acquisition & arbitrages IA",
           paragraphs: [
-            "Plutôt que d'empiler des diapositives théoriques sur le web-marketing ou l'IA, les équipes gèrent en temps contraint le positionnement de la marque, le mix acquisition (TikTok Shop, social media, contenu éditorial), la lecture d'indicateurs data et les arbitrages de marge.",
+            "Plutôt que d'empiler des diapositives théoriques sur le web-marketing ou l'IA, les équipes gèrent en temps contraint le positionnement de la marque, le mix acquisition (TikTok Shop, social media, contenu éditorial), la lecture d'indicateurs data et les arbitrages de marge en s'appuyant sur Gemini et Google AI Studio.",
             "Déployé dans nos écoles partenaires (HETIC, Ynov, IÉSEG, ISCOM, Paris École de Management) comme lors de séminaires d'équipe en entreprise, NoNo BanaBa ancre durablement les réflexes d'analyse et de décision."
           ],
           listItems: [
             "Séquence 1 (45 min) : cadrage marché, lecture des personas Gen Z et positionnement.",
             "Séquence 2 (1 h) : arbitrages budgétaires, campagnes acquisition et signaux faibles data.",
-            "Séquence 3 (1 h) : production assistée par IA (charte, prompts, fiches produits) avec contrôle qualité.",
+            "Séquence 3 (1 h) : production assistée par Gemini et Google AI Studio (charte, prompts, fiches produits) avec contrôle qualité.",
             "Séquence 4 (45 min) : soutenance devant jury et débriefing ROI / éthique."
           ]
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : comment fonctionne le moteur pédagogique" },
+        { href: "/utiliser-gemini-formateur/", label: "Utiliser Gemini pour former : cas pratiques et évaluation" },
         { href: "/ressources/", label: "Retour à toutes nos ressources" },
         { href: "/partenaires/ecoles/", label: "Voir les 7 écoles où le business game est animé" },
-        { href: "/ateliers/", label: "Organiser un séminaire ou atelier en entreprise" },
-        { href: "/contact/", label: "Demander une session NoNo BanaBa" }
+        { href: "/ateliers/", label: "Organiser un séminaire ou atelier en entreprise" }
       ]
     }
   },
   {
     path: '/alchimistes',
     title: "Experts IA France & Fondateurs Agence IA | Alkymya",
-    description: "Experts IA France : Cyril Garnier, Léonie Egesipe, Véronique Landereau, Mariana Didier Laurent, Olivier Dion et Kendra Martine.",
-    h1: "Experts IA France : l'équipe d'Alkymya.",
+    description: "Collectif IA Alkymya : 4 Alchimistes (Cyril Garnier, Léonie Egesipe, Olivier Dion, Kendra Martine) et 2 Apprenties Alchimistes (Santé & Services).",
+    h1: "Experts IA France : l'équipe d'Alkymya",
     ogImage: "https://alkymya.co/og-alchimistes.jpg",
     lastmod: "2026-11-17",
     schemaType: "AboutPage",
@@ -925,17 +967,17 @@ export const routes: RouteData[] = [
       },
       {
         src: "https://res.cloudinary.com/dokzioyu4/image/upload/v1792763449/1792401247516_ussqzm.png",
-        alt: "Véronique Landereau — Alchimiste associée Santé, Prévention & Innovation",
+        alt: "Véronique Landereau — Apprentie Alchimiste Santé, Prévention & Innovation",
         width: 600,
         height: 750,
-        caption: "Véronique Landereau — Santé, Prévention & MedTech"
+        caption: "Véronique Landereau — Apprentie Alchimiste (Santé & MedTech)"
       },
       {
         src: "https://res.cloudinary.com/dokzioyu4/image/upload/v1794479431/WhatsApp_Image_2026-11-12_at_11.29.28_qwv5le.jpg",
-        alt: "Mariana Didier Laurent — Alchimiste associée Services à la personne & Autonomie",
+        alt: "Mariana Didier Laurent — Apprentie Alchimiste Services à la personne & Autonomie",
         width: 600,
         height: 750,
-        caption: "Mariana Didier Laurent — Présidente d'Esperanta Services"
+        caption: "Mariana Didier Laurent — Apprentie Alchimiste (Esperanta Services)"
       },
       {
         src: "https://res.cloudinary.com/dokzioyu4/image/upload/v1760374889/Photo_Olivier_Dion_reve_dk2c5e.png",
@@ -953,7 +995,7 @@ export const routes: RouteData[] = [
       }
     ],
     content: {
-      leadParagraph: "Derrière Alkymya, studio d'expertise et de création IA, six alchimistes complémentaires assurent l'accompagnement IA dirigeants et indépendants, la stratégie SEO et GEO, la gouvernance data, l'insertion professionnelle, l'innovation santé et les services à la personne.",
+      leadParagraph: "Derrière Alkymya, studio d'expertise et de création IA, quatre Alchimistes (Cyril Garnier, Léonie Egesipe, Olivier Dion, Kendra Martine) et deux Apprenties Alchimistes (Véronique Landereau, Mariana Didier Laurent) portent l'accompagnement IA dirigeants et indépendants, la stratégie SEO/GEO, la gouvernance data, l'insertion professionnelle, l'innovation santé et les services à la personne.",
       sections: [
         {
           h2: "Cyril Garnier — Directeur Associé & Fondateur",
@@ -970,14 +1012,14 @@ export const routes: RouteData[] = [
           ]
         },
         {
-          h2: "Véronique Landereau — Alchimiste associée, Santé, Prévention & Innovation",
+          h2: "Véronique Landereau — Apprentie Alchimiste, Santé, Prévention & Innovation",
           paragraphs: [
             "Fondatrice d'AvecLouise (aveclouise.fr) et formée à Gustave Roussy Éducation, Véronique Landereau consacre son activité aux projets de santé qui placent la prévention, le maintien à domicile et l'accompagnement des aidants au cœur de leur modèle.",
             "Basée à Nantes, elle évolue au quotidien dans l'écosystème MedTech et dispositifs médicaux."
           ]
         },
         {
-          h2: "Mariana Didier Laurent — Alchimiste associée, Services à la personne & Autonomie",
+          h2: "Mariana Didier Laurent — Apprentie Alchimiste, Services à la personne & Autonomie",
           paragraphs: [
             "Présidente d'Esperanta Services au Plessis-Trévise (esperantaservices.fr), diplômée de l'École Supérieure d'Assurance, Mariana Didier Laurent accompagne les personnes en perte d'autonomie et leurs proches aidants.",
             "Créatrice de son entreprise en juillet 2026 après un parcours en courtage et gestion des risques, elle partage avec les porteurs de projets la réalité concrète du lancement, des agréments et du pilotage quotidien."
@@ -998,7 +1040,7 @@ export const routes: RouteData[] = [
         })),
         { href: "/ateliers/", label: "Être formé par les experts d'Alkymya" },
         { href: "/newbusiness/", label: "Rejoindre le programme New Business MVP" },
-        { href: "/oeuvres/", label: "Voir les réalisations des Alchimistes" },
+        { href: "/oeuvres/", label: "thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83" },
         { href: "/contact/", label: "Échanger avec nos Alchimistes" }
       ]
     }
@@ -1014,7 +1056,7 @@ export const routes: RouteData[] = [
     images: [
       {
         src: person.image,
-        alt: `${person.name} — ${person.role}, expert IA France Alkymya`,
+        alt: `${person.name} — ${person.role}, Alkymya`,
         width: 480,
         height: 600,
         caption: `${person.name} — ${person.role}`
@@ -1059,7 +1101,7 @@ export const routes: RouteData[] = [
     path: '/partenaires',
     title: "Partenaires IA, Écoles, OPCO & Outils | Alkymya",
     description: "Écosystème de partenaires Alkymya : 7 grandes écoles, Objectif Alternance, portage Qualiopi INATEC, Morning, CMI Systèmes, CPME 77, AWACLOUD et Onecub.",
-    h1: "Partenaires formation IA, écoles & écosystème souverain.",
+    h1: "Partenaires formation IA, écoles & écosystème souverain",
     ogImage: "https://alkymya.co/og-partenaires.jpg",
     lastmod: "2026-11-23",
     schemaType: "CollectionPage",
@@ -1326,7 +1368,7 @@ export const routes: RouteData[] = [
     path: '/partenaires/lieux',
     title: "Lieux & Coworking Partenaires | Alkymya",
     description: "Morning Coworking à Paris et DG Services à Torcy (77200) : découvrez les espaces qui accueillent les ateliers IA et sessions d’Alkymya.",
-    h1: "Lieux & Coworking partenaires : où se déroulent les ateliers Alkymya",
+    h1: "Où se déroulent nos ateliers : six lieux en Île-de-France",
     ogImage: "https://alkymya.co/og-partenaires.jpg",
     lastmod: "2026-11-23",
     schemaType: "CollectionPage",
@@ -1393,7 +1435,7 @@ export const routes: RouteData[] = [
         {
           h2: "Dix organisations reliées avec liens vérifiés",
           paragraphs: [
-            "Chaque entreprise, collectif ou fondation est directement lié vers son site officiel, dont CMI Systèmes (partenaire informatique et cybersécurité) et la CPME 77 (Les Entrepreneurs Seine-et-Marne), ainsi que deux structures (AvecLouise et Esperanta Services) portées au quotidien par des alchimistes associées d'Alkymya."
+            "Chaque entreprise, collectif ou fondation est directement lié vers son site officiel, dont CMI Systèmes (partenaire informatique et cybersécurité) et la CPME 77 (Les Entrepreneurs Seine-et-Marne), ainsi que deux structures (AvecLouise et Esperanta Services) portées au quotidien par nos deux apprenties alchimistes."
           ],
           listItems: [
             "CMI Systèmes — Infogérance TPE/PME, cybersécurité & centre de formation Qualiopi cyber",
@@ -1561,7 +1603,7 @@ export const routes: RouteData[] = [
     path: '/contact',
     title: "Contact — formation IA et conseil en France | Alkymya",
     description: "Contactez Alkymya, studio IA en France : devis formation IA OPCO via partenaires certifiés Qualiopi, ateliers et accompagnement dirigeants.",
-    h1: "Contactez Alkymya : formation IA & conseil en France.",
+    h1: "Contactez Alkymya : formation IA & conseil en France",
     ogImage: "https://alkymya.co/og-contact.jpg",
     lastmod: "2026-11-15",
     schemaType: "ContactPage",
@@ -1605,7 +1647,7 @@ export const routes: RouteData[] = [
     path: '/faq',
     title: "FAQ Alkymya | Formations IA, Agents, SEO/GEO & OPCO",
     description: "Questions fréquentes Alkymya : formations IA en entreprise (Seine-et-Marne, Paris), agents sur mesure, SEO Google AI, financement OPCO et avis.",
-    h1: "Questions fréquentes. Vos réponses claires.",
+    h1: "Questions fréquentes : vos réponses claires",
     ogImage: "https://alkymya.co/og-faq.jpg",
     lastmod: "2026-11-25",
     schemaType: "FAQPage",
@@ -1630,8 +1672,10 @@ export const routes: RouteData[] = [
         }
       ],
       internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/studio/", label: "Découvrir le studio Alkymya" },
         { href: "/ateliers/", label: "Consulter nos formations et ateliers IA" },
-        { href: "/oeuvres/", label: "Voir nos agents IA et cas SEO/GEO" },
+        { href: "/oeuvres/", label: "thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83" },
         { href: "/ressources/analyseurs/analyseur-de-site-web/", label: "Auditer votre site avec Alkymya Scan" },
         { href: "/contact/", label: "Contacter Cyril Garnier (diagnostic 20 min)" }
       ]
@@ -1641,7 +1685,7 @@ export const routes: RouteData[] = [
     path: '/rejoindre',
     title: "Rejoindre l'Agence IA Alkymya | Experts IA France",
     description: "Rejoignez Alkymya en Île-de-France : formateurs IA, concepteurs d'agents autonomes et alternants formés sur des projets réels en production.",
-    h1: "Rejoindre Alkymya : experts IA, formateurs & jeunes talents.",
+    h1: "Rejoindre Alkymya : experts IA, formateurs & jeunes talents",
     ogImage: "https://alkymya.co/og-rejoindre.jpg",
     lastmod: "2026-11-15",
     schemaType: "WebPage",
@@ -1681,7 +1725,7 @@ export const routes: RouteData[] = [
       ],
       internalLinks: [
         { href: "/alchimistes/", label: "Découvrir le profil de Léonie Egesipe et des Alchimistes" },
-        { href: "/oeuvres/", label: "Voir les réalisations en production (dont thelittle75.fr)" },
+        { href: "/oeuvres/", label: "thelittle77, thelittle75 et thelittle83 en production" },
         { href: "/partenaires/", label: "Consulter notre écosystème écoles & Objectif Alternance" },
         { href: "/contact/", label: "Déposer une candidature spontanée" }
       ]
@@ -1691,10 +1735,10 @@ export const routes: RouteData[] = [
     path: '/newbusiness',
     title: "New Business MVP : valider son offre en 6 mois — Alkymya",
     description: "Accompagnement IA dirigeants et indépendants sur 6 mois : création de MVP, validation client, agents IA sur mesure et stratégie SEO et GEO.",
-    h1: "Accompagnement IA dirigeants & New Business MVP.",
+    h1: "Accompagnement IA dirigeants & New Business MVP",
     ogImage: "https://alkymya.co/og-newbusiness.jpg",
-    lastmod: "2026-11-15",
-    schemaType: "EducationalOccupationalProgram",
+    lastmod: "2026-12-01",
+    schemaType: "Service",
     images: [
       {
         src: "https://res.cloudinary.com/dokzioyu4/image/upload/v1758192982/66cffcd8-15f1-415f-b423-9f428d63e22f_gqjd53.png",
@@ -1760,10 +1804,23 @@ export const routes: RouteData[] = [
             "Le programme s'appuie sur plus de 15 années d'expérience accumulées par Cyril Garnier, ancien directeur général de SNCF Développement où il a supervisé la création de milliers d'emplois et accompagné des centaines de projets vers la viabilité commerciale.",
             "Le binôme est renforcé par Léonie Egesipe, directrice artistique et spécialiste de l'ergonomie numérique, garantissant que chaque livrable produit bénéficie d'un niveau d'exécution visuelle et d'expérience utilisateur digne des meilleurs standards du marché."
           ]
+        },
+        {
+          h2: "Les outils que vous prenez en main : Google AI Studio, Gemini",
+          paragraphs: [
+            "Tout au long des 6 mois, les participants apprennent à prototyper leurs propres outils et agents de validation sur Google AI Studio (Chat, Create, Build), Gemini et Genspark, plutôt que de dépendre de prestataires externes dès le premier test.",
+            "Ces environnements servent à concevoir la vitrine MVP, automatiser la qualification de prospects, analyser des entretiens terrain et suivre les premiers signaux SEO."
+          ],
+          listItems: [
+            "Google AI Studio & Gemini : prototypage rapide de formulaires intelligents, pages d'offre et analyse d'entretiens clients.",
+            "Genspark AI : recherche concurrentielle sourcée et synthèses marché reproductibles."
+          ]
         }
       ],
       internalLinks: [
-        { href: "/oeuvres/", label: "Consulter nos 3 études de cas TheLittle en production" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/utiliser-gemini-dirigeant/", label: "Utiliser Gemini quand on dirige une PME" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
         { href: "/ateliers/", label: "Voir tous nos ateliers et formations" },
         { href: "/faq/", label: "Consulter la foire aux questions" },
         { href: "/contact/", label: "Contacter les mentors de la cohorte" }
@@ -1774,7 +1831,7 @@ export const routes: RouteData[] = [
     path: '/mentions-legales',
     title: "Mentions Légales Agence IA & RGPD | Alkymya",
     description: "Mentions légales d'Alkymya (marque de CYRIL GARNIER CONSULTING, SASU, 2 rue Sacha Guitry, 77330 Ozoir-la-Ferrière) : RCS Melun, hébergement Netlify et RGPD.",
-    h1: "Mentions légales Alkymya & RGPD.",
+    h1: "Mentions légales Alkymya & RGPD",
     ogImage: "https://alkymya.co/og-mentions.jpg",
     lastmod: "2026-11-18",
     schemaType: "WebPage",
@@ -1835,7 +1892,7 @@ export const routes: RouteData[] = [
     path: '/politique-confidentialite',
     title: "Politique de confidentialité & cookies RGPD | Alkymya",
     description: "Politique de confidentialité d'Alkymya (CYRIL GARNIER CONSULTING) : données personnelles, Google Analytics Consent Mode v2, conservation et droits RGPD.",
-    h1: "Politique de confidentialité & gestion des cookies.",
+    h1: "Politique de confidentialité & gestion des cookies",
     ogImage: "https://alkymya.co/og-mentions.jpg",
     lastmod: "2026-11-25",
     schemaType: "WebPage",
@@ -1878,7 +1935,7 @@ export const routes: RouteData[] = [
     path: '/accessibilite',
     title: "Déclaration d'accessibilité RGAA & WCAG | Alkymya",
     description: "Déclaration d'accessibilité numérique d'Alkymya (alkymya.co) : engagements RGAA et WCAG AA, navigation clavier, skip link, contrastes et contact dédié.",
-    h1: "Déclaration d'accessibilité RGAA & WCAG.",
+    h1: "Ce que nous avons corrigé, et comment signaler un défaut",
     ogImage: "https://alkymya.co/og-mentions.jpg",
     lastmod: "2026-11-25",
     schemaType: "WebPage",
@@ -1914,13 +1971,13 @@ export const routes: RouteData[] = [
   {
     path: '/plan-du-site',
     title: "Plan du site — Toutes les pages Alkymya",
-    description: "Index complet des 48 pages d'Alkymya : ateliers IA OPCO, New Business MVP, études Génération IA, analyseurs gratuits, Alchimistes et partenaires.",
-    h1: "Plan du site Alkymya : toutes les pages.",
+    description: "Index complet des 56 pages d'Alkymya : Studio, Google AI Studio, formations Gemini/Genspark, guides métier, ateliers OPCO, études, analyseurs et partenaires.",
+    h1: "Plan du site Alkymya : toutes les pages",
     ogImage: "https://alkymya.co/og-image.jpg",
-    lastmod: "2026-11-25",
+    lastmod: "2026-12-01",
     schemaType: "CollectionPage",
     content: {
-      leadParagraph: "Accès direct et hiérarchisé à l'ensemble des 48 pages canoniques publiées sur alkymya.co : studio IA, ateliers et formations OPCO via partenaires Qualiopi, études chiffrées, analyseurs gratuits, profils d'Alchimistes et écosystème de partenaires.",
+      leadParagraph: "Accès direct et hiérarchisé à l'ensemble des 56 pages canoniques publiées sur alkymya.co : le studio Alkymya, Google AI Studio, formations Gemini et Genspark, quatre guides métier Gemini, ateliers et formations OPCO via partenaires Qualiopi, études chiffrées, analyseurs gratuits, profils d'Alchimistes et écosystème de partenaires.",
       sections: [
         {
           h2: "Navigation thématique complète",
@@ -1931,14 +1988,318 @@ export const routes: RouteData[] = [
       ],
       internalLinks: [
         { href: "/", label: "Accueil Alkymya" },
+        { href: "/studio/", label: "Le studio Alkymya : six praticiens, quatre outils, un territoire" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
+        { href: "/formation-genspark/", label: "Formation Genspark AI : super agent et livrables" },
         { href: "/ateliers/", label: "Ateliers & Formations IA (OPCO via Qualiopi)" },
         { href: "/newbusiness/", label: "Programme New Business MVP" },
-        { href: "/oeuvres/", label: "Œuvres & Études de cas SEO/GEO" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
         { href: "/ressources/", label: "Ressources, Études & Analyseurs IA" },
-        { href: "/alchimistes/", label: "Les 6 Alchimistes d'Alkymya" },
+        { href: "/alchimistes/", label: "Les Alchimistes & Apprenties d'Alkymya" },
         { href: "/partenaires/", label: "Écosystème Partenaires (6 pôles & 9 fiches)" },
         { href: "/faq/", label: "Foire Aux Questions & Avis Google" },
         { href: "/contact/", label: "Contact & Devis" }
+      ]
+    }
+  },
+  {
+    path: '/studio',
+    title: "Studio d'expertise et de création IA — Alkymya",
+    description: "Le studio Alkymya : 6 praticiens en Île-de-France, 4 analyseurs gratuits bâtis avec Gemini et Google AI Studio, 3 cas SEO/GEO (thelittle77, 75, 83) et ateliers OPCO.",
+    h1: "Le studio Alkymya : six praticiens, quatre outils, un territoire",
+    ogImage: "https://alkymya.co/og-image.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "AboutPage",
+    content: {
+      leadParagraph: "Alkymya est un studio d'expertise et de création IA implanté à Ozoir-la-Ferrière (Seine-et-Marne) et actif à Paris et en Île-de-France : six praticiens, quatre analyseurs IA gratuits en production, trois médias de territoire et des ateliers sur mesure.",
+      sections: [
+        {
+          h2: "Six praticiens ancrés dans le réel",
+          paragraphs: [
+            "Dirigé par Cyril Garnier (fondateur, ex-DG de SNCF Développement, enseignant en IA) et Léonie Egesipe (co-fondatrice, cheffe de projet digital et directrice artistique IA), le collectif réunit Olivier Dion (Onecub), Kendra Martine (Objectif Alternance), Véronique Landereau (AvecLouise) et Mariana Didier Laurent (Esperanta Services)."
+          ],
+          listItems: [
+            "4 Alchimistes & 2 Apprenties Alchimistes complémentaires (stratégie, DA, data souveraine, alternance, santé, services à la personne).",
+            "Interventions régulières dans 7 grandes écoles et CFA (IÉSEG, Euridis, HETIC, Ynov, ISCOM, CFA Itis, Paris École de Management).",
+            "Note vérifiée de 5,0/5 sur 11 avis Google Business Profile et 99,3 % de recommandation sur nos ateliers."
+          ]
+        },
+        {
+          h2: "Quatre analyseurs et quatre agents IA construits avec Google AI Studio et Gemini",
+          paragraphs: [
+            "Nous pratiquons d'abord sur nos propres actifs les méthodes transmises à nos clients : quatre analyseurs gratuits (Photo, CV, Mémoire, Alkymya Scan) construits avec Gemini via Google AI Studio, le Business Game NoNo BanaBa et nos flux Super Agent sous Genspark (comme l'agent SODA)."
+          ]
+        },
+        {
+          h2: "Un territoire mesuré : thelittle77, thelittle75 et thelittle83",
+          paragraphs: [
+            "Nos trois médias territoriaux prouvent en continu l'efficacité de notre architecture SEO/GEO sans publicité ni achat de liens : thelittle77 (346 URL, 12 063 impressions Google), thelittle75 (-91 % de poids images) et thelittle83 (atlas bilingue du Var indexé en moins d'une heure)."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
+        { href: "/alchimistes/", label: "Rencontrer les 6 praticiens du collectif Alkymya" },
+        { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
+        { href: "/ressources/analyseurs/", label: "Tester nos 4 analyseurs IA gratuits" },
+        { href: "/ateliers/", label: "Ateliers IA pratiques & financement OPCO via partenaires Qualiopi" }
+      ]
+    }
+  },
+  {
+    path: '/google-ai-studio',
+    title: "Google AI Studio en français : le guide complet — Alkymya",
+    description: "Comment utiliser Google AI Studio en français : modes Chat, Create et Build, paliers gratuits vs clé API, limites et trois cas réels bâtis par Alkymya.",
+    h1: "Google AI Studio en français : modes, limites et cas d'usage",
+    ogImage: "https://alkymya.co/og-ia.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Article",
+    content: {
+      leadParagraph: "Guide terrain complet en français pour prendre en main Google AI Studio (aistudio.google.com) : distinguer les modes Chat, Create et Build, comprendre ce qui est gratuit et quand activer une clé API payante, et découvrir les outils réels bâtis par Alkymya avec Gemini.",
+      sections: [
+        {
+          h2: "Les trois modes de Google AI Studio : Chat, Create et Build",
+          paragraphs: [
+            "Google AI Studio réunit trois espaces complémentaires sur une même interface : le mode Chat pour tester des instructions système et comparer les modèles Gemini (dont la gamme Gemini 4), le mode Create pour générer et inspecter des contenus multimodaux (images, audio, vidéo, documents longs), et le mode Build pour générer directement une application web interactive complète."
+          ],
+          listItems: [
+            "Mode Chat : réglage précis du System Prompt, de la température, des sorties structurées JSON et de la fenêtre de 1M tokens.",
+            "Mode Create : manipulation directe d'images, transcriptions audio, lecture de PDF et génération visuelle.",
+            "Mode Build : passage immédiat du cahier des charges en français à un prototype fonctionnel testable dans le navigateur."
+          ]
+        },
+        {
+          h2: "Ce qui est gratuit, les limites de confidentialité et la clé API",
+          paragraphs: [
+            "L'usage gratuit (Free Tier) de Google AI Studio est idéal pour expérimenter sans carte bancaire, mais implique des quotas par minute et le fait que les données envoyées sur le palier gratuit peuvent servir à améliorer les produits Google : il est donc proscrit d'y coller des données clients nominatives ou confidentielles.",
+            "Le passage à une clé API facturée à l'usage (Pay-as-you-go via Google Cloud) supprime l'entraînement sur vos prompts, relève fortement les quotas et reste indispensable dès qu'un outil passe en production entreprise ou traite des documents internes (complété si besoin par du RAG local souverain avec AWACLOUD)."
+          ]
+        },
+        {
+          h2: "Quatre preuves vivantes construites par Alkymya avec Gemini",
+          paragraphs: [
+            "Chez Alkymya, Google AI Studio n'est pas un sujet théorique : il a permis de concevoir et déployer nos quatre analyseurs gratuits sans inscription ainsi que notre Business Game NoNo BanaBa, et notre retour d'expérience complet est détaillé dans l'Interview Gemini 4."
+          ],
+          listItems: [
+            "Analyseur de photo IA (/ressources/analyseurs/analyseur-de-photo/) — usage marketing.",
+            "Analyseur de CV IA (/ressources/analyseurs/analyseur-de-cv/) — usage RH & alternance.",
+            "Analyseur de mémoire IA (/ressources/analyseurs/analyseur-de-memoire/) — usage formateur.",
+            "Alkymya Scan (/ressources/analyseurs/analyseur-de-site-web/) — usage dirigeant & audit."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/ressources/etudes/interview-gemini-4/", label: "Interview Gemini 4 : retour d'expérience terrain et données V9" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
+        { href: "/utiliser-gemini-marketing/", label: "Utiliser Gemini pour le marketing" },
+        { href: "/utiliser-gemini-rh/", label: "Utiliser Gemini pour les RH" },
+        { href: "/utiliser-gemini-dirigeant/", label: "Utiliser Gemini pour dirigeant de PME" },
+        { href: "/utiliser-gemini-formateur/", label: "Utiliser Gemini pour formateurs & jurys" },
+        { href: "/ateliers/", label: "Nos ateliers pratiques sur Google AI Studio et Gemini" },
+        { href: "/studio/", label: "Découvrir le studio Alkymya" }
+      ]
+    }
+  },
+  {
+    path: '/formation-gemini',
+    title: "Formation Gemini : 2 h 30 pour vos équipes — Alkymya",
+    description: "Formation Gemini entreprise en 2 h 30 (500 € HT) ou parcours OPCO 14 h : de la demande métier au livrable vérifié. 1 082 apprenants suivis, 11 avis 5,0/5.",
+    h1: "Formation Gemini : de la demande au livrable, en une session",
+    ogImage: "https://alkymya.co/og-ateliers.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Course",
+    content: {
+      leadParagraph: "Une session intensive de 2 h 30 (500 € HT, en présentiel en Île-de-France ou à distance) conçue par Cyril Garnier pour amener vos équipes de la première requête floue au livrable professionnel exploitable et vérifié dans Gemini et Google AI Studio.",
+      sections: [
+        {
+          h2: "Programme chronométré : 2 h 30 orientées livrable réel",
+          paragraphs: [
+            "80 % du temps est consacré à la manipulation directe sur vos propres dossiers professionnels (comptes-rendus, devis, offres, supports clients, visuels) selon la règle d'Alkymya : l'IA exécute, vous dirigez."
+          ],
+          listItems: [
+            "0 h 00 – 0 h 30 : cadrage des usages Gemini vs Workspace vs Google AI Studio et règles de confidentialité (Free Tier vs clé API entreprise).",
+            "0 h 30 – 1 h 30 : ateliers pratiques guidés par pôle métier (synthèse multimodale, comparaison critique de documents longs, structuration de prompts réutilisables).",
+            "1 h 30 – 2 h 15 : construction d'un premier mini-outil ou assistant métier sans code dans Google AI Studio (mode Build).",
+            "2 h 15 – 2 h 30 : grille de relecture anti-hallucination et plan d'action individuel dès le lendemain matin."
+          ]
+        },
+        {
+          h2: "Preuves vérifiées et parcours par métier",
+          paragraphs: [
+            "Cette formation s'appuie sur trois années d'observation de 1 082 apprenants dans l'étude Génération IA, un taux de recommandation de 99,3 % sur nos ateliers et 11 avis clients Google Business Profile notés 5,0 / 5. Pour un déploiement complet de 14 h finançable OPCO, elle s'intègre au programme Core IA via notre partenaire certifié Qualiopi INATEC."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ateliers/", label: "Catalogue complet : Formation Core IA 14 h (OPCO) & ateliers 3 h 30" },
+        { href: "/utiliser-gemini-marketing/", label: "Cas d'usage Gemini Marketing" },
+        { href: "/utiliser-gemini-rh/", label: "Cas d'usage Gemini RH" },
+        { href: "/utiliser-gemini-dirigeant/", label: "Cas d'usage Gemini Dirigeant PME" },
+        { href: "/utiliser-gemini-formateur/", label: "Cas d'usage Gemini Formateur" },
+        { href: "/contact/", label: "Réserver une session Formation Gemini pour votre équipe" }
+      ]
+    }
+  },
+  {
+    path: '/formation-genspark',
+    title: "Formation Genspark AI : super agent et livrables — Alkymya",
+    description: "Formation Genspark AI (2 h 30 — 500 € HT) pour équipes : maîtriser le Super Agent, croiser les sources sans halluciner et produire des livrables sourcés (cas SODA).",
+    h1: "Formation Genspark AI : de la demande au livrable, en une session",
+    ogImage: "https://alkymya.co/og-ateliers.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Course",
+    content: {
+      leadParagraph: "Une session pratique de 2 h 30 (500 € HT, présentiel Île-de-France ou distanciel) pour apprendre à piloter Genspark AI et son Super Agent : passer d'une question complexe à un dossier documenté, vérifiable et structuré pour la décision.",
+      sections: [
+        {
+          h2: "Super Agent Genspark : recherche croisée, vérification et livrables",
+          paragraphs: [
+            "Là où un agent conversationnel classique improvise sur un seul contexte, Genspark AI orchestre des recherches multi-sources parallèles, rédige des notes structurées (Sparkpages), prépare des présentations et confronte des hypothèses de marché.",
+            "Lors de cette session, vos équipes apprennent à formuler un cahier des charges strict de sources autorisées, à détecter les citations faibles et à transformer la synthèse en livrable client."
+          ],
+          listItems: [
+            "Preuve en production : SODA, notre agent IA pédagogique déployé sur Genspark pour les promotions IÉSEG (analyse de marché, innovation et préparation de mémoires).",
+            "Comparaison lucide : quand utiliser Genspark AI, quand basculer sur Gemini / Google AI Studio ou sur un pipeline souverain AWACLOUD."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/formation-gemini/", label: "Comparer avec la Formation Gemini (2 h 30)" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/partenaires/ecoles/ieseg/", label: "Voir l'agent SODA déployé à l'IÉSEG" },
+        { href: "/ateliers/", label: "Tous nos ateliers et formations IA (OPCO)" },
+        { href: "/contact/", label: "Demander une session Genspark AI pour vos équipes" }
+      ]
+    }
+  },
+  {
+    path: '/utiliser-gemini-marketing',
+    title: "Utiliser Gemini en marketing : guide & preuve — Alkymya",
+    description: "Utiliser Gemini et Google AI Studio pour le marketing : audit visuel, briefs SEO/GEO et production éditoriale. Preuve vivante avec l'Analyseur de photo et thelittle77.",
+    h1: "Utiliser Gemini pour le marketing : visuels, SEO et cas d’usage",
+    ogImage: "https://alkymya.co/og-oeuvres.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Article",
+    content: {
+      leadParagraph: "En marketing, Gemini se distingue par son traitement natif du texte long, des images et des captures d'écran dans un même espace de travail. Au studio Alkymya, nous l'utilisons au quotidien pour structurer des lignes éditoriales locales, qualifier des visuels et contrôler l'indexation de nos propres médias.",
+      sections: [
+        {
+          h2: "Preuve vivante : l'Analyseur de photo construit avec Gemini et le cas thelittle77",
+          paragraphs: [
+            "Notre Analyseur de photo gratuit (/ressources/analyseurs/analyseur-de-photo/) démontre comment Gemini via Google AI Studio qualifie la composition, le cadrage et rédige des attributs alt SEO fidèles, en appui direct de nos trois médias en production (thelittle77 : 346 URL et 12 063 impressions Google, thelittle75 et thelittle83)."
+          ]
+        },
+        {
+          h2: "Trois cas d'usage marketing reproductibles dès aujourd'hui",
+          paragraphs: [
+            "Qualifier et légender une photothèque produit ou terrain, structurer un corpus SEO & GEO orienté intention réelle (titres courts, H1/H2 sans ambiguïté, maillage), et transformer un entretien métier en cas client documenté."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ressources/analyseurs/analyseur-de-photo/", label: "Tester l'Analyseur de photo construit avec Gemini" },
+        { href: "/oeuvres/", label: "thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" }
+      ]
+    }
+  },
+  {
+    path: '/utiliser-gemini-rh',
+    title: "Utiliser Gemini en RH : tri de CV et bilans — Alkymya",
+    description: "Utiliser Gemini et Google AI Studio pour les RH : lecture croisée CV/offre, grilles d’entretien et onboarding. Démonstrateur gratuit : Analyseur de CV Alkymya.",
+    h1: "Utiliser Gemini pour les RH : analyse de CV et entretiens",
+    ogImage: "https://alkymya.co/og-ressources.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Article",
+    content: {
+      leadParagraph: "En ressources humaines, l'enjeu n'est pas de laisser un algorithme trier des candidats en boîte noire, mais de structurer rapidement l'adéquation entre un besoin métier, une fiche de poste et un parcours. Gemini permet de construire des grilles d'entretien factuelles tout en gardant l'humain décisionnaire.",
+      sections: [
+        {
+          h2: "Preuve vivante : l'Analyseur de CV construit avec Gemini et Objectif Alternance",
+          paragraphs: [
+            "Notre Analyseur de CV gratuit (/ressources/analyseurs/analyseur-de-cv/), co-construit avec Kendra Martine (Objectif Alternance), illustre cette approche éthique : aucune conservation en CVthèque, mise en évidence des compétences transférables et respect strict du cadre européen (IA Act & RGPD)."
+          ]
+        },
+        {
+          h2: "Trois cas d'usage RH concrets sous contrôle humain",
+          paragraphs: [
+            "Rédiger des offres de poste claires à partir du besoin réel du manager, préparer une grille d'entretien situationnelle par compétences sur CV anonymisés, et bâtir un carnet d'onboarding de 30 jours."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ressources/analyseurs/analyseur-de-cv/", label: "Essayer l'Analyseur de CV construit avec Gemini" },
+        { href: "/partenaires/insertion/objectif-alternance/", label: "Partenariat Objectif Alternance : IA pratique et coaching" },
+        { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" }
+      ]
+    }
+  },
+  {
+    path: '/utiliser-gemini-dirigeant',
+    title: "Utiliser Gemini en dirigeant : audit & décision — Alkymya",
+    description: "Utiliser Gemini et Google AI Studio pour diriger une PME : lecture de devis, audit de présence numérique (Alkymya Scan) et gouvernance du shadow IA.",
+    h1: "Utiliser Gemini quand on dirige une PME : cadrage et contrôle",
+    ogImage: "https://alkymya.co/og-newbusiness.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Article",
+    content: {
+      leadParagraph: "Un dirigeant n'a pas besoin de maîtriser des dizaines de prompts techniques : il doit savoir quand déléguer à l'IA, comment contrôler ce qui sort de l'entreprise et sur quels livrables l'équipe gagne réellement du temps. Gemini et Google AI Studio offrent un banc d'essai immédiat et auditable.",
+      sections: [
+        {
+          h2: "Preuve vivante : Alkymya Scan (audit 360°) et accompagnement dirigeants",
+          paragraphs: [
+            "Construit avec Gemini via Google AI Studio, Alkymya Scan (/ressources/analyseurs/analyseur-de-site-web/) illustre comment un dirigeant peut objectiver la qualité UX, SEO/GEO, sécurité HTTP et RGPD d'un actif numérique avant d'investir, en lien avec le programme New Business MVP et les matinées IA & cyber CPME 77 / CMI Systèmes."
+          ]
+        },
+        {
+          h2: "Trois usages dirigeants : comparer, cadrer, vérifier",
+          paragraphs: [
+            "Comparer objectivement des devis ou cahiers des charges longs, poser une charte interne simple contre le shadow IA, et auditer la clarté commerciale d'une offre avant lancement."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ressources/analyseurs/analyseur-de-site-web/", label: "Lancer Alkymya Scan construit avec Gemini" },
+        { href: "/newbusiness/", label: "Programme New Business MVP : valider son offre en 6 mois" },
+        { href: "/partenaires/entreprises/cpme-77/", label: "Matinées dirigeants CPME 77 & CMI Systèmes" }
+      ]
+    }
+  },
+  {
+    path: '/utiliser-gemini-formateur',
+    title: "Utiliser Gemini en formation : pédagogie & jury — Alkymya",
+    description: "Utiliser Gemini et Google AI Studio pour former : scénarios pédagogiques, relecture méthodologique (Analyseur de mémoire) et simulation NoNo BanaBa.",
+    h1: "Utiliser Gemini pour former : cas pratiques et évaluation",
+    ogImage: "https://alkymya.co/og-ressources.jpg",
+    lastmod: "2026-12-01",
+    schemaType: "Article",
+    content: {
+      leadParagraph: "Face à 1 082 étudiants observés entre 2024 et 2026 dans notre enquête Génération IA, interdire l'IA ne fonctionne plus : il faut déplacer l'évaluation vers la rigueur méthodologique, l'esprit critique et la capacité à diriger l'outil. Voici comment nous outillons formateurs et jurys.",
+      sections: [
+        {
+          h2: "Preuve vivante : Analyseur de mémoire et Business Game NoNo BanaBa",
+          paragraphs: [
+            "Notre Analyseur de mémoire construit avec Gemini via Google AI Studio (/ressources/analyseurs/analyseur-de-memoire/) sert de relecteur méthodologique contradictoire sans jamais rédiger à la place de l'étudiant, complété en salle par la simulation NoNo BanaBa dans nos 7 grandes écoles partenaires."
+          ]
+        },
+        {
+          h2: "Trois usages pédagogiques : sprints, soutenances et mini-outils",
+          paragraphs: [
+            "Transformer un cours magistral en sprint pratique de 2 h 30, préparer les soutenances face à un contradicteur exigeant et concevoir des simulateurs pédagogiques ciblés via Google AI Studio (mode Build)."
+          ]
+        }
+      ],
+      internalLinks: [
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
+        { href: "/ressources/analyseurs/analyseur-de-memoire/", label: "Utiliser l'Analyseur de mémoire construit avec Gemini" },
+        { href: "/ressources/business-game/", label: "Business Game NoNo BanaBa" },
+        { href: "/ressources/etudes/generation-ia-2026/", label: "Étude Génération IA 2024 → 2026 (1 082 étudiants)" }
       ]
     }
   }

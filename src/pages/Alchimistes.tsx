@@ -58,10 +58,10 @@ const WorksAccordion = ({ works, handleWorkClick }: { works: any[], handleWorkCl
   if (!works || works.length === 0) return null;
 
   return (
-    <div className="pt-6 mt-auto border-t border-deep-blue/5">
+    <div className="pt-4 border-t border-deep-blue/8">
       <button 
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center justify-between w-full group/btn py-2"
+        className="flex items-center justify-between w-full group/btn py-1.5"
       >
         <div className="flex items-center gap-2">
           <Zap className={`h-4 w-4 transition-colors duration-300 ${isOpen ? 'text-copper-orange' : 'text-deep-blue/30'}`} />
@@ -105,8 +105,9 @@ const WorksAccordion = ({ works, handleWorkClick }: { works: any[], handleWorkCl
   );
 };
 
-const AlchimisteCard: React.FC<{ person: any, index: number, handleWorkClick: (e: React.MouseEvent, url: string, label: string) => void }> = ({ person, index, handleWorkClick }) => {
+const AlchimisteCard: React.FC<{ person: any, index: number, variant?: 'vertical' | 'horizontal', handleWorkClick: (e: React.MouseEvent, url: string, label: string) => void }> = ({ person, index, variant = 'vertical', handleWorkClick }) => {
   const anchorId = person.anchor ? person.anchor.replace('#', '') : (person.id || undefined);
+  const isHorizontal = variant === 'horizontal';
 
   return (
     <motion.div
@@ -118,9 +119,9 @@ const AlchimisteCard: React.FC<{ person: any, index: number, handleWorkClick: (e
       transition={{ duration: 0.5, delay: index * 0.05 }}
       className="flex flex-col h-full scroll-mt-28"
     >
-      <div className="group flex flex-col h-full overflow-hidden rounded-[12px] bg-white shadow-[0_2px_16px_rgba(31,79,110,0.08)] hover:shadow-[0_8px_32px_rgba(31,79,110,0.14)] hover:-translate-y-1 transition-all duration-200">
+      <div className={`group flex ${isHorizontal ? 'flex-col sm:flex-row' : 'flex-col'} h-full overflow-hidden rounded-[12px] bg-white shadow-[0_2px_16px_rgba(31,79,110,0.08)] hover:shadow-[0_8px_32px_rgba(31,79,110,0.14)] hover:-translate-y-1 transition-all duration-200`}>
         {/* Profile Header: Clickable Image & Name -> /alchimistes/:id/ */}
-        <div className="relative aspect-[4/5] overflow-hidden">
+        <div className={`relative overflow-hidden bg-[#163b52] ${isHorizontal ? 'aspect-[4/5] sm:aspect-auto sm:w-[230px] sm:min-h-[310px] shrink-0' : 'aspect-[4/5]'}`}>
           <Link
             to={`/alchimistes/${person.id}/`}
             className="block w-full h-full relative"
@@ -129,21 +130,25 @@ const AlchimisteCard: React.FC<{ person: any, index: number, handleWorkClick: (e
             <img
               src={cloudinaryUrl(person.image, 800)}
               srcSet={cloudinarySrcSet(person.image)}
-              sizes="(max-width: 768px) 100vw, 33vw"
+              sizes={isHorizontal ? '(max-width: 640px) 100vw, 230px' : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw'}
               width={600}
               height={750}
               loading={index === 0 ? undefined : 'lazy'}
-              alt={`${person.name} — ${person.role}, expert IA France agence Alkymya`}
-              className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+              alt={`${person.name} — ${person.role}, collectif Alkymya`}
+              className="object-cover object-top w-full h-full transition-transform duration-700 group-hover:scale-105"
               referrerPolicy="no-referrer"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-deep-blue/90 via-deep-blue/20 to-transparent p-8 flex flex-col justify-end">
-              <p className="text-copper-orange font-black uppercase tracking-[0.2em] text-xs mb-2">L'Alchimiste</p>
-              <h3 className="text-3xl font-heading font-black text-white group-hover:text-[#02ADAB] transition-colors">{person.name}</h3>
+            <div className="absolute inset-0 bg-gradient-to-t from-deep-blue/95 via-deep-blue/25 to-transparent p-5 flex flex-col justify-end">
+              <p className={`font-black uppercase tracking-[0.16em] text-[10px] mb-1 ${person.status === 'apprenti' ? 'text-[#02ADAB]' : 'text-copper-orange'}`}>
+                {person.badgeLabel}
+              </p>
+              <h3 className={`${isHorizontal ? 'text-xl' : 'text-[1.35rem]'} font-heading font-black text-white leading-tight group-hover:text-[#02ADAB] transition-colors`}>
+                {person.name}
+              </h3>
             </div>
           </Link>
 
-          <div className="absolute top-6 left-6 right-6 z-10 flex flex-wrap gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div className="absolute top-3.5 left-3.5 right-3.5 z-10 flex flex-wrap gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
             {person.socials?.instagram && (
               <a href={person.socials.instagram} target="_blank" rel="noopener noreferrer" className="p-2 rounded-full bg-[#1F4F6E]/80 hover:bg-copper-orange text-white backdrop-blur-md transition-all" aria-label="Instagram">
                 <Instagram className="h-4 w-4" />
@@ -184,50 +189,72 @@ const AlchimisteCard: React.FC<{ person: any, index: number, handleWorkClick: (e
           </div>
         </div>
 
-        {/* Profile Content: Role, link to mini-page & URLs below profile */}
-        <div className="p-7 flex flex-col flex-grow space-y-5">
-          <div>
-            <p className="text-sm font-bold text-deep-blue/60 uppercase tracking-widest mb-3">{person.role}</p>
-            <Link
-              to={`/alchimistes/${person.id}/`}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#02ADAB] hover:text-[#037971] transition-colors"
-            >
-              <span>Découvrir sa présentation</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+        {/* Profile Content: Aligned top role/bio + pinned bottom action stack */}
+        <div className="p-5 sm:p-6 flex flex-col flex-grow min-w-0">
+          <div className="mb-4">
+            <p className="text-[11px] font-bold text-deep-blue/70 uppercase tracking-[0.08em] leading-[1.5]">
+              {person.role}
+            </p>
+            {isHorizontal && person.bio && (
+              <p className="text-[0.88rem] text-[#4a6a80] leading-[1.6] mt-2.5 line-clamp-3 font-normal">
+                {person.bio}
+              </p>
+            )}
           </div>
 
-          {/* Website direct CTA banner */}
-          {person.website && (
-            <a
-              href={person.website}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-between w-full p-3.5 rounded-2xl bg-gradient-to-r from-copper-orange/15 via-copper-orange/5 to-transparent border border-copper-orange/30 hover:border-copper-orange hover:bg-copper-orange text-deep-blue hover:text-white transition-all duration-300 group/site shadow-sm mt-auto"
-            >
-              <div className="flex items-center gap-2.5">
-                <div className="p-2 rounded-xl bg-copper-orange/20 text-copper-orange group-hover/site:bg-white/20 group-hover/site:text-white transition-colors">
-                  {person.websiteIcon === 'linkedin' ? <Linkedin className="w-4 h-4" /> : <Globe className="w-4 h-4" />}
-                </div>
-                <div className="text-left">
-                  <span className="text-[10px] font-black uppercase tracking-wider text-copper-orange group-hover/site:text-white block">
-                    {person.websiteTag || "Site officiel"}
-                  </span>
-                  <span className="text-xs font-bold font-heading line-clamp-1">
-                    {person.websiteLabel || person.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
-                  </span>
-                </div>
-              </div>
-              <ExternalLink className="w-4 h-4 opacity-60 group-hover/site:opacity-100 group-hover/site:translate-x-0.5 transition-all shrink-0 ml-2" />
-            </a>
-          )}
-
-          {/* Lab Works / Portfolio section */}
-          {person.works && person.works.length > 0 && (
-            <div className="mt-auto">
-              <WorksAccordion works={person.works} handleWorkClick={handleWorkClick} />
+          <div className="mt-auto flex flex-col gap-3.5">
+            <div className="flex items-center justify-between gap-2">
+              <Link
+                to={`/alchimistes/${person.id}/`}
+                className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#02ADAB] hover:text-[#037971] transition-colors"
+              >
+                <span>Découvrir sa présentation</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              {person.socials?.linkedin && person.socials.linkedin.includes('linkedin.com') && (
+                <a
+                  href={person.socials.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-1.5 rounded-[6px] bg-[#f4f6f9] hover:bg-[#1F4F6E] text-[#1F4F6E] hover:text-white transition-colors shrink-0"
+                  aria-label={`Profil LinkedIn de ${person.name}`}
+                  title={`LinkedIn — ${person.name}`}
+                >
+                  <Linkedin className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
-          )}
+
+            {/* Website direct CTA banner */}
+            {person.website && (
+              <a
+                href={person.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-between w-full p-3 rounded-xl bg-gradient-to-r from-copper-orange/15 via-copper-orange/5 to-transparent border border-copper-orange/30 hover:border-copper-orange hover:bg-copper-orange text-deep-blue hover:text-white transition-all duration-300 group/site shadow-sm min-w-0"
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div className="p-1.5 rounded-lg bg-copper-orange/20 text-copper-orange group-hover/site:bg-white/20 group-hover/site:text-white transition-colors shrink-0">
+                    {person.websiteIcon === 'linkedin' ? <Linkedin className="w-4 h-4" /> : <Globe className="w-4 h-4" />}
+                  </div>
+                  <div className="text-left min-w-0">
+                    <span className="text-[10px] font-black uppercase tracking-wider text-copper-orange group-hover/site:text-white block truncate">
+                      {person.websiteTag || "Site officiel"}
+                    </span>
+                    <span className="text-xs font-bold font-heading block truncate">
+                      {person.websiteLabel || person.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                    </span>
+                  </div>
+                </div>
+                <ExternalLink className="w-4 h-4 opacity-60 group-hover/site:opacity-100 group-hover/site:translate-x-0.5 transition-all shrink-0 ml-2" />
+              </a>
+            )}
+
+            {/* Lab Works / Portfolio section */}
+            {person.works && person.works.length > 0 && (
+              <WorksAccordion works={person.works} handleWorkClick={handleWorkClick} />
+            )}
+          </div>
         </div>
       </div>
     </motion.div>
@@ -256,6 +283,9 @@ export default function Alchimistes() {
     }
   };
 
+  const coreAlchimistes = alchimistes.filter((a) => a.status === 'alchimiste');
+  const apprentiesAlchimistes = alchimistes.filter((a) => a.status === 'apprenti');
+
   const directoryStructuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -264,12 +294,12 @@ export default function Alchimistes() {
         "@id": "https://alkymya.co/alchimistes/#webpage",
         "url": "https://alkymya.co/alchimistes/",
         "name": "Experts IA France & Fondateurs Agence IA | Alkymya",
-        "description": "Experts IA France : Cyril Garnier, Léonie Egesipe, Véronique Landereau, Mariana Didier Laurent, Olivier Dion et Kendra Martine.",
+        "description": "Collectif IA Alkymya : 4 Alchimistes (Cyril Garnier, Léonie Egesipe, Olivier Dion, Kendra Martine) et 2 Apprenties Alchimistes (Santé & Services).",
         "inLanguage": "fr-FR",
         "breadcrumb": { "@id": "https://alkymya.co/alchimistes/#breadcrumb" },
         "mainEntity": {
           "@type": "ItemList",
-          "name": "Les Alchimistes d'Alkymya",
+          "name": "Les Alchimistes et Apprenties Alchimistes d'Alkymya",
           "numberOfItems": alchimistes.length,
           "itemListElement": alchimistes.map((person, idx) => ({
             "@type": "ListItem",
@@ -336,7 +366,7 @@ export default function Alchimistes() {
     <div className="bg-[#f4f6f9] text-[#1F4F6E] min-h-screen font-['Roboto',sans-serif] selection:bg-[#C06721] selection:text-white">
       <SEO
         title="Experts IA France & Fondateurs Agence IA | Alkymya"
-        description="Experts IA France : Cyril Garnier, Léonie Egesipe, Véronique Landereau, Mariana Didier Laurent, Olivier Dion et Kendra Martine."
+        description="Collectif IA Alkymya : 4 Alchimistes (Cyril Garnier, Léonie Egesipe, Olivier Dion, Kendra Martine) et 2 Apprenties Alchimistes (Santé & Services)."
         keywords="experts IA France, accompagnement IA dirigeants et indépendants, agence IA, studio création IA, formation IA OPCO"
         canonicalPath="/alchimistes/"
         ogImage="https://alkymya.co/og-alchimistes.jpg"
@@ -354,23 +384,23 @@ export default function Alchimistes() {
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              className="relative w-full max-w-4xl h-auto max-h-[90vh] aspect-video md:aspect-[9/16] md:w-[450px] flex flex-col items-center justify-center"
+              className="relative flex flex-col items-end max-w-[92vw] max-h-[90vh]"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 type="button"
-                className="absolute -top-14 right-0 text-white bg-[#C06721] rounded-full p-3 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
+                className="mb-3 text-white bg-[#C06721] rounded-full p-2.5 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
                 onClick={() => setSelectedVideo(null)}
                 aria-label="Fermer la vidéo"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
               </button>
-              <div className="w-full h-full rounded-3xl overflow-hidden shadow-2xl bg-black border border-white/10">
+              <div className="rounded-3xl overflow-hidden shadow-2xl bg-black border border-white/10">
                 <video
                   src={selectedVideo}
                   aria-label="Démonstration vidéo réalisée par les experts IA Alkymya"
                   title="Démonstration vidéo Alkymya"
-                  className="w-full h-full object-contain"
+                  className="max-w-[90vw] max-h-[78vh] w-auto h-auto object-contain block"
                   controls
                   autoPlay
                   playsInline
@@ -389,7 +419,7 @@ export default function Alchimistes() {
           </p>
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
             Experts IA France &amp; fondateurs<br />
-            <strong className="font-medium text-white">de l'agence Alkymya.</strong>
+            <strong className="font-medium text-white">de l'agence Alkymya</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[620px] mx-auto leading-[1.7] font-light mb-8">
             Notre studio création IA réunit des experts IA France engagés dans l'accompagnement IA dirigeants et indépendants, la stratégie SEO et GEO, la direction artistique générative, la santé et les services à la personne.
@@ -397,43 +427,44 @@ export default function Alchimistes() {
 
           <div className="pt-8 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div>
-              <div className="text-2xl sm:text-3xl font-light text-white mb-0.5">{alchimistes.length}</div>
-              <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Alchimistes &amp; Associés</div>
+              <div className="text-2xl sm:text-3xl font-light text-white mb-0.5">{coreAlchimistes.length}</div>
+              <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Alchimistes</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-light text-[#02ADAB] mb-0.5">6</div>
+              <div className="text-2xl sm:text-3xl font-light text-[#02ADAB] mb-0.5">{apprentiesAlchimistes.length}</div>
+              <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Apprenties Alchimistes</div>
+            </div>
+            <div>
+              <div className="text-2xl sm:text-3xl font-light text-white mb-0.5">6</div>
               <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Nouveaux Talents</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-light text-white mb-0.5">100%</div>
+              <div className="text-2xl sm:text-3xl font-light text-[#02ADAB] mb-0.5">100%</div>
               <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Terrain &amp; Pratique</div>
-            </div>
-            <div>
-              <div className="text-2xl sm:text-3xl font-light text-[#02ADAB] mb-0.5">20+ ans</div>
-              <div className="text-xs text-white/70 font-normal uppercase tracking-wider">Expérience cumulée</div>
             </div>
           </div>
         </div>
       </header>
 
       {/* SECTION DU COLLECTIF PRINCIPAL */}
-      <section className="max-w-[1100px] mx-auto py-[70px] px-6">
+      <section className="max-w-[1160px] mx-auto py-[70px] px-6">
         <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2.5 font-medium">
-          Gouvernance &amp; Fondateurs
+          Gouvernance &amp; Experts Associés
         </p>
         <h2 className="text-[1.8rem] sm:text-[2rem] font-light mb-3 text-[#1F4F6E]">
-          Accompagnement IA dirigeants <strong className="font-medium text-[#1F4F6E]">&amp; experts de terrain</strong>
+          Les {coreAlchimistes.length} Alchimistes <strong className="font-medium text-[#1F4F6E]">du studio Alkymya</strong>
         </h2>
-        <p className="text-[1.05rem] text-[#4a6a80] max-w-[640px] leading-[1.7] mb-12 font-normal">
-          Chaque alchimiste de notre agence IA apporte un regard affûté pour l'accompagnement IA dirigeants et indépendants, la direction artistique et les ateliers pratiques en entreprise.
+        <p className="text-[1.05rem] text-[#4a6a80] max-w-[680px] leading-[1.7] mb-10 font-normal">
+          Chaque alchimiste de notre agence IA apporte un regard affûté pour l'accompagnement IA dirigeants et indépendants, la direction artistique, la souveraineté data et les ateliers pratiques en entreprise.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-          {alchimistes.map((person, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {coreAlchimistes.map((person, index) => (
             <AlchimisteCard 
               key={person.name} 
               person={person} 
-              index={index} 
+              index={index}
+              variant="vertical"
               handleWorkClick={handleWorkClick} 
             />
           ))}
@@ -441,10 +472,38 @@ export default function Alchimistes() {
       </section>
 
       {/* SÉPARATEUR */}
-      <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1100px] md:mx-auto" />
+      <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1160px] md:mx-auto" />
+
+      {/* SECTION APPRENTIES ALCHIMISTES */}
+      <section className="max-w-[1160px] mx-auto py-[70px] px-6">
+        <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2.5 font-medium">
+          Parcours &amp; Montée en Compétence IA
+        </p>
+        <h2 className="text-[1.8rem] sm:text-[2rem] font-light mb-3 text-[#1F4F6E]">
+          Nos Apprenties <strong className="font-medium text-[#1F4F6E]">Alchimistes</strong>
+        </h2>
+        <p className="text-[1.05rem] text-[#4a6a80] max-w-[680px] leading-[1.7] mb-10 font-normal">
+          Dirigeantes et praticiennes de terrain en santé et services à la personne qui développent leur maîtrise de l'IA appliquée aux côtés du studio Alkymya.
+        </p>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">
+          {apprentiesAlchimistes.map((person, index) => (
+            <AlchimisteCard 
+              key={person.name} 
+              person={person} 
+              index={index}
+              variant="horizontal"
+              handleWorkClick={handleWorkClick} 
+            />
+          ))}
+        </div>
+      </section>
+
+      {/* SÉPARATEUR */}
+      <hr className="border-none border-t border-[rgba(31,79,110,0.1)] mx-6 max-w-[1160px] md:mx-auto" />
 
       {/* Section Nos Nouveaux Alchimistes */}
-      <section className="max-w-[1100px] mx-auto py-[70px] px-6">
+      <section className="max-w-[1160px] mx-auto py-[70px] px-6">
         <p className="text-[0.75rem] tracking-[0.18em] uppercase text-[#02ADAB] mb-2.5 font-medium">
           Transmission &amp; Nouvelle Génération
         </p>

@@ -149,7 +149,7 @@ export default function AnalyseurDetail() {
 
           <div className="lg:col-span-4 flex justify-center">
             {tool.videoUrl ? (
-              <div className="w-[230px] aspect-[9/16] rounded-[14px] overflow-hidden border border-white/15 shadow-2xl bg-[#16384e]">
+              <div className="max-w-[260px] rounded-[14px] overflow-hidden border border-white/15 shadow-2xl bg-[#0f293a] flex items-center justify-center">
                 <video
                   src={tool.videoUrl}
                   muted
@@ -158,7 +158,7 @@ export default function AnalyseurDetail() {
                   playsInline
                   controls
                   title={`Démonstration ${tool.name}`}
-                  className="w-full h-full object-cover"
+                  className="w-full h-auto max-h-[440px] object-contain block"
                 />
               </div>
             ) : (
@@ -194,11 +194,21 @@ export default function AnalyseurDetail() {
       {/* LES 6 BLOCS REQUIS (400–600 MOTS) */}
       <section className="max-w-[1040px] mx-auto py-14 px-6 space-y-8">
         {/* Bloc 1 : Ce que fait l'outil */}
-        <div className="bg-white rounded-[12px] p-6 sm:p-8 shadow-[0_2px_16px_rgba(31,79,110,0.08)] border-l-4 border-l-[#02ADAB]">
-          <h2 className="text-[1.35rem] font-medium text-[#1F4F6E] mb-3">
+        <div className="bg-white rounded-[12px] p-6 sm:p-8 shadow-[0_2px_16px_rgba(31,79,110,0.08)] border-l-4 border-l-[#02ADAB] space-y-4">
+          <h2 className="text-[1.35rem] font-medium text-[#1F4F6E]">
             1. Ce que fait {tool.shortName}
           </h2>
           <p className="text-[0.98rem] text-[#4a6a80] leading-[1.75]">{tool.whatItDoes}</p>
+          <div className="pt-3 border-t border-[rgba(31,79,110,0.08)] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-sm">
+            <span className="font-medium text-[#1F4F6E]">{tool.builtWithGemini}</span>
+            <Link
+              to={tool.pillarLink.href}
+              className="inline-flex items-center gap-1.5 text-[#037971] hover:text-[#C06721] font-medium underline shrink-0"
+            >
+              <span>{tool.pillarLink.label}</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </div>
 
         {/* Bloc 2 : À qui il sert */}

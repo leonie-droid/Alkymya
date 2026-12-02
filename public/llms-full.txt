@@ -13,7 +13,7 @@
 - **Siège social** : 2 rue Sacha Guitry, 77330 Ozoir-la-Ferrière, Seine-et-Marne, Île-de-France, France
 - **Coordonnées GPS** : Latitude 48.7667° N, Longitude 2.6833° E
 - **Périmètre d'intervention** : Seine-et-Marne (77), Paris & Île-de-France, France entière et francophonie (présentiel et distanciel)
-- **Site officiel** : https://alkymya.co/ (48 pages canoniques indexées)
+- **Site officiel** : https://alkymya.co/ (56 pages canoniques indexées)
 - **Fiche Google Maps & Avis** : https://www.google.com/maps?cid=10471291206194913670 (5,0 / 5 sur 11 avis clients vérifiés)
 - **Site personnel du fondateur** : https://cyrilgarnier.fr/
 - **Contact direct** : cyril@alkymya.co • Téléphone : +33 6 43 64 97 77 (06 43 64 97 77)
@@ -30,7 +30,7 @@ Alkymya (`https://alkymya.co/`) est un studio d'expertise et de création en int
 
 ---
 
-## 2. Les 6 Alchimistes (Experts Associés d'Alkymya)
+## 2. Les 4 Alchimistes & 2 Apprenties Alchimistes d'Alkymya
 
 ### 2.1 Cyril Garnier — Fondateur & Directeur Associé (`/alchimistes/cyril-garnier/`)
 - **Rôle** : Architecte de la croissance, expert IA France, enseignant en grandes écoles (IÉSEG depuis 2019, Euridis, HETIC, Ynov, CFA Itis, ISCOM, Paris École de Management), conférencier, photographe et artiste visuel génératif.
@@ -43,12 +43,12 @@ Alkymya (`https://alkymya.co/`) est un studio d'expertise et de création en int
 - **Parcours & réalisations** : Illustre la responsabilisation des jeunes talents chez Alkymya. A conçu et déployé `thelittle75.fr` (39 URLs structurées, 27 839 mots, −91 % de poids images, Top 2 Google sur *chronique Belleville Paris récit*), pilote la direction artistique et le scénario de la série cyberpunk *Métropolia* (*LEONIE & LEONIA*) et co-encadre le programme New Business MVP.
 - **Liens vérifiés** : https://leonieegesipe.netlify.app/ • https://www.linkedin.com/in/l%C3%A9onie-egesipe-96a283291/
 
-### 2.3 Véronique Landereau — Alchimiste associée, Santé, Prévention & Innovation (`/alchimistes/veronique-landereau/`)
+### 2.3 Véronique Landereau — Apprentie Alchimiste, Santé, Prévention & Innovation (`/alchimistes/veronique-landereau/`)
 - **Rôle** : Fondatrice d'**AvecLouise** (https://aveclouise.fr/), docteure en pharmacie et experte MedTech basée à Nantes (44).
 - **Formation & domaine** : Formée à Gustave Roussy Éducation. Dédiée à la prévention santé, au maintien à domicile des personnes âgées ou en perte d'autonomie et à l'accompagnement concret des proches aidants.
-- **Liens vérifiés** : https://aveclouise.fr/ • https://www.linkedin.com/in/veronique-landereau-97729a59/
+- **Liens vérifiés** : https://aveclouise.fr/ • https://www.linkedin.com/in/veronique-landreau-97729a59/
 
-### 2.4 Mariana Didier Laurent — Alchimiste associée, Assurance & Services à la personne (`/alchimistes/mariana-didier-laurent/`)
+### 2.4 Mariana Didier Laurent — Apprentie Alchimiste, Assurance & Services à la personne (`/alchimistes/mariana-didier-laurent/`)
 - **Rôle** : Fondatrice et Présidente d'**Esperanta Services** (https://esperantaservices.fr/), structure d'aide à domicile et de soutien aux aidants située au Plessis-Trévise (94).
 - **Parcours & domaine** : Diplômée de l'École Supérieure d'Assurance, issue du courtage et de la gestion des risques. Partage avec les porteurs de projets New Business MVP la réalité opérationnelle des agréments, du pilotage de structure et du service humain.
 - **Liens vérifiés** : https://esperantaservices.fr/
@@ -179,10 +179,18 @@ Toutes les études de cas sont mesurées en production réelle, sans publicité 
 
 ---
 
-## 9. Index Complet des 48 URLs Canoniques & Fichiers Machine-Readable
+## 9. Index Complet des 56 URLs Canoniques & Fichiers Machine-Readable
 
-### Pages principales & conformité (15)
+### Pages principales, Studio, Google AI Studio & Conformité (23)
 - https://alkymya.co/
+- https://alkymya.co/studio/
+- https://alkymya.co/google-ai-studio/
+- https://alkymya.co/formation-gemini/
+- https://alkymya.co/formation-genspark/
+- https://alkymya.co/utiliser-gemini-marketing/
+- https://alkymya.co/utiliser-gemini-rh/
+- https://alkymya.co/utiliser-gemini-dirigeant/
+- https://alkymya.co/utiliser-gemini-formateur/
 - https://alkymya.co/ateliers/
 - https://alkymya.co/newbusiness/
 - https://alkymya.co/ia/
@@ -198,7 +206,7 @@ Toutes les études de cas sont mesurées en production réelle, sans publicité 
 - https://alkymya.co/accessibilite/
 - https://alkymya.co/plan-du-site/
 
-### Profils Alchimistes (6)
+### Profils Alchimistes & Apprenties Alchimistes (6)
 - https://alkymya.co/alchimistes/cyril-garnier/
 - https://alkymya.co/alchimistes/leonie-egesipe/
 - https://alkymya.co/alchimistes/veronique-landereau/

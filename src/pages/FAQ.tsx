@@ -152,8 +152,8 @@ export default function FAQ() {
             Foire Aux Questions · Transparence &amp; Pédagogie
           </p>
           <h1 className="font-light text-[2.2rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Questions fréquentes.<br />
-            <strong className="font-medium text-white">Vos réponses claires.</strong>
+            Questions fréquentes :<br />
+            <strong className="font-medium text-white">vos réponses claires</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[640px] mx-auto leading-[1.7] font-light mb-8">
             Toutes les réponses sur le studio Alkymya (Seine-et-Marne, Paris &amp; France), nos formations IA en entreprise finançables OPCO via partenaires Qualiopi, la création d'agents sur mesure, la stratégie SEO/GEO Google AI et nos avis clients.

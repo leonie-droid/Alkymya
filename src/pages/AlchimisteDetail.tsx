@@ -236,23 +236,23 @@ export default function AlchimisteDetail() {
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              className="relative w-full max-w-4xl h-auto max-h-[90vh] aspect-video md:aspect-[9/16] md:w-[450px] flex flex-col items-center justify-center"
+              className="relative flex flex-col items-end max-w-[92vw] max-h-[90vh]"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 type="button"
-                className="absolute -top-14 right-0 text-white bg-[#C06721] rounded-full p-3 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
+                className="mb-3 text-white bg-[#C06721] rounded-full p-2.5 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
                 onClick={() => setSelectedVideo(null)}
                 aria-label="Fermer la vidéo"
               >
                 <X className="w-6 h-6" />
               </button>
-              <div className="w-full h-full rounded-[12px] overflow-hidden shadow-2xl bg-black border border-white/10">
+              <div className="rounded-[12px] overflow-hidden shadow-2xl bg-black border border-white/10">
                 <video
                   src={selectedVideo}
                   aria-label={`Démonstration vidéo de ${person.name}`}
                   title={person.name}
-                  className="w-full h-full object-contain"
+                  className="max-w-[90vw] max-h-[78vh] w-auto h-auto object-contain block"
                   controls
                   autoPlay
                   playsInline
@@ -296,7 +296,7 @@ export default function AlchimisteDetail() {
                 sizes="(max-width: 768px) 192px, 224px"
                 width={480}
                 height={600}
-                alt={`${person.name} — ${person.role}, expert IA France Alkymya`}
+                alt={`${person.name} — ${person.role}, Alkymya`}
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -395,7 +395,7 @@ export default function AlchimisteDetail() {
               Présentation
             </p>
             <h2 className="text-[1.6rem] sm:text-[1.8rem] font-light text-[#1F4F6E]">
-              Parcours &amp; expertise <strong className="font-medium">d'alchimiste</strong>
+              Parcours &amp; expertise <strong className="font-medium">{person.status === 'apprenti' ? "d'apprentie alchimiste" : "d'alchimiste"}</strong>
             </h2>
           </div>
 
@@ -494,7 +494,7 @@ export default function AlchimisteDetail() {
             Le Collectif
           </p>
           <h2 className="text-[1.4rem] font-light text-[#1F4F6E] mb-5">
-            Découvrir les autres <strong className="font-medium">Alchimistes</strong>
+            Découvrir les autres <strong className="font-medium">membres du collectif</strong>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {otherAlchimistes.map((other) => (
@@ -544,7 +544,7 @@ export default function AlchimisteDetail() {
             to="/alchimistes/"
             className="inline-block bg-white/10 hover:bg-white/20 text-white text-[0.95rem] font-medium py-3.5 px-8 rounded-[8px] no-underline tracking-[0.04em] transition-transform duration-150 hover:-translate-y-0.5 border border-white/25"
           >
-            Tous les Alchimistes
+            Tous les membres du collectif
           </Link>
         </div>
       </div>

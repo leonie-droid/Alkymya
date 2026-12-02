@@ -15,6 +15,7 @@ import {
   partnerCategories,
   PartnerCategorySlug
 } from '../data/partenaires';
+import { alchimistes } from '../data/alchimistes';
 import { cloudinaryUrl } from '../utils/cloudinary';
 
 export default function PartenairesSubHub() {
@@ -265,7 +266,11 @@ export default function PartenairesSubHub() {
                       className="inline-flex items-center gap-1 text-xs font-medium text-[#037971] bg-[#f4f6f9] hover:bg-[#e7ecf2] px-3 py-1.5 rounded-[6px] transition-colors"
                     >
                       <UserCheck className="w-3.5 h-3.5" />
-                      <span>Fiche Alchimiste</span>
+                      <span>
+                        {alchimistes.find((a) => `/alchimistes/${a.id}/` === partner.alchimistePath)?.status === 'apprenti'
+                          ? 'Fiche Apprentie Alchimiste'
+                          : 'Fiche Alchimiste'}
+                      </span>
                     </Link>
                   )}
                   {partner.hasDetailPage && (

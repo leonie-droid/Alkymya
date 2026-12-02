@@ -264,8 +264,8 @@ export default function Oeuvres() {
             Nos réalisations · Studio création IA &amp; référencement naturel Google
           </p>
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Création site éditorial &amp; agents IA.<br />
-            <strong className="font-medium text-white">Visibilité AI Overviews &amp; résultats réels.</strong>
+            Études de cas SEO, agents IA &amp;<br />
+            <strong className="font-medium text-white">création éditoriale</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[600px] mx-auto leading-[1.7] font-light">
             Création site éditorial, référencement naturel Google, visibilité AI Overviews, agents IA autonomes en production, veille SEO IA et direction artistique photo vidéo IA vérifiables.

@@ -43,7 +43,7 @@ export default function JoinUs() {
 
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
             Rejoignez notre agence IA &amp;<br />
-            <strong className="font-medium text-white">experts IA France.</strong>
+            <strong className="font-medium text-white">experts IA France</strong>
           </h1>
 
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[600px] mx-auto leading-[1.7] font-light mb-8">
@@ -227,17 +227,17 @@ export default function JoinUs() {
           Découvrir nos réalisations
         </p>
         <h2 className="text-[2rem] font-light mb-3.5 text-white">
-          Explorez notre studio création IA <strong className="font-medium text-white">&amp; nos œuvres</strong>
+          Explorez notre studio création IA <strong className="font-medium text-white">&amp; nos études de cas</strong>
         </h2>
         <p className="text-[1.05rem] text-white/85 max-w-[540px] mx-auto mb-8 leading-[1.7] font-light">
-          Consultez nos œuvres numériques générées par IA et nos guides méthodologiques pour vous imprégner de notre démarche.
+          Consultez nos médias éditoriaux SEO/GEO mesurés en production et nos guides méthodologiques pour vous imprégner de notre démarche.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/oeuvres/"
             className="inline-flex items-center justify-center gap-2 bg-white text-[#C06721] text-[0.95rem] font-medium py-3.5 px-8 rounded-[8px] no-underline tracking-[0.04em] transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgba(0,0,0,0.15)]"
           >
-            <span>Voir nos œuvres</span>
+            <span>thelittle77 : 346 URL, 12 063 impressions · thelittle75 · thelittle83</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
           <Link

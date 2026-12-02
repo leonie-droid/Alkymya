@@ -22,7 +22,8 @@ const Accessibilite: React.FC = () => {
             Accessibilité Numérique · Référentiel RGAA &amp; WCAG 2.1 AA
           </p>
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Déclaration d'accessibilité <strong className="font-medium text-white">RGAA &amp; WCAG</strong>
+            Ce que nous avons corrigé,{' '}
+            <strong className="font-medium text-white">et comment signaler un défaut</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[640px] mx-auto leading-[1.7] font-light mb-6">
             Engagement d'Alkymya (CYRIL GARNIER CONSULTING) pour un web lisible, navigable au clavier et accessible à tous les publics, en ligne avec les bonnes pratiques RGAA et WCAG 2.1 niveau AA.

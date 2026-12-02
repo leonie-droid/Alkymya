@@ -56,9 +56,9 @@ export default function GenerateurIA() {
   return (
     <div className="bg-[#f4f6f9] text-[#1F4F6E] min-h-screen font-['Roboto',sans-serif] selection:bg-[#C06721] selection:text-white">
       <SEO
-        title="Génération IA : une génération, de nouveaux usages | Alkymya"
-        description="Comment les étudiants intègrent-ils l'IA ? Trois années d'enquête (2024-2026) auprès de 1 082 étudiants : pratiques, attentes et inquiétudes."
-        keywords="studio création IA, création d'agents IA sur mesure, accompagnement intelligence artificielle, agence IA, stratégie SEO et GEO"
+        title="Générateur d'idées IA : 4 démonstrateurs gratuits — Alkymya"
+        description="Éprouvez vos hypothèses métier avec quatre démonstrateurs gratuits construits avec Gemini et Google AI Studio par le studio Alkymya."
+        keywords="générateur d'idées IA, 4 démonstrateurs gratuits, Google AI Studio, Gemini, studio Alkymya, éprouver une hypothèse"
         canonicalPath="/ia"
         ogImage="https://alkymya.co/og-ia.jpg"
         type="WebApplication"
@@ -78,23 +78,23 @@ export default function GenerateurIA() {
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              className="relative w-full max-w-4xl h-auto max-h-[90vh] aspect-video md:aspect-[9/16] md:w-[450px] flex flex-col items-center justify-center"
+              className="relative flex flex-col items-end max-w-[92vw] max-h-[90vh]"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 type="button"
-                className="absolute -top-14 right-0 text-white bg-[#C06721] rounded-full p-3 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
+                className="mb-3 text-white bg-[#C06721] rounded-full p-2.5 shadow-xl hover:scale-110 transition-transform z-[110] cursor-pointer"
                 onClick={() => setSelectedVideo(null)}
                 aria-label="Fermer la vidéo"
               >
                 <X className="w-6 h-6" />
               </button>
-              <div className="w-full h-full rounded-[12px] overflow-hidden shadow-2xl bg-black border border-white/10">
+              <div className="rounded-[12px] overflow-hidden shadow-2xl bg-black border border-white/10">
                 <video
                   src={selectedVideo}
                   aria-label="Vidéo de démonstration d'un persona d'agent IA Alkymya"
                   title="Démonstrateur persona IA Alkymya"
-                  className="w-full h-full object-contain"
+                  className="max-w-[90vw] max-h-[78vh] w-auto h-auto object-contain block"
                   controls
                   autoPlay
                   playsInline
@@ -112,13 +112,13 @@ export default function GenerateurIA() {
             Studio Création IA &amp; Agents IA Sur Mesure
           </p>
 
-          <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Génération IA : une génération,<br />
-            <strong className="font-medium text-white">de nouveaux usages</strong>
+          <h1 className="font-light text-[2.2rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
+            Le Générateur d'Idées :{' '}
+            <strong className="font-medium text-white">quatre démonstrateurs pour éprouver une hypothèse</strong>
           </h1>
 
-          <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[620px] mx-auto leading-[1.7] font-light mb-8">
-            Comment les étudiants intègrent-ils l’IA dans leurs études et leur quotidien ? Trois années d’enquête, de 2024 à 2026, auprès de 1 082 étudiants pour comprendre leurs pratiques, leurs attentes et leurs inquiétudes.
+          <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[660px] mx-auto leading-[1.7] font-light mb-8">
+            Expérimentez nos quatre démonstrateurs gratuits (Analyseur de photo, Analyseur de CV, Analyseur de mémoire, Alkymya Scan) conçus avec Gemini dans Google AI Studio pour tester un cas d'usage avant de développer un outil complet — en lien direct avec nos travaux Génération IA (1 082 étudiants).
           </p>
 
           {/* Stats Ribbon */}
@@ -176,8 +176,25 @@ export default function GenerateurIA() {
             </div>
 
             <p className="text-[1rem]">
-              L'étude <strong className="font-medium text-[#1F4F6E]">Génération IA</strong> repose sur une approche empirique menée par <strong className="font-medium text-[#1F4F6E]">Alkymya</strong> pour analyser en profondeur l'évolution des usages de l'IA générative dans l'enseignement supérieur et le monde professionnel.
+              Chaque démonstrateur du studio Alkymya est conçu et éprouvé avec <strong className="font-medium text-[#1F4F6E]">Gemini via Google AI Studio</strong> avant d'être testé face à de vraies situations (visuels, CV, mémoires, sites web). L'enquête longitudinale complète <Link to="/ressources/etudes/generation-ia-2026/" className="text-[#037971] underline hover:text-[#C06721]">Génération IA 2024 → 2026 (1 082 étudiants)</Link> nourrit ces scénarios d'usage.
             </p>
+
+            <div className="flex flex-wrap gap-3 pt-1">
+              <Link
+                to="/google-ai-studio/"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[#037971] hover:text-[#C06721] underline"
+              >
+                <span>Google AI Studio en français : modes, limites et cas d'usage</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to="/studio/"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1F4F6E] hover:text-[#C06721] underline"
+              >
+                <span>Découvrir le studio Alkymya</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
 
             <div className="space-y-4 pl-4 border-l-2 border-[#02ADAB]/40">
               <div>
@@ -393,12 +410,12 @@ export default function GenerateurIA() {
               onClick={() => setSelectedVideo(persona.url)}
               className="group rounded-[12px] overflow-hidden bg-white shadow-[0_2px_16px_rgba(31,79,110,0.08)] hover:shadow-[0_8px_32px_rgba(31,79,110,0.14)] hover:-translate-y-1 transition-all duration-200 cursor-pointer flex flex-col justify-between"
             >
-              <div className="aspect-[9/16] relative bg-black overflow-hidden">
+              <div className="aspect-[9/16] relative bg-[#0f293a] flex items-center justify-center overflow-hidden">
                 <video 
                   src={persona.url} 
                   aria-label={`Scénario vidéo persona IA : ${persona.name}`}
                   title={persona.name}
-                  className="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity pointer-events-none"
+                  className="w-full h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity pointer-events-none"
                   autoPlay
                   muted
                   loop

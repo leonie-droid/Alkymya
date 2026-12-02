@@ -13,6 +13,7 @@ interface SEOProps {
     | 'EducationalOrganization'
     | 'CollectionPage'
     | 'Course'
+    | 'Service'
     | 'AboutPage'
     | 'ContactPage'
     | 'WebApplication'

@@ -26,6 +26,11 @@ import PolitiqueConfidentialite from './pages/PolitiqueConfidentialite';
 import Accessibilite from './pages/Accessibilite';
 import PlanDuSite from './pages/PlanDuSite';
 import NewBusiness from './pages/NewBusiness';
+import Studio from './pages/Studio';
+import GoogleAIStudio from './pages/GoogleAIStudio';
+import FormationGemini from './pages/FormationGemini';
+import FormationGenspark from './pages/FormationGenspark';
+import GeminiMetier from './pages/GeminiMetier';
 import { SEO } from './components/SEO';
 import CookieBanner from './components/CookieBanner';
 import { AnalyticsTracker } from './components/AnalyticsTracker';
@@ -58,6 +63,14 @@ export default function App() {
          <main id="main-content" tabIndex={-1} className="flex-grow outline-none">
            <Routes>
              <Route path="/" element={<Home />} />
+             <Route path="/studio" element={<Studio />} />
+             <Route path="/google-ai-studio" element={<GoogleAIStudio />} />
+             <Route path="/formation-gemini" element={<FormationGemini />} />
+             <Route path="/formation-genspark" element={<FormationGenspark />} />
+             <Route path="/utiliser-gemini-marketing" element={<GeminiMetier slug="marketing" />} />
+             <Route path="/utiliser-gemini-rh" element={<GeminiMetier slug="rh" />} />
+             <Route path="/utiliser-gemini-dirigeant" element={<GeminiMetier slug="dirigeant" />} />
+             <Route path="/utiliser-gemini-formateur" element={<GeminiMetier slug="formateur" />} />
              <Route path="/ia" element={<GenerateurIA />} />
              <Route path="/oeuvres" element={<Oeuvres />} />
              <Route path="/alchimistes" element={<Alchimistes />} />

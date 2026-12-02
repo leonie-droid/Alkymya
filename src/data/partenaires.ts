@@ -169,7 +169,7 @@ export const partnerCategories: PartnerCategoryMeta[] = [
     cardSummary:
       "Espaces de travail partenaires à Paris et en Seine-et-Marne (Morning, DG Services Torcy) pour nos sessions en présentiel.",
     eyebrow: 'Espaces d’Accueil · Paris & 77',
-    h1: 'Lieux & Coworking partenaires : où se déroulent les ateliers Alkymya',
+    h1: 'Où se déroulent nos ateliers : six lieux en Île-de-France',
     heroIntro:
       "Nos ateliers IA pratiques, bootcamps New Business MVP et rencontres d'entrepreneurs s'appuient sur des espaces physiques choisis pour leur accessibilité (Paris intra-muros et Marne-la-Vallée / Torcy) et la qualité de leur accueil.",
     seoTitle: 'Lieux d’Accueil & Coworking Partenaires | Alkymya',
@@ -507,7 +507,7 @@ export const allPartners: PartnerEntry[] = [
     categorySlug: 'entreprises',
     badge: 'Santé, Maintien à domicile & Aidants',
     city: 'Nantes (44)',
-    relation: 'Alchimiste associée Véronique Landereau',
+    relation: 'Apprentie Alchimiste Véronique Landereau',
     summary:
       "Initiative portée par Véronique Landereau (docteure en pharmacie), dédiée à l'accompagnement du maintien à domicile, des personnes en perte d'autonomie et de leurs proches aidants.",
     websiteUrl: 'https://aveclouise.fr/',
@@ -521,7 +521,7 @@ export const allPartners: PartnerEntry[] = [
     categorySlug: 'entreprises',
     badge: 'Services à la personne & Autonomie',
     city: 'Le Plessis-Trévise (94)',
-    relation: 'Alchimiste associée Mariana Didier Laurent',
+    relation: 'Apprentie Alchimiste Mariana Didier Laurent',
     summary:
       "Structure d'aide à domicile et de soutien aux proches aidants fondée et présidée par Mariana Didier Laurent, partenaire du programme New Business MVP sur les volets réglementaires et gestion.",
     websiteUrl: 'https://esperantaservices.fr/',

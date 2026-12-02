@@ -1457,7 +1457,7 @@ export default function PartenaireDetail() {
                   key={vid.title}
                   className="bg-white rounded-[12px] overflow-hidden shadow-[0_2px_16px_rgba(31,79,110,0.08)] flex flex-col"
                 >
-                  <div className="aspect-[9/16] bg-[#16384e] relative">
+                  <div className="aspect-[9/16] bg-[#0f293a] relative flex items-center justify-center">
                     <video
                       src={vid.url}
                       controls
@@ -1465,7 +1465,7 @@ export default function PartenaireDetail() {
                       playsInline
                       title={vid.title}
                       aria-label={`Capsule vidéo Alkymya x INATEC : ${vid.title}`}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-contain"
                     />
                   </div>
                   <div className="p-5 flex-1 flex flex-col justify-between">

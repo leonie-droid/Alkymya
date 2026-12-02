@@ -24,6 +24,8 @@ export interface AnalyserToolData {
     alchimistePath: string;
     websiteUrl: string;
   };
+  builtWithGemini: string;
+  pillarLink: { href: string; label: string };
   crossLinks: Array<{ href: string; label: string }>;
 }
 
@@ -90,10 +92,16 @@ export const analyseursList: AnalyserToolData[] = [
     ],
     privacy:
       "Aucun compte utilisateur ni inscription par e-mail n'est requis pour tester l'application. Les images soumises sont traitées uniquement pour générer l'analyse demandée à la volée : ne téléversez néanmoins ni documents d'identité ni photos soumises au secret médical ou industriel.",
+    builtWithGemini:
+      "Construit avec Gemini via Google AI Studio — preuve vivante du studio Alkymya pour l'analyse multimodale d'images.",
+    pillarLink: {
+      href: '/google-ai-studio/',
+      label: 'Découvrir comment cet outil a été construit dans Google AI Studio'
+    },
     crossLinks: [
-      { href: '/oeuvres/', label: 'Voir nos créations éditoriales (TheLittle77, 75, 83)' },
-      { href: '/ressources/analyseurs/', label: 'Retour à tous nos Analyseurs IA' },
-      { href: '/ateliers/', label: 'Atelier Direction Artistique & Visuels IA' }
+      { href: '/utiliser-gemini-marketing/', label: 'Utiliser Gemini pour le marketing & visuels' },
+      { href: '/oeuvres/', label: 'thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83' },
+      { href: '/google-ai-studio/', label: 'Guide Google AI Studio en français' }
     ]
   },
 
@@ -104,7 +112,7 @@ export const analyseursList: AnalyserToolData[] = [
     shortName: 'Analyseur de CV',
     subdomain: 'https://analysercvpro.alkymya.co/',
     categoryLabel: 'Employabilité · En partenariat avec Objectif Alternance',
-    seoTitle: 'Analyseur de CV IA Gratuit (Objectif Alternance) | Alkymya',
+    seoTitle: 'Analyseur de CV IA Gratuit (Alternance) | Alkymya',
     seoDescription:
       'Optimisez gratuitement votre CV face à une offre d’emploi ou d’alternance grâce à l’Analyseur de CV IA co-construit avec Kendra Martine.',
     keywords:
@@ -166,10 +174,16 @@ export const analyseursList: AnalyserToolData[] = [
       alchimistePath: '/alchimistes/kendra-martine/',
       websiteUrl: 'https://www.objectifalternance.fr/'
     },
+    builtWithGemini:
+      "Construit avec Gemini via Google AI Studio pour confronter objectivement un CV à une fiche de poste.",
+    pillarLink: {
+      href: '/google-ai-studio/',
+      label: 'Voir le guide Google AI Studio en français'
+    },
     crossLinks: [
+      { href: '/utiliser-gemini-rh/', label: 'Utiliser Gemini pour les RH & recrutements' },
       { href: '/partenaires/insertion/objectif-alternance/', label: 'Découvrir le partenariat Objectif Alternance' },
-      { href: '/alchimistes/kendra-martine/', label: 'Consulter la fiche de Kendra Martine' },
-      { href: '/ressources/analyseurs/', label: 'Retour à tous nos Analyseurs IA' }
+      { href: '/google-ai-studio/', label: 'Guide Google AI Studio en français' }
     ]
   },
 
@@ -235,10 +249,16 @@ export const analyseursList: AnalyserToolData[] = [
     ],
     privacy:
       "Accessible librement sans inscription obligatoire. Si votre mémoire de fin d'études porte sur des données confidentielles de votre entreprise d'accueil (stratégie, chiffres financiers non publics, noms de clients), anonymisez ces passages avant de soumettre le fichier.",
+    builtWithGemini:
+      "Construit avec Gemini via Google AI Studio pour l'analyse de longs documents académiques.",
+    pillarLink: {
+      href: '/google-ai-studio/',
+      label: 'Comprendre la construction dans Google AI Studio'
+    },
     crossLinks: [
-      { href: '/ressources/etudes/generation-ia-2026/', label: 'Lire l’étude Génération IA 2026 (évaluation & tricherie)' },
-      { href: '/partenaires/ecoles/', label: 'Voir nos 7 partenaires École' },
-      { href: '/ressources/analyseurs/', label: 'Retour à tous nos Analyseurs IA' }
+      { href: '/utiliser-gemini-formateur/', label: 'Utiliser Gemini pour former & relire' },
+      { href: '/ressources/etudes/generation-ia-2026/', label: 'Lire l’étude Génération IA 2026 (évaluation)' },
+      { href: '/google-ai-studio/', label: 'Guide Google AI Studio en français' }
     ]
   },
 
@@ -302,10 +322,16 @@ export const analyseursList: AnalyserToolData[] = [
     ],
     privacy:
       "Accès gratuit sans inscription et politique Consent Mode v2 sans traceurs publicitaires tiers sur scan.alkymya.co. Seules les pages publiques accessibles à un robot standard sont analysées : ne soumettez pas d'URL contenant des jetons privés ou des paramètres confidentiels.",
+    builtWithGemini:
+      "Construit avec Gemini via Google AI Studio — audit 360° combinant signaux techniques serveur et synthèse LLM.",
+    pillarLink: {
+      href: '/google-ai-studio/',
+      label: 'Voir le guide Google AI Studio en français'
+    },
     crossLinks: [
-      { href: '/oeuvres/', label: 'Voir nos études de cas SEO & GEO (TheLittle77, 75, 83)' },
-      { href: '/ressources/analyseurs/', label: 'Retour à tous nos Analyseurs IA' },
-      { href: '/contact/', label: 'Réserver un diagnostic 20 min avec Cyril Garnier' }
+      { href: '/utiliser-gemini-dirigeant/', label: 'Utiliser Gemini quand on dirige une PME' },
+      { href: '/oeuvres/', label: 'thelittle77 (346 URL, 12 063 impressions), thelittle75 et thelittle83' },
+      { href: '/google-ai-studio/', label: 'Guide Google AI Studio en français' }
     ]
   }
 ];

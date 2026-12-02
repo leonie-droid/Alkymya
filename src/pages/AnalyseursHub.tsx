@@ -94,7 +94,7 @@ export default function AnalyseursHub() {
               className="bg-white rounded-[12px] overflow-hidden shadow-[0_2px_16px_rgba(31,79,110,0.08)] flex flex-col justify-between"
             >
               <div>
-                <div className="h-[340px] bg-[#16384e] relative overflow-hidden">
+                <div className="h-[360px] bg-gradient-to-br from-[#0f293a] via-[#16384e] to-[#1F4F6E] relative overflow-hidden flex items-center justify-center p-4">
                   {tool.videoUrl ? (
                     <video
                       src={tool.videoUrl}
@@ -102,12 +102,13 @@ export default function AnalyseursHub() {
                       autoPlay
                       loop
                       playsInline
+                      controls
                       title={tool.name}
                       aria-label={`Démonstration de ${tool.name}`}
-                      className="w-full h-full object-cover"
+                      className="h-full w-auto max-w-full object-contain rounded-[8px] shadow-lg"
                     />
                   ) : (
-                    <div className="w-full h-full bg-gradient-to-br from-[#16384e] via-[#1F4F6E] to-[#0f293a] p-7 flex flex-col justify-between text-white">
+                    <div className="w-full h-full rounded-[8px] bg-gradient-to-br from-[#16384e] via-[#1F4F6E] to-[#0f293a] p-6 flex flex-col justify-between text-white">
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-5">
                           <span className="w-10 h-10 rounded-[8px] bg-[#02ADAB]/20 text-[#02ADAB] flex items-center justify-center">

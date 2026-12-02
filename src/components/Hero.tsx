@@ -55,8 +55,8 @@ export default function Hero() {
             Alkymya · Formation, expertise et studio IA · Île-de-France &amp; France
           </p>
           <h1 className="font-light text-[2.4rem] sm:text-[2.6rem] leading-[1.2] mb-5 text-white">
-            Déployez l'intelligence artificielle<br />
-            <strong className="font-medium text-white">au service de vos équipes.</strong>
+            Le studio qui forme vos équipes à l'IA{' '}
+            <strong className="font-medium text-white">et construit leurs agents</strong>
           </h1>
           <p className="text-[1.05rem] sm:text-[1.1rem] text-white/75 max-w-[620px] mx-auto leading-[1.7] font-light mb-8">
             Alkymya vous accompagne à transformer votre entreprise par l'IA : création d'agents IA, stratégie SEO et GEO et ateliers finançables OPCO via nos partenaires certifiés Qualiopi.
@@ -73,7 +73,7 @@ export default function Hero() {
               to="/oeuvres/"
               className="inline-block bg-white/10 hover:bg-white/20 text-white text-[0.95rem] font-medium py-3.5 px-8 rounded-[8px] no-underline tracking-[0.04em] transition-transform duration-150 hover:-translate-y-0.5 border border-white/25"
             >
-              Découvrir nos œuvres
+              thelittle77 : 346 URL, 12 063 impressions
             </Link>
           </div>
 
