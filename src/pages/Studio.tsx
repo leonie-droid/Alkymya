@@ -1,6 +1,39 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Wrench, Users, CheckCircle2, ExternalLink } from 'lucide-react';
+import { ArrowRight, MapPin, Wrench, Users, CheckCircle2, ExternalLink, Coffee, Quote } from 'lucide-react';
 import { SEO } from '../components/SEO';
+
+const bridgeMethodRules = [
+  {
+    num: '01',
+    nom: 'Un agent par chantier, un chantier par personne.',
+    detail: 'On sépare les rôles avant de chercher à se comprendre.'
+  },
+  {
+    num: '02',
+    nom: "Un outil d'audit comme boussole.",
+    detail: 'On ne devine pas ce qu’il faut améliorer : on le mesure (pour nous, scan.alkymya.co).'
+  },
+  {
+    num: '03',
+    nom: 'Le réel comme contrainte, pas comme décor.',
+    detail: 'Photos de terrain d’abord, esquisses ensuite, 3D en dernier — jamais l’inverse.'
+  },
+  {
+    num: '04',
+    nom: 'Validation croisée systématique.',
+    detail: 'Rien n’est « fini » tant que l’autre binôme ne l’a pas relu à froid.'
+  }
+];
+
+const articleTags = [
+  '#SeineEtMarne',
+  '#Serris',
+  '#ValDEurope',
+  '#IntelligenceArtificielle',
+  '#Coworking',
+  '#Alkymya',
+  '#Gemini'
+];
 
 const practitioners = [
   {
@@ -98,15 +131,53 @@ const stackTools = [
 export default function Studio() {
   const structuredData = {
     '@context': 'https://schema.org',
-    '@type': 'AboutPage',
-    name: "Studio d'expertise et de création IA — Alkymya",
-    url: 'https://alkymya.co/studio/',
-    inLanguage: 'fr-FR',
-    description:
-      "Le studio Alkymya : 4 Alchimistes et 2 Apprenties Alchimistes, 4 analyseurs construits avec Google AI Studio et Gemini, médias éditoriaux et ancrage Seine-et-Marne / Paris.",
-    mainEntity: {
-      '@id': 'https://alkymya.co/#organization'
-    }
+    '@graph': [
+      {
+        '@type': 'AboutPage',
+        '@id': 'https://alkymya.co/studio/#webpage',
+        name: "Studio d'expertise et de création IA — Alkymya",
+        url: 'https://alkymya.co/studio/',
+        inLanguage: 'fr-FR',
+        description:
+          "Le studio Alkymya : 4 Alchimistes et 2 Apprenties Alchimistes, 4 analyseurs construits avec Google AI Studio et Gemini, médias éditoriaux et carnet de méthode terrain à Serris (Seine-et-Marne).",
+        mainEntity: {
+          '@id': 'https://alkymya.co/#organization'
+        }
+      },
+      {
+        '@type': 'Article',
+        '@id': 'https://alkymya.co/studio/#carnet-methode-bridge',
+        headline: 'Binôme augmenté : notre méthode pour faire travailler deux agents IA sans perdre la main',
+        alternativeHeadline: 'Méthode · Séance reconstituée du 2 décembre 2026 au Bridge à Serris',
+        description:
+          "Trois heures dans un restaurant de Serris, deux ordinateurs face à face, deux agents IA lancés sur deux chantiers distincts — et une règle d'or : rien ne sort sans avoir croisé deux regards humains.",
+        articleSection: 'Carnet de méthode — intelligence artificielle appliquée',
+        datePublished: '2026-12-04',
+        dateModified: '2026-12-04',
+        inLanguage: 'fr-FR',
+        keywords: articleTags.join(', '),
+        author: [
+          { '@type': 'Person', name: 'Cyril Garnier', url: 'https://alkymya.co/alchimistes/cyril-garnier/' },
+          { '@type': 'Person', name: 'Léonie Egesipe', url: 'https://alkymya.co/alchimistes/leonie-egesipe/' }
+        ],
+        publisher: {
+          '@id': 'https://alkymya.co/#organization'
+        },
+        contentLocation: {
+          '@type': 'Place',
+          name: 'Restaurant Le Bridge, Serris (Val d’Europe)',
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: 'Serris',
+            addressRegion: 'Seine-et-Marne',
+            addressCountry: 'FR'
+          }
+        },
+        mainEntityOfPage: {
+          '@id': 'https://alkymya.co/studio/#webpage'
+        }
+      }
+    ]
   };
 
   return (
@@ -114,7 +185,7 @@ export default function Studio() {
       <SEO
         title="Studio d'expertise et de création IA — Alkymya"
         description="Le studio Alkymya : six praticiens (4 alchimistes, 2 apprenties), quatre analyseurs en production avec Google AI Studio et Gemini, entre Seine-et-Marne (77) et Paris."
-        keywords="studio alkymya, studio expertise ia, studio création ia france, cyril garnier, léonie egesipe, google ai studio, seine-et-marne"
+        keywords="studio alkymya, studio expertise ia, studio création ia france, cyril garnier, léonie egesipe, google ai studio, seine-et-marne, serris, le bridge coworking"
         canonicalPath="/studio/"
         ogImage="https://alkymya.co/og-image.jpg"
         type="AboutPage"
@@ -257,6 +328,221 @@ export default function Studio() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* SECTION 2B : CARNET DE MÉTHODE — SÉANCE AU BRIDGE (SERRIS) */}
+      <section
+        id="carnet-methode-le-bridge"
+        aria-labelledby="titre-carnet-methode"
+        className="max-w-[1100px] mx-auto pt-16 px-6"
+      >
+        <article className="bg-white rounded-3xl border border-[#1F4F6E]/10 shadow-sm overflow-hidden">
+          <div className="p-8 sm:p-12 lg:p-14">
+            {/* En-tête éditorial */}
+            <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-[#1F4F6E]/10">
+              <div className="space-y-1.5">
+                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#C06721] font-medium">
+                  <Coffee className="w-4 h-4" />
+                  <span>Carnet de méthode — intelligence artificielle appliquée</span>
+                </div>
+                <p className="text-sm text-[#4a6a80]">
+                  Méthode · Séance reconstituée du 2 décembre 2026
+                </p>
+              </div>
+              <div className="text-sm text-[#4a6a80] sm:text-right">
+                <p>
+                  Par{' '}
+                  <Link to="/alchimistes/cyril-garnier/" className="font-medium text-[#1F4F6E] hover:text-[#C06721] underline decoration-[#1F4F6E]/25">
+                    Cyril Garnier
+                  </Link>{' '}
+                  &amp;{' '}
+                  <Link to="/alchimistes/leonie-egesipe/" className="font-medium text-[#1F4F6E] hover:text-[#C06721] underline decoration-[#1F4F6E]/25">
+                    Léonie Egesipe
+                  </Link>
+                </p>
+                <time dateTime="2026-12-04" className="text-xs text-[#4a6a80]">
+                  Publié le 4 décembre 2026
+                </time>
+              </div>
+            </div>
+
+            <h2
+              id="titre-carnet-methode"
+              className="text-2xl sm:text-3xl lg:text-[2.1rem] font-light text-[#1F4F6E] leading-[1.2] mb-5 max-w-[860px]"
+            >
+              <strong className="font-medium">Binôme augmenté :</strong> notre méthode pour faire travailler deux agents IA sans perdre la main
+            </h2>
+
+            <p className="text-base sm:text-lg text-[#1F4F6E]/90 leading-[1.7] font-normal bg-[#f4f6f9] border-l-4 border-[#02ADAB] rounded-r-xl p-5 sm:p-6 mb-10">
+              Trois heures dans un restaurant de Serris, deux ordinateurs face à face, deux agents IA lancés sur deux chantiers distincts — et une règle d’or : rien ne sort sans avoir croisé deux regards humains. Voici comment nous procédons, et ce que cette après-midi nous a appris.
+            </p>
+
+            {/* Corps de l'article */}
+            <div className="space-y-9 text-[#385468] text-[0.98rem] sm:text-base leading-[1.75] max-w-[820px]">
+              <div className="space-y-3">
+                <h3 className="text-xl font-medium text-[#1F4F6E]">
+                  1. Le décor : un café de Serris transformé en atelier
+                </h3>
+                <p>
+                  Tout commence par un coup de fil, le matin même. Le restaurant Le Bridge, à deux pas du Val d’Europe, propose un coworking étonnamment simple : la table est offerte tant que l’on consomme. Treize heures, deux ordinateurs ouverts, deux thés posés entre nous — l’addition finale ne dépassera pas six euros, et le wifi tiendra sans broncher jusqu’à seize heures.
+                </p>
+                <p>
+                  Derrière ce cadre bucolique de Seine-et-Marne, l’organisation est strictement militaire : un agent IA par personne, un chantier par agent. Pas de tâtonnement collectif devant le même écran ; chacun creuse son sillon, et l’échange vient après. C’est ce découplage qui fait la vitesse — et c’est le recroisement qui protège la qualité.
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                <h3 className="text-xl font-medium text-[#1F4F6E]">
+                  2. Chantier numéro un : rendre alkymya.co lisible pour les machines
+                </h3>
+                <p>
+                  Léonie avait confié son poste à un agent d’optimisation, avec un agenda précis : affiner la structure sémantique et la lisibilité du site{' '}
+                  <a href="https://alkymya.co" className="text-[#037971] underline hover:text-[#C06721]">
+                    alkymya.co
+                  </a>{' '}
+                  — construit sur une stack Gemini 4 — pour deux publics de machines à la fois : les moteurs de recherche classiques, qui indexent des pages ; et les moteurs de réponse génératifs, qui reformulent des contenus — un public plus exigeant encore, car il ne cite que ce qu’il comprend.
+                </p>
+                <p>
+                  Sa boussole :{' '}
+                  <a
+                    href="https://scan.alkymya.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#037971] underline hover:text-[#C06721]"
+                  >
+                    scan.alkymya.co
+                  </a>
+                  , notre agent d’audit maison, développé sous Gemini Hydrogen. Chaque recommandation du scan devient un ticket, chaque ticket une modification, chaque modification un test. À la fin de la séance, les nouveaux contenus étaient déployés en ligne — et relus par le second binôme, comme on le verra plus bas.
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                <h3 className="text-xl font-medium text-[#1F4F6E]">
+                  3. Chantier numéro deux : un agent architecte qui doit respecter le réel
+                </h3>
+                <p>
+                  De mon côté, j’ai entrepris d’apprendre un métier à un agent : architecte. La mission qui l’attend est sensible — un projet d’aménagement mené avec une commune de Seine-et-Marne (dont le nom reste confidentiel pour l’instant), avec un objectif clair : un site immersif où habitants et visiteurs peuvent se projeter dans le futur quartier.
+                </p>
+                <p>
+                  Le piège de ce type de projet n’est pas la beauté des images ; les modèles génératifs en produisent des milliers à la seconde. Le piège, c’est la fidélité au terrain. Soumettez la photo d’une rue ou d’un bâtiment ancien à un modèle classique, et il invente volontiers une architecture fantaisiste qui gomme l’identité même du lieu que l’on prétend transformer.
+                </p>
+                <p>
+                  D’où la discipline que j’ai cherché à imposer à l’agent, palier après palier : étape 1, partir uniquement de nos photographies de terrain, prises sur place ; étape 2, obtenir des esquisses cohérentes avec le bâti existant ; étape 3, passer aux plans schématiques ; étape 4, seulement alors, envisager des rendus 3D respectueux de l’existant.
+                </p>
+                <p>
+                  Au bout de trois heures, l’agent tenait ses premières bases visuelles. Le palier 3D, lui, attend son tour.
+                </p>
+              </div>
+
+              <div className="space-y-4">
+                <h3 className="text-xl font-medium text-[#1F4F6E]">
+                  4. Le moment décisif : quand les deux regards se croisent
+                </h3>
+                <p>
+                  Voici le secret le moins technologique de la méthode. Quand on passe une heure à régler des consignes de cadrage ou de matériaux, l’œil s’habitue : les petits défauts d’une image générée deviennent progressivement invisibles. C’est exactement ce qui s’est produit. Léonie a levé le nez de ses audits SEO, posé un regard neuf sur mes premiers rendus — et immédiatement distingué ce qui « sonnait juste » de ce qui décrochait de la réalité du site. En échange, j’ai relu ses ajustements éditoriaux avant validation.
+                </p>
+                <blockquote className="my-5 bg-[#1F4F6E] text-white rounded-2xl p-6 sm:p-7 flex items-start gap-4">
+                  <Quote className="w-6 h-6 text-[#02ADAB] shrink-0 mt-1" />
+                  <p className="text-base sm:text-lg font-light leading-relaxed text-white">
+                    Les agents IA accélèrent la production. C’est le croisement de deux regards humains qui décide si le résultat dit vrai.
+                  </p>
+                </blockquote>
+                <p>
+                  Autrement dit : l’IA ne remplace pas l’intelligence collective. Elle déplace notre valeur ajoutée vers l’esprit critique, la contextualisation et le jugement esthétique — précisément ce qu’un modèle ne peut pas s’auto-attribuer.
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                <h3 className="text-xl font-medium text-[#1F4F6E]">
+                  5. Et publier ces coulisses ? Une stratégie, pas une confidence
+                </h3>
+                <p>
+                  Raconter une séance de travail plutôt que discourir sur « l’avenir de l’IA » n’est pas un caprice éditorial. Les moteurs de recherche comme les agents conversationnels privilégient désormais les contenus ancrés dans une expérience vécue, situés géographiquement et porteurs d’une méthode vérifiable. Documenter nos essais réels — entre Serris, Ozoir-la-Ferrière et nos terrains d’intervention — construit une empreinte éditoriale que ni les tribunes théoriques ni les pages commerciales ne peuvent produire. C’est du SEO, c’est du GEO, et c’est surtout de la preuve.
+                </p>
+              </div>
+            </div>
+
+            {/* Encadré méthode */}
+            <div className="mt-12 bg-[#f4f6f9] rounded-2xl p-6 sm:p-8 border border-[#1F4F6E]/10">
+              <p className="text-xs uppercase tracking-[0.16em] text-[#037971] font-medium mb-2">
+                Synthèse opérationnelle
+              </p>
+              <h3 className="text-xl sm:text-2xl font-light text-[#1F4F6E] mb-6">
+                La méthode Alkymya <strong className="font-medium">en quatre règles</strong>
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {bridgeMethodRules.map((rule) => (
+                  <div
+                    key={rule.num}
+                    className="bg-white rounded-xl p-5 border border-[#1F4F6E]/10 flex items-start gap-3.5"
+                  >
+                    <span className="text-xs font-mono font-bold text-[#C06721] bg-[#C06721]/10 px-2 py-1 rounded shrink-0 mt-0.5">
+                      {rule.num}
+                    </span>
+                    <div>
+                      <h4 className="text-sm font-medium text-[#1F4F6E] mb-1">{rule.nom}</h4>
+                      <p className="text-sm text-[#4a6a80] leading-relaxed">{rule.detail}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-5 text-xs sm:text-sm text-[#4a6a80] italic">
+                Testée le 2 décembre 2026 au Bridge, Serris (Seine-et-Marne) — 3 h de séance, addition inférieure à 6 €.
+              </p>
+            </div>
+
+            {/* Conclusion & CTA */}
+            <div className="mt-10 pt-8 border-t border-[#1F4F6E]/10 space-y-6">
+              <p className="text-base text-[#1F4F6E] leading-relaxed font-normal max-w-[820px]">
+                À seize heures, les tasses étaient vides, le site avait gagné en précision, l’agent architecte avait ses bases. La table, elle, attendait les clients du soir.
+              </p>
+
+              <div className="bg-[#1F4F6E]/5 rounded-2xl p-6 sm:p-7 border border-[#1F4F6E]/15 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <p className="text-sm sm:text-base text-[#1F4F6E] leading-relaxed max-w-[650px]">
+                  Votre tour ? Découvrez nos accompagnements SEO &amp; GEO sur{' '}
+                  <Link to="/ateliers/" className="font-medium text-[#037971] underline hover:text-[#C06721]">
+                    alkymya.co
+                  </Link>{' '}
+                  et testez gratuitement le diagnostic de votre site sur{' '}
+                  <a
+                    href="https://scan.alkymya.co"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-[#037971] underline hover:text-[#C06721]"
+                  >
+                    scan.alkymya.co
+                  </a>
+                  . Et dites-nous : dans vos équipes, où passe la frontière entre ce que vous déléguez à vos agents numériques et ce que vous relisez vous-mêmes ?
+                </p>
+                <div className="flex flex-wrap gap-3 shrink-0">
+                  <Link
+                    to="/ressources/analyseurs/analyseur-de-site-web/"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#C06721] hover:bg-[#1F4F6E] text-white text-sm font-medium transition-colors"
+                  >
+                    <span>Lancer un audit Alkymya Scan</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <Link
+                    to="/contact/"
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-[#1F4F6E]/25 hover:border-[#1F4F6E] text-[#1F4F6E] text-sm font-medium transition-colors"
+                  >
+                    <span>Échanger avec nous</span>
+                  </Link>
+                </div>
+              </div>
+
+              {/* Tags typographiques */}
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[#4a6a80] pt-1">
+                <span className="uppercase tracking-[0.12em] font-medium text-[#1F4F6E]">Sujets :</span>
+                {articleTags.map((tag) => (
+                  <span key={tag} className="font-mono text-[#037971]">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </article>
       </section>
 
       {/* SECTION 3 : LES SIX PRATICIENS */}

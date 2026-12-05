@@ -1692,6 +1692,34 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
     });
   } else if (route.path === '/studio') {
     webpageNode.mainEntity = { "@id": "https://alkymya.co/#organization" };
+    graphNodes.push({
+      "@type": "Article",
+      "@id": "https://alkymya.co/studio/#carnet-methode-bridge",
+      "headline": "Binôme augmenté : notre méthode pour faire travailler deux agents IA sans perdre la main",
+      "alternativeHeadline": "Méthode · Séance reconstituée du 2 décembre 2026 au Bridge à Serris",
+      "description": "Trois heures dans un restaurant de Serris, deux ordinateurs face à face, deux agents IA lancés sur deux chantiers distincts — et une règle d'or : rien ne sort sans avoir croisé deux regards humains.",
+      "articleSection": "Carnet de méthode — intelligence artificielle appliquée",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "inLanguage": "fr-FR",
+      "keywords": "#SeineEtMarne, #Serris, #ValDEurope, #IntelligenceArtificielle, #Coworking, #Alkymya, #Gemini",
+      "author": [
+        { "@type": "Person", "name": "Cyril Garnier", "url": "https://alkymya.co/alchimistes/cyril-garnier/" },
+        { "@type": "Person", "name": "Léonie Egesipe", "url": "https://alkymya.co/alchimistes/leonie-egesipe/" }
+      ],
+      "publisher": { "@id": "https://alkymya.co/#organization" },
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Restaurant Le Bridge, Serris (Val d’Europe)",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Serris",
+          "addressRegion": "Seine-et-Marne",
+          "addressCountry": "FR"
+        }
+      },
+      "mainEntityOfPage": { "@id": `${canonicalUrl}#webpage` }
+    });
   }
 
   // 7. Hubs ItemList (CollectionPage) pour Partenaires & Ressources

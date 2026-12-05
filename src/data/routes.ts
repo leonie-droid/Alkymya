@@ -2009,7 +2009,7 @@ export const routes: RouteData[] = [
     description: "Le studio Alkymya : 6 praticiens en Île-de-France, 4 analyseurs gratuits bâtis avec Gemini et Google AI Studio, 3 cas SEO/GEO (thelittle77, 75, 83) et ateliers OPCO.",
     h1: "Le studio Alkymya : six praticiens, quatre outils, un territoire",
     ogImage: "https://alkymya.co/og-image.jpg",
-    lastmod: "2026-12-01",
+    lastmod: "2026-12-04",
     schemaType: "AboutPage",
     content: {
       leadParagraph: "Alkymya est un studio d'expertise et de création IA implanté à Ozoir-la-Ferrière (Seine-et-Marne) et actif à Paris et en Île-de-France : six praticiens, quatre analyseurs IA gratuits en production, trois médias de territoire et des ateliers sur mesure.",
@@ -2036,6 +2036,23 @@ export const routes: RouteData[] = [
           paragraphs: [
             "Nos trois médias territoriaux prouvent en continu l'efficacité de notre architecture SEO/GEO sans publicité ni achat de liens : thelittle77 (346 URL, 12 063 impressions Google), thelittle75 (-91 % de poids images) et thelittle83 (atlas bilingue du Var indexé en moins d'une heure)."
           ]
+        },
+        {
+          h2: "Carnet de méthode : Binôme augmenté — notre méthode pour faire travailler deux agents IA sans perdre la main",
+          paragraphs: [
+            "Séance reconstituée du 2 décembre 2026 au restaurant Le Bridge à Serris (Val d'Europe, Seine-et-Marne) par Cyril Garnier et Léonie Egesipe (publié le 4 décembre 2026) : trois heures face à face, deux ordinateurs ouverts, deux thés pour moins de six euros d'addition et deux agents IA lancés sur deux chantiers distincts avec validation humaine croisée.",
+            "1. Le décor — un café de Serris transformé en atelier : un agent IA par personne, un chantier par agent. Pas de tâtonnement collectif devant le même écran ; chacun creuse son sillon, et le recroisement protège la qualité.",
+            "2. Chantier numéro un — rendre alkymya.co (stack Gemini 4) lisible pour les moteurs de recherche classiques et les moteurs de réponse génératifs, guidé par scan.alkymya.co (agent d'audit maison sous Gemini Hydrogen) : chaque recommandation du scan devient un ticket, puis une modification testée en ligne.",
+            "3. Chantier numéro deux — former un agent architecte sur un projet d'aménagement en Seine-et-Marne en lui imposant le réel palier après palier : photos de terrain d'abord, esquisses cohérentes avec le bâti existant, plans schématiques, et rendus 3D seulement en dernier.",
+            "4. Le moment décisif — quand les deux regards humains se croisent : « Les agents IA accélèrent la production. C'est le croisement de deux regards humains qui décide si le résultat dit vrai. » Léonie repère immédiatement ce qui sonne juste ou décroche du réel sur les rendus architecturaux, pendant que Cyril relit les ajustements éditoriaux SEO/GEO à froid.",
+            "5. Publier ces coulisses entre Serris, Ozoir-la-Ferrière et nos terrains d'intervention construit une empreinte éditoriale située géographiquement et fondée sur une méthode vérifiable (SEO, GEO et preuve terrain). À seize heures, les tasses étaient vides, le site avait gagné en précision et l'agent architecte avait ses bases."
+          ],
+          listItems: [
+            "Règle 1 — Un agent par chantier, un chantier par personne : on sépare les rôles avant de chercher à se comprendre.",
+            "Règle 2 — Un outil d'audit comme boussole : on ne devine pas ce qu'il faut améliorer, on le mesure avec scan.alkymya.co.",
+            "Règle 3 — Le réel comme contrainte, pas comme décor : photos de terrain d'abord, esquisses ensuite, 3D en dernier — jamais l'inverse.",
+            "Règle 4 — Validation croisée systématique : rien n'est « fini » tant que l'autre binôme ne l'a pas relu à froid."
+          ]
         }
       ],
       internalLinks: [
@@ -2043,6 +2060,7 @@ export const routes: RouteData[] = [
         { href: "/formation-gemini/", label: "Formation Gemini : 2 h 30 pour vos équipes" },
         { href: "/alchimistes/", label: "Rencontrer les 6 praticiens du collectif Alkymya" },
         { href: "/oeuvres/", label: "thelittle77 : 346 URL, 12 063 impressions (thelittle75, thelittle83)" },
+        { href: "/ressources/analyseurs/analyseur-de-site-web/", label: "Tester notre audit gratuit Alkymya Scan (scan.alkymya.co)" },
         { href: "/ressources/analyseurs/", label: "Tester nos 4 analyseurs IA gratuits" },
         { href: "/ateliers/", label: "Ateliers IA pratiques & financement OPCO via partenaires Qualiopi" }
       ]
