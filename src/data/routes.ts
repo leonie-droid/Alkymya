@@ -1237,7 +1237,7 @@ export const routes: RouteData[] = [
     description: "Deux journées IA à Euridis (B3 & Mastère) : 80 % de TP finalisé, site en ligne le Jour 1, mesure AWA et agent commercial le Jour 2.",
     h1: "Euridis : deux journées pour apprendre à diriger l'IA, puis à en mesurer la valeur",
     ogImage: "https://alkymya.co/og-partenaires.jpg",
-    lastmod: "2026-11-20",
+    lastmod: "2026-12-15",
     schemaType: "WebPage",
     content: {
       leadParagraph: "À Euridis Business School, les étudiants de B3 et de Mastère mettent l'IA au travail en deux journées autour d'une règle — l'IA exécute, vous dirigez — et d'une idée centrale : le modèle est interchangeable, le harnais ne l'est pas (~80 % de finalisation TP, y compris sur tablette ou smartphone).",
@@ -1254,11 +1254,27 @@ export const routes: RouteData[] = [
           paragraphs: [
             "Les étudiants deviennent une agence avec l'intervenant comme client : quiz comparatif Google vs assistants, enquête sur un site (sans IA, puis AI Overviews et navigateurs IA), mesure du coût en tokens et conversion Markdown avec AWA Cloud, conception sans modèle fourni du harnais d'un agent commercial (instructions, outils, mémoire, boucle, garde-fous) avec Claude ou Gemini et note de synthèse présentée en fin de journée."
           ]
+        },
+        {
+          h2: "Carnet de terrain : Face à la « SaaSpocalypse », comment j’apprends aux étudiants d’Euridis à bâtir leur propre CRM plutôt qu’à cliquer dans celui des autres",
+          paragraphs: [
+            "Par Cyril Garnier (publié le 15 décembre 2026) — Sur le campus parisien d'Euridis Business School (rue Eugène Oudiné), en Bachelor comme en Mastère (modules « Fondamentaux de l'IA et des agents IA », « Technologies numériques innovantes » et « IA et Big Data »), les étudiants ne remplissent plus des cases dans un logiciel imposé.",
+            "Du site média publié en ligne au CRM agentique bâti en une après-midi : après avoir déployé un site web de média technologique avec Google AI Studio, Cloudinary, GitHub et Netlify, les étudiants assemblent dès la session suivante avec Claude leur propre outil de gestion de la relation client équipé d'agents de prospection, de relance et de suivi de comptes, sans écrire une ligne de code.",
+            "L'onde de choc de la « SaaSpocalypse » en salle de cours : face à ces mini-logiciels sur mesure montés en quelques heures, ces alternants d'éditeurs RH, CRM et ESN posent la question de la valeur des progiciels génériques, entre signaux de réorganisation (remplacement de développeurs externes via Claude Cowork) et élans entrepreneuriaux sur Google AI Studio.",
+            "Le grand écart entre bâtisseurs autonomes et peur de tricher sur ChatGPT, doublé d'un manque de culture technique de la donnée (CSV plat, SQL relationnel, JSON, index vectoriel, hygiène de la donnée, RGPD et AI Act) : la valeur d'un futur ingénieur d'affaires se déplace vers la maîtrise des données propriétaires et la confiance humaine.",
+            "Pourquoi j'ai créé Alkymya Data Lab (datalab.alkymya.co) : un laboratoire gratuit sans serveur ni enregistrement de données qui part d'objets du quotidien (Excel, JSON, PDF, photo) pour visualiser le trajet réseau réel, les métadonnées cachées, l'empreinte en tokens, la conformité RGPD/AI Act et comparer six formats de données (Excel/CSV, SQL, NoSQL JSON, Vectoriel 3D, PDF et Markdown)."
+          ],
+          listItems: [
+            "Cadre d'enseignement : Euridis Business School (Paris 13e, rue Eugène Oudiné), modules IA, Agents IA, Technologies numériques innovantes et Big Data.",
+            "Chaîne d'outils manipulée : Google AI Studio, Claude, Cloudinary, GitHub et Netlify.",
+            "Prolongement pédagogique ouvert : Alkymya Data Lab (datalab.alkymya.co), 6 architectures de données comparées sans enregistrement."
+          ]
         }
       ],
       internalLinks: [
         { href: "/partenaires/ecoles/", label: "Retour aux 7 Partenaires École" },
         { href: "/alchimistes/cyril-garnier/", label: "Cyril Garnier, concepteur de la formation" },
+        { href: "/google-ai-studio/", label: "Google AI Studio en français : le guide complet" },
         { href: "/partenaires/outils/awa-cloud/", label: "Découvrir AWA Cloud (mesure Markdown & tokens)" },
         { href: "/ressources/etudes/generation-ia-2026/", label: "Étude Génération IA 2024 → 2026" }
       ]

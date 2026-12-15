@@ -157,6 +157,29 @@ export default function PartenaireDetail() {
               }))
             }
           ]
+        : []),
+      ...(isEuridis
+        ? [
+            {
+              '@type': 'Article',
+              '@id': `${canonicalUrl}#article-saaspocalypse`,
+              headline: euridisFormationData.article.title,
+              alternativeHeadline: euridisFormationData.article.surtitre,
+              description: euridisFormationData.article.leadParagraphs[0],
+              articleSection: euridisFormationData.article.eyebrow,
+              datePublished: euridisFormationData.article.publishedAt,
+              dateModified: euridisFormationData.article.publishedAt,
+              inLanguage: 'fr-FR',
+              author: {
+                '@type': 'Person',
+                name: euridisFormationData.article.authorName,
+                url: `https://alkymya.co${euridisFormationData.article.authorHref}`
+              },
+              publisher: { '@id': 'https://alkymya.co/#organization' },
+              about: { '@id': `${canonicalUrl}#partner` },
+              mainEntityOfPage: { '@id': `${canonicalUrl}#webpage` }
+            }
+          ]
         : [])
     ]
   };
@@ -567,6 +590,118 @@ export default function PartenaireDetail() {
                 </div>
               </div>
             </div>
+
+            {/* ARTICLE TERRAIN EURIDIS : SAASPOCALYPSE, CRM & ALKYMYA DATA LAB */}
+            <article
+              id="carnet-terrain-euridis-saaspocalypse"
+              aria-labelledby="titre-article-euridis"
+              className="bg-[#f8fafc] border border-[#e2e8f0] rounded-[14px] p-6 sm:p-10 space-y-8"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#e2e8f0]">
+                <div className="space-y-1">
+                  <div className="flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-[#C06721] font-medium">
+                    <NotebookPen className="w-4 h-4" />
+                    <span>{euridisFormationData.article.eyebrow}</span>
+                  </div>
+                  <p className="text-sm text-[#475569]">{euridisFormationData.article.surtitre}</p>
+                </div>
+                <div className="text-sm text-[#475569] sm:text-right">
+                  <p>
+                    Par{' '}
+                    <Link
+                      to={euridisFormationData.article.authorHref}
+                      className="font-medium text-[#1F4F6E] hover:text-[#C06721] underline decoration-[#1F4F6E]/25"
+                    >
+                      {euridisFormationData.article.authorName}
+                    </Link>
+                  </p>
+                  <time dateTime={euridisFormationData.article.publishedAt} className="text-xs text-[#64748b]">
+                    Publié le {euridisFormationData.article.publishedLabel}
+                  </time>
+                </div>
+              </div>
+
+              <div className="space-y-5 max-w-[840px]">
+                <h2
+                  id="titre-article-euridis"
+                  className="text-[1.45rem] sm:text-[1.85rem] font-medium text-[#1F4F6E] leading-[1.25]"
+                >
+                  {euridisFormationData.article.title}
+                </h2>
+                <div className="bg-white border-l-4 border-[#02ADAB] rounded-r-[10px] p-5 space-y-3 text-[0.96rem] sm:text-[1.02rem] text-[#1F4F6E] leading-[1.7]">
+                  {euridisFormationData.article.leadParagraphs.map((p) => (
+                    <p key={p}>{p}</p>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-8 max-w-[840px]">
+                {euridisFormationData.article.sections.map((section) => (
+                  <div key={section.heading} className="space-y-3.5">
+                    <h3 className="text-[1.15rem] sm:text-[1.28rem] font-medium text-[#1F4F6E]">
+                      {section.heading}
+                    </h3>
+                    {section.paragraphs.map((paragraph) => (
+                      <p key={paragraph} className="text-[0.95rem] text-[#334155] leading-[1.72]">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                ))}
+              </div>
+
+              {/* Repères pédagogiques */}
+              <div className="bg-white border border-[#e2e8f0] rounded-[12px] p-6 space-y-5">
+                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-[#037971] font-medium">
+                  <Database className="w-4 h-4" />
+                  <span>Synthèse &amp; environnement technique</span>
+                </div>
+                <h3 className="text-[1.18rem] font-medium text-[#1F4F6E]">
+                  {euridisFormationData.article.reperesTitle}
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {euridisFormationData.article.reperes.map((repere) => (
+                    <div
+                      key={repere.label}
+                      className="bg-[#f8fafc] border border-[#e2e8f0] rounded-[10px] p-4 space-y-1.5"
+                    >
+                      <p className="text-xs font-semibold uppercase tracking-wide text-[#C06721]">
+                        {repere.label}
+                      </p>
+                      <p className="text-[0.88rem] text-[#475569] leading-[1.6]">{repere.text}</p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="pt-4 border-t border-[#e2e8f0] flex flex-wrap items-center justify-between gap-4">
+                  <div className="flex flex-wrap items-center gap-3">
+                    <a
+                      href={euridisFormationData.article.ctaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-[#C06721] hover:bg-[#1F4F6E] text-white text-sm font-medium px-5 py-2.5 rounded-[8px] transition-colors"
+                    >
+                      <span>{euridisFormationData.article.ctaLabel}</span>
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                    <Link
+                      to="/google-ai-studio/"
+                      className="inline-flex items-center gap-2 border border-[#1F4F6E]/20 hover:border-[#1F4F6E] text-[#1F4F6E] text-sm font-medium px-4 py-2.5 rounded-[8px] transition-colors"
+                    >
+                      <span>Guide Google AI Studio</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                  <Link
+                    to="/ressources/etudes/generation-ia-2026/"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#037971] hover:text-[#C06721] transition-colors"
+                  >
+                    <span>Lire l’étude Génération IA 2024 → 2026</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </div>
+            </article>
 
             {/* Questions fréquentes Euridis */}
             <div>

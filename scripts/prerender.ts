@@ -403,6 +403,24 @@ function generatePartnerStaticHtml(routePath: string): string {
                    <ul style="padding-left: 1.5rem; color: #334155;">
                      ${euridisFormationData.takeaways.map((t) => `<li style="margin-bottom: 0.3rem;">${escapeHtml(t)}</li>`).join('')}
                    </ul>
+                   <article style="margin-top: 2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.5rem;">
+                     <p style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: #C06721; font-weight: 700; margin: 0 0 0.25rem 0;">${escapeHtml(euridisFormationData.article.eyebrow)}</p>
+                     <p style="font-size: 0.88rem; color: #475569; margin: 0 0 0.75rem 0;">${escapeHtml(euridisFormationData.article.surtitre)} · Par ${escapeHtml(euridisFormationData.article.authorName)} (${escapeHtml(euridisFormationData.article.publishedLabel)})</p>
+                     <h2 style="color: #1F4F6E; margin: 0 0 0.75rem 0;">${escapeHtml(euridisFormationData.article.title)}</h2>
+                     ${euridisFormationData.article.leadParagraphs.map((p) => `<p style="color: #1F4F6E; font-weight: 500;">${escapeHtml(p)}</p>`).join('')}
+                     ${euridisFormationData.article.sections
+                       .map(
+                         (s) => `<h3 style="color: #1F4F6E; margin-top: 1.25rem;">${escapeHtml(s.heading)}</h3>${s.paragraphs
+                           .map((p) => `<p style="color: #334155;">${escapeHtml(p)}</p>`)
+                           .join('')}`
+                       )
+                       .join('')}
+                     <h3 style="color: #1F4F6E; margin-top: 1.25rem;">${escapeHtml(euridisFormationData.article.reperesTitle)}</h3>
+                     <ul style="padding-left: 1.5rem; color: #334155;">
+                       ${euridisFormationData.article.reperes.map((r) => `<li style="margin-bottom: 0.35rem;"><strong>${escapeHtml(r.label)} :</strong> ${escapeHtml(r.text)}</li>`).join('')}
+                     </ul>
+                     <p style="margin-top: 1rem;"><a href="${escapeHtml(euridisFormationData.article.ctaUrl)}" target="_blank" rel="noopener noreferrer" style="color: #037971; font-weight: 700;">${escapeHtml(euridisFormationData.article.ctaLabel)}</a></p>
+                   </article>
                    <h3 style="color: #1F4F6E; margin-top: 1.25rem;">Questions fréquentes</h3>
                    <dl style="color: #334155;">
                      ${euridisFormationData.faq.map((q) => `<dt style="font-weight: 700; color: #1F4F6E; margin-top: 0.6rem;">${escapeHtml(q.question)}</dt><dd style="margin: 0.2rem 0 0.5rem 0;">${escapeHtml(q.answer)}</dd>`).join('')}
@@ -1834,6 +1852,28 @@ function buildJsonLd(route: RouteData, canonicalUrl: string) {
             "text": q.answer
           }
         }))
+      });
+    }
+
+    if (partnerDetail.slug === 'euridis') {
+      graphNodes.push({
+        "@type": "Article",
+        "@id": `${canonicalUrl}#article-saaspocalypse`,
+        "headline": euridisFormationData.article.title,
+        "alternativeHeadline": euridisFormationData.article.surtitre,
+        "description": euridisFormationData.article.leadParagraphs[0],
+        "articleSection": euridisFormationData.article.eyebrow,
+        "datePublished": euridisFormationData.article.publishedAt,
+        "dateModified": euridisFormationData.article.publishedAt,
+        "inLanguage": "fr-FR",
+        "author": {
+          "@type": "Person",
+          "name": euridisFormationData.article.authorName,
+          "url": `https://alkymya.co${euridisFormationData.article.authorHref}`
+        },
+        "publisher": { "@id": "https://alkymya.co/#organization" },
+        "about": { "@id": partnerNodeId },
+        "mainEntityOfPage": { "@id": `${canonicalUrl}#webpage` }
       });
     }
   }

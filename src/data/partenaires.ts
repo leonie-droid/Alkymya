@@ -616,6 +616,27 @@ export interface EuridisFormationData {
   takeaways: string[];
   faq: Array<{ question: string; answer: string }>;
   attribution: string;
+  article: {
+    eyebrow: string;
+    surtitre: string;
+    title: string;
+    publishedAt: string;
+    publishedLabel: string;
+    authorName: string;
+    authorHref: string;
+    leadParagraphs: string[];
+    sections: Array<{
+      heading: string;
+      paragraphs: string[];
+    }>;
+    reperesTitle: string;
+    reperes: Array<{
+      label: string;
+      text: string;
+    }>;
+    ctaLabel: string;
+    ctaUrl: string;
+  };
 }
 
 export const euridisFormationData: EuridisFormationData = {
@@ -768,7 +789,72 @@ export const euridisFormationData: EuridisFormationData = {
         "Oui. Le format s'adapte aux maquettes d'écoles supérieures comme aux équipes d'entreprises : contactez Alkymya (cyril@alkymya.co)."
     }
   ],
-  attribution: "Cette formation est conçue et animée par Cyril Garnier, Alkymya."
+  attribution: "Cette formation est conçue et animée par Cyril Garnier, Alkymya.",
+  article: {
+    eyebrow: "Carnet de terrain — Euridis Business School",
+    surtitre: "Témoignage & méthode pédagogique · Campus de Paris (rue Eugène Oudiné)",
+    title:
+      "Face à la « SaaSpocalypse », comment j’apprends aux étudiants d’Euridis à bâtir leur propre CRM plutôt qu’à cliquer dans celui des autres",
+    publishedAt: "2026-12-15",
+    publishedLabel: "15 décembre 2026",
+    authorName: "Cyril Garnier",
+    authorHref: "/alchimistes/cyril-garnier/",
+    leadParagraphs: [
+      "Jeudi matin, neuf heures trente, au quatrième étage du campus d’Euridis Business School, rue Eugène Oudiné à Paris. Les ordinateurs portables s’ouvrent sur les tables, les cafés fument encore dans des gobelets en carton et une trentaine d’étudiants en ingénierie d’affaires et hautes technologies attendent le démarrage de la séance. Si je leur projetais ce matin-là un schéma théorique sur les bases de données relationnelles ou les écrans standard d’un logiciel commercial du marché, la moitié de la salle décrocherait avant la pause de onze heures.",
+      "Depuis plusieurs années, j’anime dans cette école spécialisée dans la vente B2B et le numérique des modules consacrés aux fondamentaux de l’intelligence artificielle et des agents, aux technologies numériques innovantes ainsi qu’au mariage entre IA et Big Data. Au fil des promotions, en Bachelor comme en Mastère, une conviction a guidé mon approche. Former des futurs ingénieurs d’affaires à remplir des cases dans un logiciel imposé ne prépare plus au monde qui vient. Quand n’importe qui peut décrire une application en langage naturel et la voir tourner avant le déjeuner, la question n’est plus de savoir utiliser un outil, mais de comprendre ce qu’il vaut et comment il fonctionne sous le capot."
+    ],
+    sections: [
+      {
+        heading: "Du site média publié en ligne au CRM agentique bâti en une après-midi",
+        paragraphs: [
+          "Le déroulé de mes deux sessions de cette semaine a rendu cette bascule palpable pour toute la classe. Lors de la première séquence consacrée aux technologies numériques innovantes, nous n’avons pas étudié les innovations numériques dans un manuel. Répartis en petits groupes, les étudiants ont pris en main une chaîne complète de production moderne associant Google AI Studio pour le prototypage, Cloudinary pour l’hébergement des médias, GitHub pour le code source et Netlify pour le déploiement en ligne. En quelques heures, chaque équipe a conçu, documenté et publié un véritable site web de média technologique destiné à explorer ces technologies et leur commercialisation.",
+          "Quelques jours plus tard, lors de la deuxième session dédiée au Big Data et à l’intelligence artificielle, nous sommes passés à l’étape suivante. Après un temps volontairement resserré sur les concepts généraux de la donnée, les étudiants ont basculé dans la fabrication concrète d’agents et de tableaux de bord métiers appliqués à leur secteur d’alternance.",
+          "Vers quinze heures, en passant derrière les rangs, j’ai observé une scène révélatrice. Les profils les plus dégourdis n’avaient même pas eu besoin que je leur tienne la main pour démarrer : ils venaient déjà d’assembler avec Claude leur propre outil de gestion de la relation client entièrement opérationnel, taillé pour leur activité, intégrant des agents capables d’automatiser la prospection, les relances et le suivi continu des comptes clients. La plupart d’entre eux n’avaient jamais écrit une ligne de code ni même appris formellement ce qu’est une base de données relationnelle. Pourtant, leur logiciel tournait devant eux."
+        ]
+      },
+      {
+        heading: "L’onde de choc de la « SaaSpocalypse » en salle de cours",
+        paragraphs: [
+          "C’est précisément à cet instant que la salle bascule d’un exercice technique à une prise de conscience économique brutale. Ces étudiants sont en alternance. Dès le lendemain matin, ils retournent vendre des licences de logiciels RH, des abonnements CRM par utilisateur ou des journées de consultants en développement au sein d’éditeurs et d’entreprises de services du numérique.",
+          "En regardant l’outil qu’ils viennent de monter eux-mêmes en quelques heures, une question tombe presque toujours dans le silence de l’amphithéâtre. Si un étudiant en commerce parvient à fabriquer ce mini-logiciel sur mesure en un après-midi, comment allons-nous continuer à vendre au prix fort des progiciels génériques ou des prestations de développement standardisées ?",
+          "Les réactions dans la classe épousent fidèlement la maturité de chacun face à cette « SaaSpocalypse ». Certains accusent le coup et s’interrogent à voix haute sur l’avenir de leur poste ou la solidité du modèle économique de leur entreprise d’accueil. D’autres partagent des signaux déjà bien réels observés sur le terrain, comme cet étudiant qui raconte comment son dirigeant, équipé de Claude Cowork, s’est séparé de ses trois développeurs externes pour piloter lui-même ses développements internes. À l’opposé, les profils les plus entrepreneurs ont les yeux qui brillent : en découvrant la puissance de Google AI Studio et sa quasi-gratuité au démarrage, plusieurs d’entre eux commencent déjà à esquisser les briques de leur propre activité indépendante."
+        ]
+      },
+      {
+        heading: "Le grand écart entre les bâtisseurs autonomes et la peur de tricher sur ChatGPT",
+        paragraphs: [
+          "Ce qui me frappe le plus dans ces promotions, c’est l’écart vertigineux qui se creuse au sein d’une même salle de cours, à âge égal et diplôme égal. D’un côté, une avant-garde d’étudiants n’a déjà plus besoin d’un professeur pour prototyper un CRM sur mesure ou orchestrer des agents commerciaux autonomes. De l’autre, juste deux rangs plus loin, des camarades restent figés dans un rapport purement scolaire à l’outil, demandant à voix basse s’ils ont le droit d’ouvrir ChatGPT et vivant encore l’intelligence artificielle sous l’angle de la peur de tricher.",
+          "À cette fracture d’usage s’ajoute un second déséquilibre tout aussi critique : le gouffre entre la capacité opérationnelle de réalisation offerte par les modèles de langage et la faiblesse de la culture technique fondamentale de ceux qui les pilotent.",
+          "Savoir générer une interface qui répond en trois secondes ne signifie pas savoir architecturer un système fiable. Quand on creuse derrière la démonstration, beaucoup peinent encore à distinguer une donnée structurée d’un document brut, à comprendre la différence entre un fichier plat CSV, une table relationnelle SQL, un objet JSON ou un index vectoriel, ou encore à mesurer ce qui se passe réellement lorsqu’un fichier client est envoyé dans un modèle grand public. Or, sans hygiène de la donnée, un agent commercial autonome ne fait qu’automatiser des erreurs à grande vitesse. Et pour un futur ingénieur d’affaires, la valeur commerciale de demain ne résidera plus dans la vente d’écrans devenus faciles à copier, mais dans la maîtrise des données propriétaires, la sécurité réglementaire, l’intégration dans des environnements complexes et la confiance humaine."
+        ]
+      },
+      {
+        heading: "Pourquoi j’ai créé Alkymya Data Lab pour ouvrir le capot",
+        paragraphs: [
+          "C’est exactement pour combler ces deux fossés pédagogiques que j’ai conçu et mis en ligne datalab.alkymya.co, un laboratoire interactif pensé comme le prolongement vivant de mes cours et de mes interventions en entreprise chez Alkymya.",
+          "Plutôt que d’imposer des heures de théorie abstraite avant toute pratique ou d’enfermer les apprenants dans des interdits stériles, la plateforme part des objets du quotidien que chacun manipule sans y penser : un tableau Excel de clients, un export API en JSON, un dossier RH en PDF ou une simple photo prise au smartphone. En un clic, l’utilisateur visualise d’abord le trajet réel de son fichier, les métadonnées cachées qui l’accompagnent, son poids en tokens et son niveau d’exposition au regard du RGPD et de l’AI Act européen. Puis, lorsqu’il souhaite aller plus loin, le laboratoire ouvre le capot et montre comment cette même donnée se transforme selon six architectures différentes, du tableur classique jusqu’à la base SQL normalisée, l’espace vectoriel en trois dimensions et le format Markdown épuré pour les modèles de langage.",
+          "Dans mes salles de cours à Euridis comme auprès des dirigeants que j’accompagne, mon rôle n’est ni de freiner l’élan des bâtisseurs ni de laisser les plus hésitants au bord du chemin par crainte de mal faire. Il s’agit de donner à chacun les clés pour devenir architecte de ses propres outils sans jamais perdre la maîtrise de ses fondations. Car à l’heure où fabriquer un logiciel devient accessible à tous, la vraie différence appartient à ceux qui comprennent la matière première qu’ils mettent dedans."
+        ]
+      }
+    ],
+    reperesTitle: "Repères pédagogiques : de la salle de cours au laboratoire en ligne",
+    reperes: [
+      {
+        label: "Cadre d’enseignement",
+        text: "Euridis Business School (campus de Paris, rue Eugène Oudiné), modules « Fondamentaux de l’IA et des agents IA », « Technologies numériques innovantes » et « IA et Big Data » en Bachelor et Mastère."
+      },
+      {
+        label: "Chaîne d’outils manipulée par les étudiants",
+        text: "Google AI Studio et Claude pour le prototypage d’applications et d’agents commerciaux (prospection, relance, suivi de comptes), Cloudinary pour les médias, GitHub pour le code source et Netlify pour le déploiement en ligne."
+      },
+      {
+        label: "Prolongement pédagogique ouvert",
+        text: "datalab.alkymya.co (Alkymya Data Lab), laboratoire gratuit sans serveur ni enregistrement de données permettant de tester le trajet réseau des fichiers, la conformité RGPD et AI Act, l’empreinte en tokens et la comparaison entre six formats de données (Excel/CSV, SQL, NoSQL JSON, Vectoriel 3D, PDF et Markdown)."
+      }
+    ],
+    ctaLabel: "Ouvrir Alkymya Data Lab (datalab.alkymya.co)",
+    ctaUrl: "https://datalab.alkymya.co"
+  }
 };
 
 export interface IesegFormationData {
